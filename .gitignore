@@ -1,19 +1,14 @@
-# COCO raw dataset
+# COCO dataset images
 data/raw/
+data/subset/images/
 
-# Generated corruptions
+# Generated images
 data/corrupted/
-
-# Restored images
 data/restored/
 
-# Python
+# Python cache
 __pycache__/
 *.pyc
 
-# macOS
-.DS_Store
-
-# Environment
+# Local environment
 .venv/
-venv/

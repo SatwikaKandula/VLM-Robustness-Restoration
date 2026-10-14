@@ -1,0 +1,301 @@
+image_id,file_name,num_categories,num_valid_instances,categories
+1000,000000001000.jpg,4,14,backpack|handbag|person|tennis racket
+3845,000000003845.jpg,6,11,broccoli|carrot|cup|dining table|fork|spoon
+5001,000000005001.jpg,4,16,bicycle|handbag|person|scissors
+7574,000000007574.jpg,4,4,microwave|oven|refrigerator|sink
+9914,000000009914.jpg,5,7,bowl|dining table|hot dog|knife|sandwich
+12062,000000012062.jpg,2,4,sheep|sports ball
+12576,000000012576.jpg,7,12,cup|dining table|fork|knife|person|pizza|tv
+14038,000000014038.jpg,5,5,bed|dining table|microwave|potted plant|refrigerator
+15440,000000015440.jpg,2,2,bus|stop sign
+16228,000000016228.jpg,5,5,bench|horse|person|train|umbrella
+16451,000000016451.jpg,5,8,backpack|chair|handbag|surfboard|umbrella
+17029,000000017029.jpg,3,3,car|dog|frisbee
+17899,000000017899.jpg,6,8,chair|couch|cup|dining table|hot dog|person
+21503,000000021503.jpg,4,8,keyboard|mouse|remote|sandwich
+23937,000000023937.jpg,2,6,cow|sheep
+26465,000000026465.jpg,6,6,cell phone|chair|keyboard|laptop|person|remote
+29640,000000029640.jpg,4,11,broccoli|carrot|oven|spoon
+33114,000000033114.jpg,2,3,airplane|parking meter
+33221,000000033221.jpg,4,9,handbag|person|tennis racket|truck
+35279,000000035279.jpg,7,9,book|bottle|cell phone|handbag|laptop|person|tennis racket
+35682,000000035682.jpg,7,15,cake|chair|cup|dining table|donut|handbag|person
+36844,000000036844.jpg,6,7,bicycle|chair|couch|potted plant|refrigerator|tv
+37777,000000037777.jpg,5,7,banana|chair|dining table|oven|refrigerator
+39769,000000039769.jpg,4,6,bed|cat|couch|remote
+42296,000000042296.jpg,2,4,bear|sports ball
+46031,000000046031.jpg,4,4,keyboard|laptop|mouse|tv
+52996,000000052996.jpg,7,12,backpack|book|bowl|dining table|handbag|person|refrigerator
+58384,000000058384.jpg,2,3,elephant|train
+59598,000000059598.jpg,8,9,banana|cake|cell phone|chair|keyboard|laptop|mouse|person
+61171,000000061171.jpg,2,7,cow|horse
+64359,000000064359.jpg,2,7,giraffe|zebra
+65350,000000065350.jpg,5,12,backpack|bicycle|car|person|skateboard
+66841,000000066841.jpg,3,7,bottle|spoon|toaster
+68078,000000068078.jpg,3,3,dog|sink|toilet
+71226,000000071226.jpg,4,6,bed|book|cat|dog
+74256,000000074256.jpg,5,10,backpack|bus|handbag|person|train
+76417,000000076417.jpg,4,5,car|dog|traffic light|truck
+76547,000000076547.jpg,8,10,backpack|bench|bicycle|chair|dining table|laptop|person|train
+77396,000000077396.jpg,6,7,book|cat|chair|dining table|laptop|tv
+82812,000000082812.jpg,4,10,backpack|person|suitcase|train
+84362,000000084362.jpg,6,7,cat|chair|couch|person|truck|tv
+84650,000000084650.jpg,4,7,backpack|cat|handbag|suitcase
+87476,000000087476.jpg,3,9,person|skateboard|surfboard
+88848,000000088848.jpg,3,8,boat|fire hydrant|person
+89556,000000089556.jpg,3,7,car|fire hydrant|truck
+91615,000000091615.jpg,4,4,microwave|oven|sink|tv
+91779,000000091779.jpg,6,8,bowl|chair|cup|dining table|hot dog|sandwich
+92053,000000092053.jpg,8,11,bowl|cup|dining table|donut|fork|knife|person|sandwich
+92091,000000092091.jpg,6,8,chair|couch|person|teddy bear|toothbrush|tv
+92416,000000092416.jpg,4,5,boat|bottle|person|tie
+99024,000000099024.jpg,3,3,kite|person|scissors
+99039,000000099039.jpg,6,9,bowl|knife|person|pizza|spoon|wine glass
+102805,000000102805.jpg,4,4,backpack|car|frisbee|person
+104669,000000104669.jpg,6,7,broccoli|carrot|dining table|fork|knife|orange
+105014,000000105014.jpg,5,6,bowl|broccoli|carrot|dining table|fork
+110999,000000110999.jpg,8,11,apple|bowl|cup|fork|knife|orange|person|spoon
+113589,000000113589.jpg,5,7,apple|banana|bowl|pizza|sandwich
+114770,000000114770.jpg,3,3,airplane|car|motorcycle
+116362,000000116362.jpg,5,7,apple|bowl|carrot|dining table|spoon
+118367,000000118367.jpg,4,4,carrot|hot dog|person|sandwich
+123633,000000123633.jpg,6,11,book|bowl|chair|dining table|person|scissors
+126226,000000126226.jpg,3,10,baseball bat|baseball glove|person
+127182,000000127182.jpg,4,4,microwave|oven|potted plant|refrigerator
+132796,000000132796.jpg,5,9,backpack|bench|chair|elephant|person
+133819,000000133819.jpg,3,4,bus|parking meter|traffic light
+134096,000000134096.jpg,3,4,cat|sink|toilet
+135410,000000135410.jpg,5,9,bicycle|car|motorcycle|parking meter|person
+135561,000000135561.jpg,2,2,refrigerator|toaster
+136915,000000136915.jpg,3,5,baseball bat|person|tie
+137246,000000137246.jpg,6,12,bench|dining table|hot dog|person|potted plant|umbrella
+139099,000000139099.jpg,8,17,backpack|bicycle|car|dog|handbag|motorcycle|person|umbrella
+139872,000000139872.jpg,3,4,dog|frisbee|person
+142585,000000142585.jpg,5,7,bus|car|motorcycle|person|truck
+142790,000000142790.jpg,3,4,person|skis|snowboard
+146489,000000146489.jpg,5,6,bottle|cell phone|dining table|pizza|wine glass
+147740,000000147740.jpg,5,11,banana|car|handbag|motorcycle|person
+148999,000000148999.jpg,3,4,horse|person|train
+156643,000000156643.jpg,7,13,bottle|cake|chair|cup|dining table|person|teddy bear
+157807,000000157807.jpg,3,3,cat|sink|toilet
+158660,000000158660.jpg,5,10,apple|banana|bowl|oven|person
+159977,000000159977.jpg,2,2,giraffe|zebra
+160556,000000160556.jpg,5,5,keyboard|microwave|person|teddy bear|tv
+160728,000000160728.jpg,3,5,boat|person|surfboard
+163290,000000163290.jpg,2,2,giraffe|zebra
+165831,000000165831.jpg,5,22,bottle|bowl|broccoli|carrot|dining table
+166478,000000166478.jpg,5,5,book|cell phone|couch|laptop|person
+167572,000000167572.jpg,8,13,bowl|chair|cup|dining table|knife|orange|person|sandwich
+168337,000000168337.jpg,3,4,fire hydrant|person|suitcase
+169076,000000169076.jpg,5,6,bed|cat|dog|person|tv
+172595,000000172595.jpg,6,8,backpack|chair|handbag|keyboard|laptop|tv
+172935,000000172935.jpg,3,5,boat|person|skis
+173004,000000173004.jpg,7,13,bottle|chair|cup|dining table|fork|knife|pizza
+173008,000000173008.jpg,5,7,banana|microwave|oven|person|toaster
+177015,000000177015.jpg,5,6,cat|couch|laptop|person|refrigerator
+178028,000000178028.jpg,3,3,hair drier|sink|wine glass
+179285,000000179285.jpg,2,2,sports ball|tennis racket
+179392,000000179392.jpg,5,6,book|cat|dog|keyboard|tv
+181542,000000181542.jpg,5,12,bus|car|motorcycle|person|truck
+182021,000000182021.jpg,3,4,baseball bat|baseball glove|person
+182611,000000182611.jpg,7,13,bowl|cake|cup|dining table|oven|person|sandwich
+186422,000000186422.jpg,2,2,bear|bird
+189436,000000189436.jpg,4,5,dining table|teddy bear|tie|tv
+189475,000000189475.jpg,9,28,bottle|chair|cup|dining table|knife|person|potted plant|refrigerator|vase
+189752,000000189752.jpg,8,12,chair|cup|dining table|fork|knife|person|pizza|wine glass
+190236,000000190236.jpg,6,8,backpack|chair|laptop|potted plant|sports ball|tv
+191580,000000191580.jpg,7,9,bottle|broccoli|chair|dining table|fork|knife|sandwich
+192871,000000192871.jpg,5,10,apple|banana|bowl|dining table|orange
+192904,000000192904.jpg,4,5,bed|cup|donut|spoon
+193162,000000193162.jpg,4,5,cow|dog|person|sheep
+193926,000000193926.jpg,7,12,apple|backpack|banana|bicycle|bowl|orange|person
+194724,000000194724.jpg,9,12,book|bottle|cell phone|chair|cup|dining table|fork|pizza|refrigerator
+203095,000000203095.jpg,4,5,apple|broccoli|carrot|oven
+204871,000000204871.jpg,3,5,bus|car|fire hydrant
+205401,000000205401.jpg,2,2,airplane|boat
+206487,000000206487.jpg,5,6,bus|car|motorcycle|person|truck
+210032,000000210032.jpg,7,9,bird|chair|dining table|fork|knife|person|sandwich
+210520,000000210520.jpg,8,11,bowl|cup|dining table|fork|knife|spoon|vase|wine glass
+214720,000000214720.jpg,7,10,cake|chair|couch|dining table|knife|person|potted plant
+215723,000000215723.jpg,5,6,car|person|traffic light|truck|umbrella
+215778,000000215778.jpg,5,9,book|cup|keyboard|laptop|mouse
+222094,000000222094.jpg,3,3,car|stop sign|truck
+223182,000000223182.jpg,5,8,bench|bottle|chair|person|tennis racket
+225757,000000225757.jpg,4,6,keyboard|laptop|mouse|tv
+226147,000000226147.jpg,9,15,backpack|chair|cup|dining table|handbag|knife|person|sandwich|vase
+227399,000000227399.jpg,4,8,bicycle|motorcycle|person|train
+229997,000000229997.jpg,2,6,bear|bird
+231822,000000231822.jpg,9,11,bottle|bowl|broccoli|cake|cup|dining table|fork|sandwich|spoon
+233567,000000233567.jpg,2,7,cow|sheep
+235241,000000235241.jpg,3,5,frisbee|person|umbrella
+237864,000000237864.jpg,2,2,dog|elephant
+239773,000000239773.jpg,3,5,baseball bat|baseball glove|person
+241319,000000241319.jpg,5,9,bottle|cup|handbag|sink|toothbrush
+245576,000000245576.jpg,6,6,cat|cell phone|cup|keyboard|scissors|tv
+248314,000000248314.jpg,7,8,bottle|bowl|chair|keyboard|laptop|mouse|spoon
+253452,000000253452.jpg,7,12,cake|carrot|cup|dining table|donut|fork|knife
+257169,000000257169.jpg,4,4,hair drier|handbag|person|toilet
+259640,000000259640.jpg,5,11,bicycle|handbag|orange|person|truck
+259690,000000259690.jpg,6,7,baseball bat|bench|bus|car|chair|person
+260470,000000260470.jpg,4,8,cake|car|donut|person
+261097,000000261097.jpg,4,6,bench|chair|person|tennis racket
+263966,000000263966.jpg,3,3,horse|person|sheep
+268729,000000268729.jpg,2,5,giraffe|zebra
+273711,000000273711.jpg,8,23,apple|bowl|chair|cup|dining table|person|sandwich|spoon
+276024,000000276024.jpg,3,6,cow|horse|person
+278463,000000278463.jpg,6,6,book|bottle|cat|cup|laptop|potted plant
+279278,000000279278.jpg,5,18,bicycle|cup|dog|person|skateboard
+279714,000000279714.jpg,3,4,baseball bat|car|parking meter
+286553,000000286553.jpg,7,11,bottle|chair|dining table|fork|person|pizza|umbrella
+288685,000000288685.jpg,4,16,bench|dog|person|sheep
+289393,000000289393.jpg,4,4,bird|cow|giraffe|potted plant
+293324,000000293324.jpg,3,5,airplane|bus|truck
+293625,000000293625.jpg,5,6,couch|person|potted plant|remote|wine glass
+293858,000000293858.jpg,6,8,bottle|carrot|chair|cup|dining table|hot dog
+301061,000000301061.jpg,3,3,elephant|person|truck
+302107,000000302107.jpg,3,4,baseball bat|baseball glove|person
+304984,000000304984.jpg,6,8,bowl|cake|fork|orange|sandwich|wine glass
+308476,000000308476.jpg,2,2,bear|sports ball
+309484,000000309484.jpg,3,3,dog|person|toothbrush
+311295,000000311295.jpg,2,2,giraffe|zebra
+312237,000000312237.jpg,3,3,kite|person|umbrella
+312421,000000312421.jpg,5,12,dining table|motorcycle|person|suitcase|umbrella
+318114,000000318114.jpg,6,6,bowl|cake|cup|dining table|fork|orange
+319696,000000319696.jpg,4,4,bottle|microwave|potted plant|teddy bear
+320664,000000320664.jpg,5,5,dining table|fork|hot dog|knife|spoon
+322163,000000322163.jpg,6,14,bottle|bowl|oven|person|pizza|potted plant
+322959,000000322959.jpg,7,8,apple|banana|bowl|dining table|fork|knife|orange
+327592,000000327592.jpg,4,4,cake|clock|person|spoon
+327769,000000327769.jpg,5,6,bottle|cat|cup|sink|toilet
+331817,000000331817.jpg,8,16,bowl|cake|dining table|knife|person|potted plant|tv|wine glass
+334399,000000334399.jpg,4,6,book|clock|handbag|person
+336232,000000336232.jpg,5,14,bus|car|motorcycle|person|truck
+336356,000000336356.jpg,7,11,bottle|dining table|fork|knife|person|pizza|wine glass
+345027,000000345027.jpg,4,5,bench|boat|motorcycle|truck
+348481,000000348481.jpg,5,6,book|cell phone|laptop|mouse|remote
+349480,000000349480.jpg,4,6,banana|handbag|potted plant|teddy bear
+350002,000000350002.jpg,2,2,hair drier|person
+350122,000000350122.jpg,4,10,bicycle|bus|person|train
+355325,000000355325.jpg,7,10,bowl|cup|dining table|person|pizza|spoon|wine glass
+356612,000000356612.jpg,6,13,bicycle|bus|car|cow|person|truck
+357459,000000357459.jpg,3,3,dog|frisbee|person
+357816,000000357816.jpg,5,8,baseball bat|bench|car|person|umbrella
+365385,000000365385.jpg,3,6,cup|sink|toothbrush
+365387,000000365387.jpg,3,3,bed|sink|toilet
+366884,000000366884.jpg,5,6,bed|chair|dog|person|suitcase
+367680,000000367680.jpg,4,5,bus|car|horse|truck
+369751,000000369751.jpg,3,6,car|parking meter|stop sign
+370478,000000370478.jpg,4,4,backpack|bed|laptop|suitcase
+371677,000000371677.jpg,6,8,cup|keyboard|laptop|mouse|teddy bear|tv
+375278,000000375278.jpg,5,6,book|cat|dog|person|suitcase
+376322,000000376322.jpg,8,19,bottle|cell phone|cup|dining table|fork|person|spoon|wine glass
+377486,000000377486.jpg,3,4,cow|horse|person
+377882,000000377882.jpg,2,6,boat|surfboard
+379533,000000379533.jpg,2,2,elephant|zebra
+382030,000000382030.jpg,4,4,dining table|potted plant|sports ball|umbrella
+384661,000000384661.jpg,3,3,clock|oven|refrigerator
+385029,000000385029.jpg,8,10,bottle|bowl|dining table|fork|person|pizza|spoon|wine glass
+387098,000000387098.jpg,6,9,book|bottle|cup|keyboard|laptop|tv
+387916,000000387916.jpg,3,11,person|skis|snowboard
+388903,000000388903.jpg,5,8,apple|bicycle|handbag|person|suitcase
+389381,000000389381.jpg,5,6,apple|bowl|broccoli|carrot|dining table
+393569,000000393569.jpg,6,8,backpack|bed|laptop|person|sink|toilet
+394510,000000394510.jpg,4,6,bicycle|car|person|skateboard
+396729,000000396729.jpg,5,5,bed|book|bowl|cell phone|remote
+397303,000000397303.jpg,6,20,chair|dining table|handbag|laptop|person|tie
+397354,000000397354.jpg,6,12,chair|dining table|microwave|oven|person|refrigerator
+405432,000000405432.jpg,3,4,dining table|donut|remote
+405691,000000405691.jpg,7,10,bottle|bowl|dining table|fork|potted plant|vase|wine glass
+407298,000000407298.jpg,3,3,baseball glove|person|sports ball
+407614,000000407614.jpg,5,5,chair|oven|potted plant|refrigerator|surfboard
+407825,000000407825.jpg,5,5,apple|bird|bowl|clock|potted plant
+411530,000000411530.jpg,3,6,person|skis|snowboard
+413247,000000413247.jpg,5,5,backpack|book|bottle|laptop|mouse
+416885,000000416885.jpg,8,9,car|dining table|donut|fork|knife|sandwich|spoon|wine glass
+419312,000000419312.jpg,7,10,bowl|cake|carrot|cup|dining table|fork|knife
+419653,000000419653.jpg,7,11,bottle|bowl|chair|dining table|microwave|oven|tv
+419974,000000419974.jpg,10,12,bench|bottle|cup|dining table|dog|knife|oven|person|potted plant|wine glass
+424162,000000424162.jpg,6,10,backpack|bicycle|car|dog|person|truck
+425221,000000425221.jpg,4,11,airplane|bench|chair|person
+425226,000000425226.jpg,4,4,microwave|person|refrigerator|vase
+427256,000000427256.jpg,3,15,baseball bat|baseball glove|person
+428454,000000428454.jpg,3,3,kite|person|snowboard
+433243,000000433243.jpg,2,2,giraffe|zebra
+434204,000000434204.jpg,4,6,backpack|bench|person|skateboard
+437239,000000437239.jpg,4,7,backpack|bench|frisbee|person
+438226,000000438226.jpg,5,6,dining table|fork|hot dog|sandwich|wine glass
+441553,000000441553.jpg,3,10,person|traffic light|train
+442323,000000442323.jpg,4,4,bed|chair|suitcase|tv
+445722,000000445722.jpg,4,5,backpack|boat|person|suitcase
+445792,000000445792.jpg,5,6,cell phone|couch|person|potted plant|remote
+447465,000000447465.jpg,3,4,person|skis|snowboard
+455937,000000455937.jpg,7,9,book|chair|couch|handbag|person|suitcase|tv
+459500,000000459500.jpg,2,3,bird|clock
+460494,000000460494.jpg,7,9,bowl|broccoli|carrot|cup|dining table|fork|knife
+462614,000000462614.jpg,4,4,chair|potted plant|sink|toilet
+462904,000000462904.jpg,6,8,chair|dining table|horse|person|potted plant|umbrella
+463802,000000463802.jpg,3,3,person|teddy bear|tennis racket
+466125,000000466125.jpg,7,9,backpack|book|chair|dining table|laptop|person|umbrella
+470779,000000470779.jpg,3,9,person|skis|snowboard
+470924,000000470924.jpg,9,21,car|chair|cup|dining table|fork|knife|person|pizza|wine glass
+471869,000000471869.jpg,3,3,couch|teddy bear|tie
+472046,000000472046.jpg,6,7,chair|couch|dining table|oven|sink|vase
+473869,000000473869.jpg,7,7,bottle|bowl|cup|person|spoon|vase|wine glass
+475484,000000475484.jpg,3,4,car|parking meter|traffic light
+475572,000000475572.jpg,5,6,bench|person|potted plant|teddy bear|vase
+476810,000000476810.jpg,5,6,bed|book|cat|remote|tv
+477955,000000477955.jpg,3,3,kite|person|surfboard
+478721,000000478721.jpg,3,5,kite|person|truck
+479448,000000479448.jpg,5,17,banana|cup|orange|pizza|spoon
+480122,000000480122.jpg,7,12,banana|bowl|chair|dining table|oven|refrigerator|sink
+480944,000000480944.jpg,4,5,bus|car|stop sign|traffic light
+482275,000000482275.jpg,4,6,cake|person|tie|vase
+482719,000000482719.jpg,5,6,apple|banana|bowl|chair|microwave
+486046,000000486046.jpg,2,3,giraffe|zebra
+491008,000000491008.jpg,6,11,boat|chair|dining table|person|pizza|potted plant
+491366,000000491366.jpg,4,5,clock|couch|person|tv
+492362,000000492362.jpg,4,7,backpack|person|skateboard|umbrella
+495146,000000495146.jpg,5,9,boat|car|person|train|truck
+496954,000000496954.jpg,5,6,bottle|bowl|cake|fork|orange
+507223,000000507223.jpg,3,7,baseball bat|baseball glove|person
+508917,000000508917.jpg,3,4,clock|person|train
+509131,000000509131.jpg,4,9,apple|banana|orange|potted plant
+509735,000000509735.jpg,2,4,giraffe|zebra
+513580,000000513580.jpg,3,3,airplane|motorcycle|person
+519491,000000519491.jpg,2,2,bird|clock
+520009,000000520009.jpg,4,4,bus|car|person|traffic light
+524456,000000524456.jpg,5,6,handbag|keyboard|laptop|mouse|person
+526103,000000526103.jpg,2,3,elephant|umbrella
+529762,000000529762.jpg,7,7,book|bowl|cell phone|dining table|person|sandwich|wine glass
+530975,000000530975.jpg,7,14,chair|dining table|fork|hot dog|person|potted plant|umbrella
+532481,000000532481.jpg,3,3,kite|person|surfboard
+533206,000000533206.jpg,6,8,bottle|bowl|fork|knife|sandwich|wine glass
+542625,000000542625.jpg,4,6,bird|car|parking meter|truck
+542776,000000542776.jpg,4,4,bed|bird|book|person
+547336,000000547336.jpg,4,4,book|fire hydrant|handbag|person
+549220,000000549220.jpg,4,6,bench|dog|person|skateboard
+550322,000000550322.jpg,4,6,cup|dining table|scissors|spoon
+551660,000000551660.jpg,6,11,apple|bowl|broccoli|cup|orange|spoon
+554291,000000554291.jpg,7,8,bowl|cat|chair|couch|dining table|dog|mouse
+555009,000000555009.jpg,6,9,bottle|cup|keyboard|laptop|mouse|tv
+555050,000000555050.jpg,4,4,car|couch|cow|traffic light
+557916,000000557916.jpg,4,4,bed|person|teddy bear|vase
+560474,000000560474.jpg,4,12,car|person|toothbrush|umbrella
+561958,000000561958.jpg,3,9,person|skis|snowboard
+562843,000000562843.jpg,3,3,cell phone|cup|scissors
+565153,000000565153.jpg,2,2,parking meter|stop sign
+566282,000000566282.jpg,4,5,car|person|sports ball|tie
+567898,000000567898.jpg,4,13,bowl|cake|carrot|orange
+569030,000000569030.jpg,5,7,bench|car|fire hydrant|person|truck
+569976,000000569976.jpg,3,7,chair|hair drier|person
+570782,000000570782.jpg,4,7,bottle|keyboard|laptop|remote
+571313,000000571313.jpg,7,7,bed|chair|dining table|keyboard|microwave|refrigerator|tv
+571598,000000571598.jpg,3,8,person|remote|tie
+571804,000000571804.jpg,4,8,bowl|sink|toilet|vase
+571857,000000571857.jpg,4,6,airplane|bicycle|chair|person
+572408,000000572408.jpg,2,3,cow|sheep
+572517,000000572517.jpg,2,2,bear|bird
+572678,000000572678.jpg,6,11,chair|couch|dining table|potted plant|vase|wine glass
+577932,000000577932.jpg,6,8,backpack|bicycle|car|handbag|person|umbrella
+578922,000000578922.jpg,5,6,bottle|cup|potted plant|toothbrush|vase
+579902,000000579902.jpg,4,7,car|motorcycle|person|skateboard
