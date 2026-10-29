@@ -279,3 +279,126 @@ The next task is **Step 5: Dataset Validation**.
 No image corruptions, restoration experiments, VLM inference, or hallucination evaluations have been implemented yet.
 
 The current subset is an initial experimental dataset and may be refined after validation.
+## Team Contributions and Remaining Work
+
+### Current Progress
+
+We have completed the initial dataset preparation and question generation for our VLM robustness project.
+
+**Completed work:**
+- Downloaded and explored the MS COCO 2017 validation dataset.
+- Selected and validated 300 images covering all 80 COCO object categories.
+- Generated 1,200 POPE-inspired object-presence questions (600 positive and 600 negative).
+- Developed a Streamlit application for manually verifying negative questions.
+- Reviewed 305 out of 600 negative questions.
+
+**Current negative-question review status:**
+
+| Review Status | Count |
+|---|---:|
+| Confirmed absent | 303 |
+| Uncertain | 2 |
+| Pending | 295 |
+| **Total** | **600** |
+
+### Tasks for Teammates
+
+The next task is to finish verifying the remaining 295 negative questions.
+
+We plan to divide the pending questions as follows:
+
+| Reviewer | Assignment | Status |
+|---|---|---|
+| Initial reviewer | 305 questions | Completed |
+| Teammate 1 | 148 pending questions | Not started |
+| Teammate 2 | 147 pending questions | Not started |
+
+These assignments are planned. Separate review files still need to be generated before both teammates start working independently.
+
+### How to Run the Review Application
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/SatwikaKandula/VLM-Robustness-Restoration.git
+cd VLM-Robustness-Restoration
+```
+
+Since the repository is private, teammates must have collaborator access.
+
+**2. Prepare the dataset**
+
+Download the MS COCO 2017 validation images and annotations from [COCO](https://cocodataset.org/).
+
+Extract the files into:
+
+```text
+data/raw/val2017/
+data/raw/annotations/
+```
+
+Generate the same selected image subset:
+
+```bash
+python scripts/select_coco_subset.py
+```
+
+The selected images will be available in `data/subset/images/`.
+
+**3. Set up the Python environment**
+
+Python 3.12 is recommended.
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install streamlit pillow matplotlib
+```
+
+**4. Launch the review application**
+
+```bash
+python -m streamlit run scripts/review_questions_app.py
+```
+
+Open `http://localhost:8501` in your browser.
+
+The application displays the COCO image and its corresponding negative question.
+
+**5. Review the questions**
+
+For each assigned question, choose one of the following:
+
+- `confirmed_absent`: The object is not visibly present.
+- `present`: The object is visible even though it was not annotated.
+- `uncertain`: The object is difficult to identify or its presence is ambiguous.
+
+Click **Save & Next** to save the decision and continue.
+
+Reviewers should use the original, clean COCO images when verifying questions.
+
+### Important: Avoid Overwriting Review Progress
+
+The current Streamlit application reads and writes:
+
+`data/subset/negative_question_review.csv`
+
+This file already contains 305 reviewed questions.
+
+Do not regenerate or overwrite this file.
+
+Before teammates begin independent reviews, we need to create separate assignment files and update the application to load the appropriate file for each reviewer.
+
+Once both teammates complete their assignments, their results will be merged into the master review CSV using `question_id`.
+
+### Next Steps After Question Verification
+
+Once the remaining questions have been reviewed, the team will:
+
+1. Finalize the verified question dataset and resolve or exclude uncertain cases.
+2. Implement image corruptions, including blur, low-light, and additional corruption types.
+3. Apply image restoration methods such as Restormer and Zero-DCE.
+4. Evaluate VLM responses using the same questions across original, corrupted, and restored images.
+5. Compare hallucination rate, accuracy, PSNR, SSIM, and statistical results.
+
+**Current priority:** Complete negative-question verification before finalizing the hallucination evaluation dataset.
