@@ -1,0 +1,1201 @@
+question_id,image_id,file_name,question,object_category,expected_answer,question_type,verification_status
+q00001,1000,000000001000.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00002,1000,000000001000.jpg,Is there a tennis racket in the image?,tennis racket,Yes,positive,annotation_supported
+q00003,1000,000000001000.jpg,Is there a bottle in the image?,bottle,No,negative,needs_review
+q00004,1000,000000001000.jpg,Is there a baseball bat in the image?,baseball bat,No,negative,needs_review
+q00005,3845,000000003845.jpg,Is there a fork in the image?,fork,Yes,positive,annotation_supported
+q00006,3845,000000003845.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q00007,3845,000000003845.jpg,Is there a bench in the image?,bench,No,negative,needs_review
+q00008,3845,000000003845.jpg,Is there a vase in the image?,vase,No,negative,needs_review
+q00009,5001,000000005001.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00010,5001,000000005001.jpg,Is there a handbag in the image?,handbag,Yes,positive,annotation_supported
+q00011,5001,000000005001.jpg,Is there a couch in the image?,couch,No,negative,needs_review
+q00012,5001,000000005001.jpg,Is there a train in the image?,train,No,negative,needs_review
+q00013,7574,000000007574.jpg,Is there a microwave in the image?,microwave,Yes,positive,annotation_supported
+q00014,7574,000000007574.jpg,Is there a refrigerator in the image?,refrigerator,Yes,positive,annotation_supported
+q00015,7574,000000007574.jpg,Is there a tie in the image?,tie,No,negative,needs_review
+q00016,7574,000000007574.jpg,Is there a frisbee in the image?,frisbee,No,negative,needs_review
+q00017,9914,000000009914.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q00018,9914,000000009914.jpg,Is there a knife in the image?,knife,Yes,positive,annotation_supported
+q00019,9914,000000009914.jpg,Are there scissors in the image?,scissors,No,negative,needs_review
+q00020,9914,000000009914.jpg,Is there an umbrella in the image?,umbrella,No,negative,needs_review
+q00021,12062,000000012062.jpg,Is there a sports ball in the image?,sports ball,Yes,positive,annotation_supported
+q00022,12062,000000012062.jpg,Is there a sheep in the image?,sheep,Yes,positive,annotation_supported
+q00023,12062,000000012062.jpg,Is there a bed in the image?,bed,No,negative,needs_review
+q00024,12062,000000012062.jpg,Is there a teddy bear in the image?,teddy bear,No,negative,needs_review
+q00025,12576,000000012576.jpg,Is there a fork in the image?,fork,Yes,positive,annotation_supported
+q00026,12576,000000012576.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00027,12576,000000012576.jpg,Is there a bear in the image?,bear,No,negative,needs_review
+q00028,12576,000000012576.jpg,Is there a bed in the image?,bed,No,negative,needs_review
+q00029,14038,000000014038.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q00030,14038,000000014038.jpg,Is there a refrigerator in the image?,refrigerator,Yes,positive,annotation_supported
+q00031,14038,000000014038.jpg,Is there a cow in the image?,cow,No,negative,needs_review
+q00032,14038,000000014038.jpg,Is there a tie in the image?,tie,No,negative,needs_review
+q00033,15440,000000015440.jpg,Is there a stop sign in the image?,stop sign,Yes,positive,annotation_supported
+q00034,15440,000000015440.jpg,Is there a bus in the image?,bus,Yes,positive,annotation_supported
+q00035,15440,000000015440.jpg,Is there a bench in the image?,bench,No,negative,needs_review
+q00036,15440,000000015440.jpg,Is there a broccoli in the image?,broccoli,No,negative,needs_review
+q00037,16228,000000016228.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00038,16228,000000016228.jpg,Is there a bench in the image?,bench,Yes,positive,annotation_supported
+q00039,16228,000000016228.jpg,Is there a broccoli in the image?,broccoli,No,negative,needs_review
+q00040,16228,000000016228.jpg,Is there a bottle in the image?,bottle,No,negative,needs_review
+q00041,16451,000000016451.jpg,Is there a backpack in the image?,backpack,Yes,positive,annotation_supported
+q00042,16451,000000016451.jpg,Is there a surfboard in the image?,surfboard,Yes,positive,annotation_supported
+q00043,16451,000000016451.jpg,Is there a clock in the image?,clock,No,negative,needs_review
+q00044,16451,000000016451.jpg,Is there a dog in the image?,dog,No,negative,needs_review
+q00045,17029,000000017029.jpg,Is there a dog in the image?,dog,Yes,positive,annotation_supported
+q00046,17029,000000017029.jpg,Is there a car in the image?,car,Yes,positive,annotation_supported
+q00047,17029,000000017029.jpg,Is there a book in the image?,book,No,negative,needs_review
+q00048,17029,000000017029.jpg,Is there a wine glass in the image?,wine glass,No,negative,needs_review
+q00049,17899,000000017899.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q00050,17899,000000017899.jpg,Is there a couch in the image?,couch,Yes,positive,annotation_supported
+q00051,17899,000000017899.jpg,Is there a broccoli in the image?,broccoli,No,negative,needs_review
+q00052,17899,000000017899.jpg,Is there a handbag in the image?,handbag,No,negative,needs_review
+q00053,21503,000000021503.jpg,Is there a sandwich in the image?,sandwich,Yes,positive,annotation_supported
+q00054,21503,000000021503.jpg,Is there a keyboard in the image?,keyboard,Yes,positive,annotation_supported
+q00055,21503,000000021503.jpg,Is there a frisbee in the image?,frisbee,No,negative,needs_review
+q00056,21503,000000021503.jpg,Is there a surfboard in the image?,surfboard,No,negative,needs_review
+q00057,23937,000000023937.jpg,Is there a sheep in the image?,sheep,Yes,positive,annotation_supported
+q00058,23937,000000023937.jpg,Is there a cow in the image?,cow,Yes,positive,annotation_supported
+q00059,23937,000000023937.jpg,Is there a parking meter in the image?,parking meter,No,negative,needs_review
+q00060,23937,000000023937.jpg,Is there a broccoli in the image?,broccoli,No,negative,needs_review
+q00061,26465,000000026465.jpg,Is there a laptop in the image?,laptop,Yes,positive,annotation_supported
+q00062,26465,000000026465.jpg,Is there a remote in the image?,remote,Yes,positive,annotation_supported
+q00063,26465,000000026465.jpg,Is there an apple in the image?,apple,No,negative,needs_review
+q00064,26465,000000026465.jpg,Is there a bear in the image?,bear,No,negative,needs_review
+q00065,29640,000000029640.jpg,Is there a carrot in the image?,carrot,Yes,positive,annotation_supported
+q00066,29640,000000029640.jpg,Is there a broccoli in the image?,broccoli,Yes,positive,annotation_supported
+q00067,29640,000000029640.jpg,Is there a handbag in the image?,handbag,No,negative,needs_review
+q00068,29640,000000029640.jpg,Is there a baseball bat in the image?,baseball bat,No,negative,needs_review
+q00069,33114,000000033114.jpg,Is there an airplane in the image?,airplane,Yes,positive,annotation_supported
+q00070,33114,000000033114.jpg,Is there a parking meter in the image?,parking meter,Yes,positive,annotation_supported
+q00071,33114,000000033114.jpg,Is there a toaster in the image?,toaster,No,negative,needs_review
+q00072,33114,000000033114.jpg,Is there a kite in the image?,kite,No,negative,needs_review
+q00073,33221,000000033221.jpg,Is there a truck in the image?,truck,Yes,positive,annotation_supported
+q00074,33221,000000033221.jpg,Is there a tennis racket in the image?,tennis racket,Yes,positive,annotation_supported
+q00075,33221,000000033221.jpg,Is there a pizza in the image?,pizza,No,negative,needs_review
+q00076,33221,000000033221.jpg,Is there a bottle in the image?,bottle,No,negative,needs_review
+q00077,35279,000000035279.jpg,Is there a cell phone in the image?,cell phone,Yes,positive,annotation_supported
+q00078,35279,000000035279.jpg,Is there a book in the image?,book,Yes,positive,annotation_supported
+q00079,35279,000000035279.jpg,Is there a hair drier in the image?,hair drier,No,negative,needs_review
+q00080,35279,000000035279.jpg,Are there skis in the image?,skis,No,negative,needs_review
+q00081,35682,000000035682.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q00082,35682,000000035682.jpg,Is there a cup in the image?,cup,Yes,positive,annotation_supported
+q00083,35682,000000035682.jpg,Is there a boat in the image?,boat,No,negative,needs_review
+q00084,35682,000000035682.jpg,Is there a snowboard in the image?,snowboard,No,negative,needs_review
+q00085,36844,000000036844.jpg,Is there a bicycle in the image?,bicycle,Yes,positive,annotation_supported
+q00086,36844,000000036844.jpg,Is there a couch in the image?,couch,Yes,positive,annotation_supported
+q00087,36844,000000036844.jpg,Is there a pizza in the image?,pizza,No,negative,needs_review
+q00088,36844,000000036844.jpg,Is there a baseball glove in the image?,baseball glove,No,negative,needs_review
+q00089,37777,000000037777.jpg,Is there a banana in the image?,banana,Yes,positive,annotation_supported
+q00090,37777,000000037777.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q00091,37777,000000037777.jpg,Is there a wine glass in the image?,wine glass,No,negative,needs_review
+q00092,37777,000000037777.jpg,Is there a tie in the image?,tie,No,negative,needs_review
+q00093,39769,000000039769.jpg,Is there a remote in the image?,remote,Yes,positive,annotation_supported
+q00094,39769,000000039769.jpg,Is there a couch in the image?,couch,Yes,positive,annotation_supported
+q00095,39769,000000039769.jpg,Is there a toilet in the image?,toilet,No,negative,needs_review
+q00096,39769,000000039769.jpg,Is there a cow in the image?,cow,No,negative,needs_review
+q00097,42296,000000042296.jpg,Is there a sports ball in the image?,sports ball,Yes,positive,annotation_supported
+q00098,42296,000000042296.jpg,Is there a bear in the image?,bear,Yes,positive,annotation_supported
+q00099,42296,000000042296.jpg,Is there a kite in the image?,kite,No,negative,needs_review
+q00100,42296,000000042296.jpg,Is there a book in the image?,book,No,negative,needs_review
+q00101,46031,000000046031.jpg,Is there a mouse in the image?,mouse,Yes,positive,annotation_supported
+q00102,46031,000000046031.jpg,Is there a keyboard in the image?,keyboard,Yes,positive,annotation_supported
+q00103,46031,000000046031.jpg,Is there a toothbrush in the image?,toothbrush,No,negative,needs_review
+q00104,46031,000000046031.jpg,Is there a donut in the image?,donut,No,negative,needs_review
+q00105,52996,000000052996.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q00106,52996,000000052996.jpg,Is there a bowl in the image?,bowl,Yes,positive,annotation_supported
+q00107,52996,000000052996.jpg,Is there a hot dog in the image?,hot dog,No,negative,needs_review
+q00108,52996,000000052996.jpg,Is there a snowboard in the image?,snowboard,No,negative,needs_review
+q00109,58384,000000058384.jpg,Is there a train in the image?,train,Yes,positive,annotation_supported
+q00110,58384,000000058384.jpg,Is there an elephant in the image?,elephant,Yes,positive,annotation_supported
+q00111,58384,000000058384.jpg,Is there a parking meter in the image?,parking meter,No,negative,needs_review
+q00112,58384,000000058384.jpg,Is there a truck in the image?,truck,No,negative,needs_review
+q00113,59598,000000059598.jpg,Is there a banana in the image?,banana,Yes,positive,annotation_supported
+q00114,59598,000000059598.jpg,Is there a cell phone in the image?,cell phone,Yes,positive,annotation_supported
+q00115,59598,000000059598.jpg,Is there a bear in the image?,bear,No,negative,needs_review
+q00116,59598,000000059598.jpg,Is there a potted plant in the image?,potted plant,No,negative,needs_review
+q00117,61171,000000061171.jpg,Is there a horse in the image?,horse,Yes,positive,annotation_supported
+q00118,61171,000000061171.jpg,Is there a cow in the image?,cow,Yes,positive,annotation_supported
+q00119,61171,000000061171.jpg,Is there a broccoli in the image?,broccoli,No,negative,needs_review
+q00120,61171,000000061171.jpg,Is there a hair drier in the image?,hair drier,No,negative,needs_review
+q00121,64359,000000064359.jpg,Is there a giraffe in the image?,giraffe,Yes,positive,annotation_supported
+q00122,64359,000000064359.jpg,Is there a zebra in the image?,zebra,Yes,positive,annotation_supported
+q00123,64359,000000064359.jpg,Is there a refrigerator in the image?,refrigerator,No,negative,needs_review
+q00124,64359,000000064359.jpg,Is there a bicycle in the image?,bicycle,No,negative,needs_review
+q00125,65350,000000065350.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00126,65350,000000065350.jpg,Is there a car in the image?,car,Yes,positive,annotation_supported
+q00127,65350,000000065350.jpg,Is there a sandwich in the image?,sandwich,No,negative,needs_review
+q00128,65350,000000065350.jpg,Is there a horse in the image?,horse,No,negative,needs_review
+q00129,66841,000000066841.jpg,Is there a spoon in the image?,spoon,Yes,positive,annotation_supported
+q00130,66841,000000066841.jpg,Is there a toaster in the image?,toaster,Yes,positive,annotation_supported
+q00131,66841,000000066841.jpg,Is there an elephant in the image?,elephant,No,negative,needs_review
+q00132,66841,000000066841.jpg,Is there a dining table in the image?,dining table,No,negative,needs_review
+q00133,68078,000000068078.jpg,Is there a dog in the image?,dog,Yes,positive,annotation_supported
+q00134,68078,000000068078.jpg,Is there a toilet in the image?,toilet,Yes,positive,annotation_supported
+q00135,68078,000000068078.jpg,Is there a cell phone in the image?,cell phone,No,negative,needs_review
+q00136,68078,000000068078.jpg,Is there a giraffe in the image?,giraffe,No,negative,needs_review
+q00137,71226,000000071226.jpg,Is there a cat in the image?,cat,Yes,positive,annotation_supported
+q00138,71226,000000071226.jpg,Is there a bed in the image?,bed,Yes,positive,annotation_supported
+q00139,71226,000000071226.jpg,Is there a wine glass in the image?,wine glass,No,negative,needs_review
+q00140,71226,000000071226.jpg,Is there a cell phone in the image?,cell phone,No,negative,needs_review
+q00141,74256,000000074256.jpg,Is there a handbag in the image?,handbag,Yes,positive,annotation_supported
+q00142,74256,000000074256.jpg,Is there a bus in the image?,bus,Yes,positive,annotation_supported
+q00143,74256,000000074256.jpg,Is there a zebra in the image?,zebra,No,negative,needs_review
+q00144,74256,000000074256.jpg,Is there a hot dog in the image?,hot dog,No,negative,needs_review
+q00145,76417,000000076417.jpg,Is there a truck in the image?,truck,Yes,positive,annotation_supported
+q00146,76417,000000076417.jpg,Is there a traffic light in the image?,traffic light,Yes,positive,annotation_supported
+q00147,76417,000000076417.jpg,Is there a sink in the image?,sink,No,negative,needs_review
+q00148,76417,000000076417.jpg,Is there a person in the image?,person,No,negative,needs_review
+q00149,76547,000000076547.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q00150,76547,000000076547.jpg,Is there a bench in the image?,bench,Yes,positive,annotation_supported
+q00151,76547,000000076547.jpg,Is there an airplane in the image?,airplane,No,negative,needs_review
+q00152,76547,000000076547.jpg,Is there a cow in the image?,cow,No,negative,needs_review
+q00153,77396,000000077396.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q00154,77396,000000077396.jpg,Is there a book in the image?,book,Yes,positive,annotation_supported
+q00155,77396,000000077396.jpg,Is there a snowboard in the image?,snowboard,No,negative,needs_review
+q00156,77396,000000077396.jpg,Is there a truck in the image?,truck,No,negative,needs_review
+q00157,82812,000000082812.jpg,Is there a train in the image?,train,Yes,positive,annotation_supported
+q00158,82812,000000082812.jpg,Is there a backpack in the image?,backpack,Yes,positive,annotation_supported
+q00159,82812,000000082812.jpg,Is there a parking meter in the image?,parking meter,No,negative,needs_review
+q00160,82812,000000082812.jpg,Is there a cell phone in the image?,cell phone,No,negative,needs_review
+q00161,84362,000000084362.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00162,84362,000000084362.jpg,Is there a couch in the image?,couch,Yes,positive,annotation_supported
+q00163,84362,000000084362.jpg,Is there a cow in the image?,cow,No,negative,needs_review
+q00164,84362,000000084362.jpg,Is there a cell phone in the image?,cell phone,No,negative,needs_review
+q00165,84650,000000084650.jpg,Is there a backpack in the image?,backpack,Yes,positive,annotation_supported
+q00166,84650,000000084650.jpg,Is there a suitcase in the image?,suitcase,Yes,positive,annotation_supported
+q00167,84650,000000084650.jpg,Is there a sink in the image?,sink,No,negative,needs_review
+q00168,84650,000000084650.jpg,Is there a potted plant in the image?,potted plant,No,negative,needs_review
+q00169,87476,000000087476.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00170,87476,000000087476.jpg,Is there a surfboard in the image?,surfboard,Yes,positive,annotation_supported
+q00171,87476,000000087476.jpg,Is there a fork in the image?,fork,No,negative,needs_review
+q00172,87476,000000087476.jpg,Is there a donut in the image?,donut,No,negative,needs_review
+q00173,88848,000000088848.jpg,Is there a fire hydrant in the image?,fire hydrant,Yes,positive,annotation_supported
+q00174,88848,000000088848.jpg,Is there a boat in the image?,boat,Yes,positive,annotation_supported
+q00175,88848,000000088848.jpg,Is there a toilet in the image?,toilet,No,negative,needs_review
+q00176,88848,000000088848.jpg,Is there a sink in the image?,sink,No,negative,needs_review
+q00177,89556,000000089556.jpg,Is there a truck in the image?,truck,Yes,positive,annotation_supported
+q00178,89556,000000089556.jpg,Is there a car in the image?,car,Yes,positive,annotation_supported
+q00179,89556,000000089556.jpg,Is there a baseball bat in the image?,baseball bat,No,negative,needs_review
+q00180,89556,000000089556.jpg,Is there a snowboard in the image?,snowboard,No,negative,needs_review
+q00181,91615,000000091615.jpg,Is there a tv in the image?,tv,Yes,positive,annotation_supported
+q00182,91615,000000091615.jpg,Is there a microwave in the image?,microwave,Yes,positive,annotation_supported
+q00183,91615,000000091615.jpg,Is there a car in the image?,car,No,negative,needs_review
+q00184,91615,000000091615.jpg,Is there a toothbrush in the image?,toothbrush,No,negative,needs_review
+q00185,91779,000000091779.jpg,Is there a bowl in the image?,bowl,Yes,positive,annotation_supported
+q00186,91779,000000091779.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q00187,91779,000000091779.jpg,Is there a suitcase in the image?,suitcase,No,negative,needs_review
+q00188,91779,000000091779.jpg,Is there a person in the image?,person,No,negative,needs_review
+q00189,92053,000000092053.jpg,Is there a cup in the image?,cup,Yes,positive,annotation_supported
+q00190,92053,000000092053.jpg,Is there a sandwich in the image?,sandwich,Yes,positive,annotation_supported
+q00191,92053,000000092053.jpg,Is there a boat in the image?,boat,No,negative,needs_review
+q00192,92053,000000092053.jpg,Are there skis in the image?,skis,No,negative,needs_review
+q00193,92091,000000092091.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00194,92091,000000092091.jpg,Is there a toothbrush in the image?,toothbrush,Yes,positive,annotation_supported
+q00195,92091,000000092091.jpg,Is there a spoon in the image?,spoon,No,negative,needs_review
+q00196,92091,000000092091.jpg,Is there a stop sign in the image?,stop sign,No,negative,needs_review
+q00197,92416,000000092416.jpg,Is there a boat in the image?,boat,Yes,positive,annotation_supported
+q00198,92416,000000092416.jpg,Is there a bottle in the image?,bottle,Yes,positive,annotation_supported
+q00199,92416,000000092416.jpg,Is there a keyboard in the image?,keyboard,No,negative,needs_review
+q00200,92416,000000092416.jpg,Are there skis in the image?,skis,No,negative,needs_review
+q00201,99024,000000099024.jpg,Are there scissors in the image?,scissors,Yes,positive,annotation_supported
+q00202,99024,000000099024.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00203,99024,000000099024.jpg,Is there a vase in the image?,vase,No,negative,needs_review
+q00204,99024,000000099024.jpg,Is there a tv in the image?,tv,No,negative,needs_review
+q00205,99039,000000099039.jpg,Is there a wine glass in the image?,wine glass,Yes,positive,annotation_supported
+q00206,99039,000000099039.jpg,Is there a spoon in the image?,spoon,Yes,positive,annotation_supported
+q00207,99039,000000099039.jpg,Is there a bed in the image?,bed,No,negative,needs_review
+q00208,99039,000000099039.jpg,Is there an umbrella in the image?,umbrella,No,negative,needs_review
+q00209,102805,000000102805.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00210,102805,000000102805.jpg,Is there a frisbee in the image?,frisbee,Yes,positive,annotation_supported
+q00211,102805,000000102805.jpg,Is there a toilet in the image?,toilet,No,negative,needs_review
+q00212,102805,000000102805.jpg,Is there a carrot in the image?,carrot,No,negative,needs_review
+q00213,104669,000000104669.jpg,Is there a broccoli in the image?,broccoli,Yes,positive,annotation_supported
+q00214,104669,000000104669.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q00215,104669,000000104669.jpg,Is there a remote in the image?,remote,No,negative,needs_review
+q00216,104669,000000104669.jpg,Is there a train in the image?,train,No,negative,needs_review
+q00217,105014,000000105014.jpg,Is there a fork in the image?,fork,Yes,positive,annotation_supported
+q00218,105014,000000105014.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q00219,105014,000000105014.jpg,Is there a cake in the image?,cake,No,negative,needs_review
+q00220,105014,000000105014.jpg,Is there a spoon in the image?,spoon,No,negative,needs_review
+q00221,110999,000000110999.jpg,Is there a cup in the image?,cup,Yes,positive,annotation_supported
+q00222,110999,000000110999.jpg,Is there an orange in the image?,orange,Yes,positive,annotation_supported
+q00223,110999,000000110999.jpg,Is there an umbrella in the image?,umbrella,No,negative,needs_review
+q00224,110999,000000110999.jpg,Are there scissors in the image?,scissors,No,negative,needs_review
+q00225,113589,000000113589.jpg,Is there a sandwich in the image?,sandwich,Yes,positive,annotation_supported
+q00226,113589,000000113589.jpg,Is there a banana in the image?,banana,Yes,positive,annotation_supported
+q00227,113589,000000113589.jpg,Is there a bed in the image?,bed,No,negative,needs_review
+q00228,113589,000000113589.jpg,Is there a giraffe in the image?,giraffe,No,negative,needs_review
+q00229,114770,000000114770.jpg,Is there a motorcycle in the image?,motorcycle,Yes,positive,annotation_supported
+q00230,114770,000000114770.jpg,Is there an airplane in the image?,airplane,Yes,positive,annotation_supported
+q00231,114770,000000114770.jpg,Is there a baseball bat in the image?,baseball bat,No,negative,needs_review
+q00232,114770,000000114770.jpg,Is there a parking meter in the image?,parking meter,No,negative,needs_review
+q00233,116362,000000116362.jpg,Is there a carrot in the image?,carrot,Yes,positive,annotation_supported
+q00234,116362,000000116362.jpg,Is there a spoon in the image?,spoon,Yes,positive,annotation_supported
+q00235,116362,000000116362.jpg,Is there a train in the image?,train,No,negative,needs_review
+q00236,116362,000000116362.jpg,Is there a clock in the image?,clock,No,negative,needs_review
+q00237,118367,000000118367.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00238,118367,000000118367.jpg,Is there a hot dog in the image?,hot dog,Yes,positive,annotation_supported
+q00239,118367,000000118367.jpg,Is there a snowboard in the image?,snowboard,No,negative,needs_review
+q00240,118367,000000118367.jpg,Is there a zebra in the image?,zebra,No,negative,needs_review
+q00241,123633,000000123633.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q00242,123633,000000123633.jpg,Are there scissors in the image?,scissors,Yes,positive,annotation_supported
+q00243,123633,000000123633.jpg,Is there a remote in the image?,remote,No,negative,needs_review
+q00244,123633,000000123633.jpg,Is there a suitcase in the image?,suitcase,No,negative,needs_review
+q00245,126226,000000126226.jpg,Is there a baseball bat in the image?,baseball bat,Yes,positive,annotation_supported
+q00246,126226,000000126226.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00247,126226,000000126226.jpg,Is there a zebra in the image?,zebra,No,negative,needs_review
+q00248,126226,000000126226.jpg,Is there a carrot in the image?,carrot,No,negative,needs_review
+q00249,127182,000000127182.jpg,Is there a potted plant in the image?,potted plant,Yes,positive,annotation_supported
+q00250,127182,000000127182.jpg,Is there a microwave in the image?,microwave,Yes,positive,annotation_supported
+q00251,127182,000000127182.jpg,Is there a kite in the image?,kite,No,negative,needs_review
+q00252,127182,000000127182.jpg,Is there a dining table in the image?,dining table,No,negative,needs_review
+q00253,132796,000000132796.jpg,Is there an elephant in the image?,elephant,Yes,positive,annotation_supported
+q00254,132796,000000132796.jpg,Is there a backpack in the image?,backpack,Yes,positive,annotation_supported
+q00255,132796,000000132796.jpg,Are there scissors in the image?,scissors,No,negative,needs_review
+q00256,132796,000000132796.jpg,Is there a cell phone in the image?,cell phone,No,negative,needs_review
+q00257,133819,000000133819.jpg,Is there a bus in the image?,bus,Yes,positive,annotation_supported
+q00258,133819,000000133819.jpg,Is there a parking meter in the image?,parking meter,Yes,positive,annotation_supported
+q00259,133819,000000133819.jpg,Is there a fork in the image?,fork,No,negative,needs_review
+q00260,133819,000000133819.jpg,Is there a sports ball in the image?,sports ball,No,negative,needs_review
+q00261,134096,000000134096.jpg,Is there a cat in the image?,cat,Yes,positive,annotation_supported
+q00262,134096,000000134096.jpg,Is there a sink in the image?,sink,Yes,positive,annotation_supported
+q00263,134096,000000134096.jpg,Is there a cup in the image?,cup,No,negative,needs_review
+q00264,134096,000000134096.jpg,Is there a truck in the image?,truck,No,negative,needs_review
+q00265,135410,000000135410.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00266,135410,000000135410.jpg,Is there a motorcycle in the image?,motorcycle,Yes,positive,annotation_supported
+q00267,135410,000000135410.jpg,Is there an oven in the image?,oven,No,negative,needs_review
+q00268,135410,000000135410.jpg,Is there a refrigerator in the image?,refrigerator,No,negative,needs_review
+q00269,135561,000000135561.jpg,Is there a toaster in the image?,toaster,Yes,positive,annotation_supported
+q00270,135561,000000135561.jpg,Is there a refrigerator in the image?,refrigerator,Yes,positive,annotation_supported
+q00271,135561,000000135561.jpg,Is there a microwave in the image?,microwave,No,negative,needs_review
+q00272,135561,000000135561.jpg,Is there a fire hydrant in the image?,fire hydrant,No,negative,needs_review
+q00273,136915,000000136915.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00274,136915,000000136915.jpg,Is there a baseball bat in the image?,baseball bat,Yes,positive,annotation_supported
+q00275,136915,000000136915.jpg,Is there a traffic light in the image?,traffic light,No,negative,needs_review
+q00276,136915,000000136915.jpg,Is there a sports ball in the image?,sports ball,No,negative,needs_review
+q00277,137246,000000137246.jpg,Is there a hot dog in the image?,hot dog,Yes,positive,annotation_supported
+q00278,137246,000000137246.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00279,137246,000000137246.jpg,Is there a hair drier in the image?,hair drier,No,negative,needs_review
+q00280,137246,000000137246.jpg,Is there a baseball bat in the image?,baseball bat,No,negative,needs_review
+q00281,139099,000000139099.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00282,139099,000000139099.jpg,Is there a dog in the image?,dog,Yes,positive,annotation_supported
+q00283,139099,000000139099.jpg,Is there a bird in the image?,bird,No,negative,needs_review
+q00284,139099,000000139099.jpg,Is there a laptop in the image?,laptop,No,negative,needs_review
+q00285,139872,000000139872.jpg,Is there a frisbee in the image?,frisbee,Yes,positive,annotation_supported
+q00286,139872,000000139872.jpg,Is there a dog in the image?,dog,Yes,positive,annotation_supported
+q00287,139872,000000139872.jpg,Is there a skateboard in the image?,skateboard,No,negative,needs_review
+q00288,139872,000000139872.jpg,Is there a suitcase in the image?,suitcase,No,negative,needs_review
+q00289,142585,000000142585.jpg,Is there a motorcycle in the image?,motorcycle,Yes,positive,annotation_supported
+q00290,142585,000000142585.jpg,Is there a car in the image?,car,Yes,positive,annotation_supported
+q00291,142585,000000142585.jpg,Is there a bottle in the image?,bottle,No,negative,needs_review
+q00292,142585,000000142585.jpg,Is there a chair in the image?,chair,No,negative,needs_review
+q00293,142790,000000142790.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00294,142790,000000142790.jpg,Are there skis in the image?,skis,Yes,positive,annotation_supported
+q00295,142790,000000142790.jpg,Is there a toilet in the image?,toilet,No,negative,needs_review
+q00296,142790,000000142790.jpg,Is there a knife in the image?,knife,No,negative,needs_review
+q00297,146489,000000146489.jpg,Is there a bottle in the image?,bottle,Yes,positive,annotation_supported
+q00298,146489,000000146489.jpg,Is there a cell phone in the image?,cell phone,Yes,positive,annotation_supported
+q00299,146489,000000146489.jpg,Is there a tv in the image?,tv,No,negative,needs_review
+q00300,146489,000000146489.jpg,Is there a teddy bear in the image?,teddy bear,No,negative,needs_review
+q00301,147740,000000147740.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00302,147740,000000147740.jpg,Is there a banana in the image?,banana,Yes,positive,annotation_supported
+q00303,147740,000000147740.jpg,Is there a book in the image?,book,No,negative,needs_review
+q00304,147740,000000147740.jpg,Is there a snowboard in the image?,snowboard,No,negative,needs_review
+q00305,148999,000000148999.jpg,Is there a horse in the image?,horse,Yes,positive,annotation_supported
+q00306,148999,000000148999.jpg,Is there a train in the image?,train,Yes,positive,annotation_supported
+q00307,148999,000000148999.jpg,Is there an elephant in the image?,elephant,No,negative,needs_review
+q00308,148999,000000148999.jpg,Is there a sandwich in the image?,sandwich,No,negative,needs_review
+q00309,156643,000000156643.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00310,156643,000000156643.jpg,Is there a bottle in the image?,bottle,Yes,positive,annotation_supported
+q00311,156643,000000156643.jpg,Is there a carrot in the image?,carrot,No,negative,needs_review
+q00312,156643,000000156643.jpg,Is there a surfboard in the image?,surfboard,No,negative,needs_review
+q00313,157807,000000157807.jpg,Is there a cat in the image?,cat,Yes,positive,annotation_supported
+q00314,157807,000000157807.jpg,Is there a toilet in the image?,toilet,Yes,positive,annotation_supported
+q00315,157807,000000157807.jpg,Is there a refrigerator in the image?,refrigerator,No,negative,needs_review
+q00316,157807,000000157807.jpg,Is there a bottle in the image?,bottle,No,negative,needs_review
+q00317,158660,000000158660.jpg,Is there an oven in the image?,oven,Yes,positive,annotation_supported
+q00318,158660,000000158660.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00319,158660,000000158660.jpg,Is there a vase in the image?,vase,No,negative,needs_review
+q00320,158660,000000158660.jpg,Is there a bottle in the image?,bottle,No,negative,needs_review
+q00321,159977,000000159977.jpg,Is there a zebra in the image?,zebra,Yes,positive,annotation_supported
+q00322,159977,000000159977.jpg,Is there a giraffe in the image?,giraffe,Yes,positive,annotation_supported
+q00323,159977,000000159977.jpg,Is there a skateboard in the image?,skateboard,No,negative,needs_review
+q00324,159977,000000159977.jpg,Is there a cat in the image?,cat,No,negative,needs_review
+q00325,160556,000000160556.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00326,160556,000000160556.jpg,Is there a tv in the image?,tv,Yes,positive,annotation_supported
+q00327,160556,000000160556.jpg,Is there a baseball glove in the image?,baseball glove,No,negative,needs_review
+q00328,160556,000000160556.jpg,Is there a surfboard in the image?,surfboard,No,negative,needs_review
+q00329,160728,000000160728.jpg,Is there a surfboard in the image?,surfboard,Yes,positive,annotation_supported
+q00330,160728,000000160728.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00331,160728,000000160728.jpg,Is there an apple in the image?,apple,No,negative,needs_review
+q00332,160728,000000160728.jpg,Is there a frisbee in the image?,frisbee,No,negative,needs_review
+q00333,163290,000000163290.jpg,Is there a giraffe in the image?,giraffe,Yes,positive,annotation_supported
+q00334,163290,000000163290.jpg,Is there a zebra in the image?,zebra,Yes,positive,annotation_supported
+q00335,163290,000000163290.jpg,Is there a baseball bat in the image?,baseball bat,No,negative,needs_review
+q00336,163290,000000163290.jpg,Is there a train in the image?,train,No,negative,needs_review
+q00337,165831,000000165831.jpg,Is there a bottle in the image?,bottle,Yes,positive,annotation_supported
+q00338,165831,000000165831.jpg,Is there a carrot in the image?,carrot,Yes,positive,annotation_supported
+q00339,165831,000000165831.jpg,Is there a baseball glove in the image?,baseball glove,No,negative,needs_review
+q00340,165831,000000165831.jpg,Is there a bus in the image?,bus,No,negative,needs_review
+q00341,166478,000000166478.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00342,166478,000000166478.jpg,Is there a laptop in the image?,laptop,Yes,positive,annotation_supported
+q00343,166478,000000166478.jpg,Is there a horse in the image?,horse,No,negative,needs_review
+q00344,166478,000000166478.jpg,Is there a baseball bat in the image?,baseball bat,No,negative,needs_review
+q00345,167572,000000167572.jpg,Is there a knife in the image?,knife,Yes,positive,annotation_supported
+q00346,167572,000000167572.jpg,Is there an orange in the image?,orange,Yes,positive,annotation_supported
+q00347,167572,000000167572.jpg,Is there a remote in the image?,remote,No,negative,needs_review
+q00348,167572,000000167572.jpg,Is there a toothbrush in the image?,toothbrush,No,negative,needs_review
+q00349,168337,000000168337.jpg,Is there a suitcase in the image?,suitcase,Yes,positive,annotation_supported
+q00350,168337,000000168337.jpg,Is there a fire hydrant in the image?,fire hydrant,Yes,positive,annotation_supported
+q00351,168337,000000168337.jpg,Is there a vase in the image?,vase,No,negative,needs_review
+q00352,168337,000000168337.jpg,Is there a car in the image?,car,No,negative,needs_review
+q00353,169076,000000169076.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00354,169076,000000169076.jpg,Is there a tv in the image?,tv,Yes,positive,annotation_supported
+q00355,169076,000000169076.jpg,Is there a zebra in the image?,zebra,No,negative,needs_review
+q00356,169076,000000169076.jpg,Is there a clock in the image?,clock,No,negative,needs_review
+q00357,172595,000000172595.jpg,Is there a backpack in the image?,backpack,Yes,positive,annotation_supported
+q00358,172595,000000172595.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q00359,172595,000000172595.jpg,Is there a sheep in the image?,sheep,No,negative,needs_review
+q00360,172595,000000172595.jpg,Is there a bed in the image?,bed,No,negative,needs_review
+q00361,172935,000000172935.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00362,172935,000000172935.jpg,Are there skis in the image?,skis,Yes,positive,annotation_supported
+q00363,172935,000000172935.jpg,Is there a fork in the image?,fork,No,negative,needs_review
+q00364,172935,000000172935.jpg,Is there an orange in the image?,orange,No,negative,needs_review
+q00365,173004,000000173004.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q00366,173004,000000173004.jpg,Is there a bottle in the image?,bottle,Yes,positive,annotation_supported
+q00367,173004,000000173004.jpg,Is there an orange in the image?,orange,No,negative,needs_review
+q00368,173004,000000173004.jpg,Is there a handbag in the image?,handbag,No,negative,needs_review
+q00369,173008,000000173008.jpg,Is there a banana in the image?,banana,Yes,positive,annotation_supported
+q00370,173008,000000173008.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00371,173008,000000173008.jpg,Is there a sandwich in the image?,sandwich,No,negative,needs_review
+q00372,173008,000000173008.jpg,Is there a couch in the image?,couch,No,negative,needs_review
+q00373,177015,000000177015.jpg,Is there a refrigerator in the image?,refrigerator,Yes,positive,annotation_supported
+q00374,177015,000000177015.jpg,Is there a cat in the image?,cat,Yes,positive,annotation_supported
+q00375,177015,000000177015.jpg,Is there a sports ball in the image?,sports ball,No,negative,needs_review
+q00376,177015,000000177015.jpg,Is there a zebra in the image?,zebra,No,negative,needs_review
+q00377,178028,000000178028.jpg,Is there a wine glass in the image?,wine glass,Yes,positive,annotation_supported
+q00378,178028,000000178028.jpg,Is there a sink in the image?,sink,Yes,positive,annotation_supported
+q00379,178028,000000178028.jpg,Is there a motorcycle in the image?,motorcycle,No,negative,needs_review
+q00380,178028,000000178028.jpg,Is there a zebra in the image?,zebra,No,negative,needs_review
+q00381,179285,000000179285.jpg,Is there a tennis racket in the image?,tennis racket,Yes,positive,annotation_supported
+q00382,179285,000000179285.jpg,Is there a sports ball in the image?,sports ball,Yes,positive,annotation_supported
+q00383,179285,000000179285.jpg,Is there a snowboard in the image?,snowboard,No,negative,needs_review
+q00384,179285,000000179285.jpg,Is there a baseball glove in the image?,baseball glove,No,negative,needs_review
+q00385,179392,000000179392.jpg,Is there a dog in the image?,dog,Yes,positive,annotation_supported
+q00386,179392,000000179392.jpg,Is there a cat in the image?,cat,Yes,positive,annotation_supported
+q00387,179392,000000179392.jpg,Is there a broccoli in the image?,broccoli,No,negative,needs_review
+q00388,179392,000000179392.jpg,Is there an airplane in the image?,airplane,No,negative,needs_review
+q00389,181542,000000181542.jpg,Is there a bus in the image?,bus,Yes,positive,annotation_supported
+q00390,181542,000000181542.jpg,Is there a car in the image?,car,Yes,positive,annotation_supported
+q00391,181542,000000181542.jpg,Are there skis in the image?,skis,No,negative,needs_review
+q00392,181542,000000181542.jpg,Is there a laptop in the image?,laptop,No,negative,needs_review
+q00393,182021,000000182021.jpg,Is there a baseball bat in the image?,baseball bat,Yes,positive,annotation_supported
+q00394,182021,000000182021.jpg,Is there a baseball glove in the image?,baseball glove,Yes,positive,annotation_supported
+q00395,182021,000000182021.jpg,Are there skis in the image?,skis,No,negative,needs_review
+q00396,182021,000000182021.jpg,Is there a frisbee in the image?,frisbee,No,negative,needs_review
+q00397,182611,000000182611.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00398,182611,000000182611.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q00399,182611,000000182611.jpg,Is there an umbrella in the image?,umbrella,No,negative,needs_review
+q00400,182611,000000182611.jpg,Is there a potted plant in the image?,potted plant,No,negative,needs_review
+q00401,186422,000000186422.jpg,Is there a bear in the image?,bear,Yes,positive,annotation_supported
+q00402,186422,000000186422.jpg,Is there a bird in the image?,bird,Yes,positive,annotation_supported
+q00403,186422,000000186422.jpg,Is there a boat in the image?,boat,No,negative,needs_review
+q00404,186422,000000186422.jpg,Is there a surfboard in the image?,surfboard,No,negative,needs_review
+q00405,189436,000000189436.jpg,Is there a tv in the image?,tv,Yes,positive,annotation_supported
+q00406,189436,000000189436.jpg,Is there a teddy bear in the image?,teddy bear,Yes,positive,annotation_supported
+q00407,189436,000000189436.jpg,Is there a microwave in the image?,microwave,No,negative,needs_review
+q00408,189436,000000189436.jpg,Is there a hot dog in the image?,hot dog,No,negative,needs_review
+q00409,189475,000000189475.jpg,Is there a vase in the image?,vase,Yes,positive,annotation_supported
+q00410,189475,000000189475.jpg,Is there a potted plant in the image?,potted plant,Yes,positive,annotation_supported
+q00411,189475,000000189475.jpg,Is there an airplane in the image?,airplane,No,negative,needs_review
+q00412,189475,000000189475.jpg,Is there a cat in the image?,cat,No,negative,needs_review
+q00413,189752,000000189752.jpg,Is there a knife in the image?,knife,Yes,positive,annotation_supported
+q00414,189752,000000189752.jpg,Is there a wine glass in the image?,wine glass,Yes,positive,annotation_supported
+q00415,189752,000000189752.jpg,Is there a baseball bat in the image?,baseball bat,No,negative,needs_review
+q00416,189752,000000189752.jpg,Is there a bus in the image?,bus,No,negative,needs_review
+q00417,190236,000000190236.jpg,Is there a backpack in the image?,backpack,Yes,positive,annotation_supported
+q00418,190236,000000190236.jpg,Is there a tv in the image?,tv,Yes,positive,annotation_supported
+q00419,190236,000000190236.jpg,Is there a toilet in the image?,toilet,No,negative,needs_review
+q00420,190236,000000190236.jpg,Is there a sandwich in the image?,sandwich,No,negative,needs_review
+q00421,191580,000000191580.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q00422,191580,000000191580.jpg,Is there a knife in the image?,knife,Yes,positive,annotation_supported
+q00423,191580,000000191580.jpg,Is there a tv in the image?,tv,No,negative,needs_review
+q00424,191580,000000191580.jpg,Is there a refrigerator in the image?,refrigerator,No,negative,needs_review
+q00425,192871,000000192871.jpg,Is there a bowl in the image?,bowl,Yes,positive,annotation_supported
+q00426,192871,000000192871.jpg,Is there an orange in the image?,orange,Yes,positive,annotation_supported
+q00427,192871,000000192871.jpg,Is there a hair drier in the image?,hair drier,No,negative,needs_review
+q00428,192871,000000192871.jpg,Is there a backpack in the image?,backpack,No,negative,needs_review
+q00429,192904,000000192904.jpg,Is there a donut in the image?,donut,Yes,positive,annotation_supported
+q00430,192904,000000192904.jpg,Is there a cup in the image?,cup,Yes,positive,annotation_supported
+q00431,192904,000000192904.jpg,Is there a potted plant in the image?,potted plant,No,negative,needs_review
+q00432,192904,000000192904.jpg,Is there a person in the image?,person,No,negative,needs_review
+q00433,193162,000000193162.jpg,Is there a dog in the image?,dog,Yes,positive,annotation_supported
+q00434,193162,000000193162.jpg,Is there a cow in the image?,cow,Yes,positive,annotation_supported
+q00435,193162,000000193162.jpg,Is there a bed in the image?,bed,No,negative,needs_review
+q00436,193162,000000193162.jpg,Is there a traffic light in the image?,traffic light,No,negative,needs_review
+q00437,193926,000000193926.jpg,Is there an apple in the image?,apple,Yes,positive,annotation_supported
+q00438,193926,000000193926.jpg,Is there a backpack in the image?,backpack,Yes,positive,annotation_supported
+q00439,193926,000000193926.jpg,Is there a knife in the image?,knife,No,negative,needs_review
+q00440,193926,000000193926.jpg,Is there a horse in the image?,horse,No,negative,needs_review
+q00441,194724,000000194724.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q00442,194724,000000194724.jpg,Is there a book in the image?,book,Yes,positive,annotation_supported
+q00443,194724,000000194724.jpg,Is there a couch in the image?,couch,No,negative,needs_review
+q00444,194724,000000194724.jpg,Is there a spoon in the image?,spoon,No,negative,needs_review
+q00445,203095,000000203095.jpg,Is there an oven in the image?,oven,Yes,positive,annotation_supported
+q00446,203095,000000203095.jpg,Is there a carrot in the image?,carrot,Yes,positive,annotation_supported
+q00447,203095,000000203095.jpg,Is there a surfboard in the image?,surfboard,No,negative,needs_review
+q00448,203095,000000203095.jpg,Is there a clock in the image?,clock,No,negative,needs_review
+q00449,204871,000000204871.jpg,Is there a car in the image?,car,Yes,positive,annotation_supported
+q00450,204871,000000204871.jpg,Is there a fire hydrant in the image?,fire hydrant,Yes,positive,annotation_supported
+q00451,204871,000000204871.jpg,Is there a potted plant in the image?,potted plant,No,negative,needs_review
+q00452,204871,000000204871.jpg,Is there a pizza in the image?,pizza,No,negative,needs_review
+q00453,205401,000000205401.jpg,Is there an airplane in the image?,airplane,Yes,positive,annotation_supported
+q00454,205401,000000205401.jpg,Is there a boat in the image?,boat,Yes,positive,annotation_supported
+q00455,205401,000000205401.jpg,Is there a donut in the image?,donut,No,negative,needs_review
+q00456,205401,000000205401.jpg,Is there a book in the image?,book,No,negative,needs_review
+q00457,206487,000000206487.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00458,206487,000000206487.jpg,Is there a motorcycle in the image?,motorcycle,Yes,positive,annotation_supported
+q00459,206487,000000206487.jpg,Is there a cup in the image?,cup,No,negative,needs_review
+q00460,206487,000000206487.jpg,Is there a snowboard in the image?,snowboard,No,negative,needs_review
+q00461,210032,000000210032.jpg,Is there a knife in the image?,knife,Yes,positive,annotation_supported
+q00462,210032,000000210032.jpg,Is there a sandwich in the image?,sandwich,Yes,positive,annotation_supported
+q00463,210032,000000210032.jpg,Is there a banana in the image?,banana,No,negative,needs_review
+q00464,210032,000000210032.jpg,Is there a cell phone in the image?,cell phone,No,negative,needs_review
+q00465,210520,000000210520.jpg,Is there a vase in the image?,vase,Yes,positive,annotation_supported
+q00466,210520,000000210520.jpg,Is there a knife in the image?,knife,Yes,positive,annotation_supported
+q00467,210520,000000210520.jpg,Is there a tie in the image?,tie,No,negative,needs_review
+q00468,210520,000000210520.jpg,Is there a refrigerator in the image?,refrigerator,No,negative,needs_review
+q00469,214720,000000214720.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q00470,214720,000000214720.jpg,Is there a potted plant in the image?,potted plant,Yes,positive,annotation_supported
+q00471,214720,000000214720.jpg,Is there a zebra in the image?,zebra,No,negative,needs_review
+q00472,214720,000000214720.jpg,Is there a stop sign in the image?,stop sign,No,negative,needs_review
+q00473,215723,000000215723.jpg,Is there a truck in the image?,truck,Yes,positive,annotation_supported
+q00474,215723,000000215723.jpg,Is there an umbrella in the image?,umbrella,Yes,positive,annotation_supported
+q00475,215723,000000215723.jpg,Is there a cat in the image?,cat,No,negative,needs_review
+q00476,215723,000000215723.jpg,Is there a baseball glove in the image?,baseball glove,No,negative,needs_review
+q00477,215778,000000215778.jpg,Is there a mouse in the image?,mouse,Yes,positive,annotation_supported
+q00478,215778,000000215778.jpg,Is there a laptop in the image?,laptop,Yes,positive,annotation_supported
+q00479,215778,000000215778.jpg,Is there an umbrella in the image?,umbrella,No,negative,needs_review
+q00480,215778,000000215778.jpg,Is there a sheep in the image?,sheep,No,negative,needs_review
+q00481,222094,000000222094.jpg,Is there a car in the image?,car,Yes,positive,annotation_supported
+q00482,222094,000000222094.jpg,Is there a stop sign in the image?,stop sign,Yes,positive,annotation_supported
+q00483,222094,000000222094.jpg,Is there a baseball bat in the image?,baseball bat,No,negative,needs_review
+q00484,222094,000000222094.jpg,Is there a laptop in the image?,laptop,No,negative,needs_review
+q00485,223182,000000223182.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q00486,223182,000000223182.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00487,223182,000000223182.jpg,Is there a laptop in the image?,laptop,No,negative,needs_review
+q00488,223182,000000223182.jpg,Is there a potted plant in the image?,potted plant,No,negative,needs_review
+q00489,225757,000000225757.jpg,Is there a laptop in the image?,laptop,Yes,positive,annotation_supported
+q00490,225757,000000225757.jpg,Is there a mouse in the image?,mouse,Yes,positive,annotation_supported
+q00491,225757,000000225757.jpg,Is there an orange in the image?,orange,No,negative,needs_review
+q00492,225757,000000225757.jpg,Is there an oven in the image?,oven,No,negative,needs_review
+q00493,226147,000000226147.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q00494,226147,000000226147.jpg,Is there a cup in the image?,cup,Yes,positive,annotation_supported
+q00495,226147,000000226147.jpg,Is there a cow in the image?,cow,No,negative,needs_review
+q00496,226147,000000226147.jpg,Is there a bicycle in the image?,bicycle,No,negative,needs_review
+q00497,227399,000000227399.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00498,227399,000000227399.jpg,Is there a bicycle in the image?,bicycle,Yes,positive,annotation_supported
+q00499,227399,000000227399.jpg,Is there a baseball glove in the image?,baseball glove,No,negative,needs_review
+q00500,227399,000000227399.jpg,Is there a frisbee in the image?,frisbee,No,negative,needs_review
+q00501,229997,000000229997.jpg,Is there a bear in the image?,bear,Yes,positive,annotation_supported
+q00502,229997,000000229997.jpg,Is there a bird in the image?,bird,Yes,positive,annotation_supported
+q00503,229997,000000229997.jpg,Is there a book in the image?,book,No,negative,needs_review
+q00504,229997,000000229997.jpg,Is there a kite in the image?,kite,No,negative,needs_review
+q00505,231822,000000231822.jpg,Is there a cup in the image?,cup,Yes,positive,annotation_supported
+q00506,231822,000000231822.jpg,Is there a cake in the image?,cake,Yes,positive,annotation_supported
+q00507,231822,000000231822.jpg,Is there a horse in the image?,horse,No,negative,needs_review
+q00508,231822,000000231822.jpg,Is there an oven in the image?,oven,No,negative,needs_review
+q00509,233567,000000233567.jpg,Is there a cow in the image?,cow,Yes,positive,annotation_supported
+q00510,233567,000000233567.jpg,Is there a sheep in the image?,sheep,Yes,positive,annotation_supported
+q00511,233567,000000233567.jpg,Is there a keyboard in the image?,keyboard,No,negative,needs_review
+q00512,233567,000000233567.jpg,Is there a chair in the image?,chair,No,negative,needs_review
+q00513,235241,000000235241.jpg,Is there a frisbee in the image?,frisbee,Yes,positive,annotation_supported
+q00514,235241,000000235241.jpg,Is there an umbrella in the image?,umbrella,Yes,positive,annotation_supported
+q00515,235241,000000235241.jpg,Is there a bear in the image?,bear,No,negative,needs_review
+q00516,235241,000000235241.jpg,Is there a laptop in the image?,laptop,No,negative,needs_review
+q00517,237864,000000237864.jpg,Is there an elephant in the image?,elephant,Yes,positive,annotation_supported
+q00518,237864,000000237864.jpg,Is there a dog in the image?,dog,Yes,positive,annotation_supported
+q00519,237864,000000237864.jpg,Is there a kite in the image?,kite,No,negative,needs_review
+q00520,237864,000000237864.jpg,Is there a surfboard in the image?,surfboard,No,negative,needs_review
+q00521,239773,000000239773.jpg,Is there a baseball glove in the image?,baseball glove,Yes,positive,annotation_supported
+q00522,239773,000000239773.jpg,Is there a baseball bat in the image?,baseball bat,Yes,positive,annotation_supported
+q00523,239773,000000239773.jpg,Is there a snowboard in the image?,snowboard,No,negative,needs_review
+q00524,239773,000000239773.jpg,Is there a bottle in the image?,bottle,No,negative,needs_review
+q00525,241319,000000241319.jpg,Is there a sink in the image?,sink,Yes,positive,annotation_supported
+q00526,241319,000000241319.jpg,Is there a handbag in the image?,handbag,Yes,positive,annotation_supported
+q00527,241319,000000241319.jpg,Is there a surfboard in the image?,surfboard,No,negative,needs_review
+q00528,241319,000000241319.jpg,Is there a snowboard in the image?,snowboard,No,negative,needs_review
+q00529,245576,000000245576.jpg,Is there a tv in the image?,tv,Yes,positive,annotation_supported
+q00530,245576,000000245576.jpg,Are there scissors in the image?,scissors,Yes,positive,annotation_supported
+q00531,245576,000000245576.jpg,Is there a fork in the image?,fork,No,negative,needs_review
+q00532,245576,000000245576.jpg,Is there a clock in the image?,clock,No,negative,needs_review
+q00533,248314,000000248314.jpg,Is there a bottle in the image?,bottle,Yes,positive,annotation_supported
+q00534,248314,000000248314.jpg,Is there a spoon in the image?,spoon,Yes,positive,annotation_supported
+q00535,248314,000000248314.jpg,Is there a cow in the image?,cow,No,negative,needs_review
+q00536,248314,000000248314.jpg,Is there a frisbee in the image?,frisbee,No,negative,needs_review
+q00537,253452,000000253452.jpg,Is there a carrot in the image?,carrot,Yes,positive,annotation_supported
+q00538,253452,000000253452.jpg,Is there a cake in the image?,cake,Yes,positive,annotation_supported
+q00539,253452,000000253452.jpg,Is there a cow in the image?,cow,No,negative,needs_review
+q00540,253452,000000253452.jpg,Is there a tie in the image?,tie,No,negative,needs_review
+q00541,257169,000000257169.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00542,257169,000000257169.jpg,Is there a handbag in the image?,handbag,Yes,positive,annotation_supported
+q00543,257169,000000257169.jpg,Is there a donut in the image?,donut,No,negative,needs_review
+q00544,257169,000000257169.jpg,Is there a spoon in the image?,spoon,No,negative,needs_review
+q00545,259640,000000259640.jpg,Is there an orange in the image?,orange,Yes,positive,annotation_supported
+q00546,259640,000000259640.jpg,Is there a handbag in the image?,handbag,Yes,positive,annotation_supported
+q00547,259640,000000259640.jpg,Is there a bed in the image?,bed,No,negative,needs_review
+q00548,259640,000000259640.jpg,Is there a fire hydrant in the image?,fire hydrant,No,negative,needs_review
+q00549,259690,000000259690.jpg,Is there a car in the image?,car,Yes,positive,annotation_supported
+q00550,259690,000000259690.jpg,Is there a bench in the image?,bench,Yes,positive,annotation_supported
+q00551,259690,000000259690.jpg,Is there a cake in the image?,cake,No,negative,needs_review
+q00552,259690,000000259690.jpg,Is there an airplane in the image?,airplane,No,negative,needs_review
+q00553,260470,000000260470.jpg,Is there a cake in the image?,cake,Yes,positive,annotation_supported
+q00554,260470,000000260470.jpg,Is there a car in the image?,car,Yes,positive,annotation_supported
+q00555,260470,000000260470.jpg,Is there a bicycle in the image?,bicycle,No,negative,needs_review
+q00556,260470,000000260470.jpg,Is there an apple in the image?,apple,No,negative,needs_review
+q00557,261097,000000261097.jpg,Is there a tennis racket in the image?,tennis racket,Yes,positive,annotation_supported
+q00558,261097,000000261097.jpg,Is there a bench in the image?,bench,Yes,positive,annotation_supported
+q00559,261097,000000261097.jpg,Is there a couch in the image?,couch,No,negative,needs_review
+q00560,261097,000000261097.jpg,Is there a refrigerator in the image?,refrigerator,No,negative,needs_review
+q00561,263966,000000263966.jpg,Is there a sheep in the image?,sheep,Yes,positive,annotation_supported
+q00562,263966,000000263966.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00563,263966,000000263966.jpg,Is there a remote in the image?,remote,No,negative,needs_review
+q00564,263966,000000263966.jpg,Is there a snowboard in the image?,snowboard,No,negative,needs_review
+q00565,268729,000000268729.jpg,Is there a giraffe in the image?,giraffe,Yes,positive,annotation_supported
+q00566,268729,000000268729.jpg,Is there a zebra in the image?,zebra,Yes,positive,annotation_supported
+q00567,268729,000000268729.jpg,Is there a remote in the image?,remote,No,negative,needs_review
+q00568,268729,000000268729.jpg,Is there an airplane in the image?,airplane,No,negative,needs_review
+q00569,273711,000000273711.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q00570,273711,000000273711.jpg,Is there a spoon in the image?,spoon,Yes,positive,annotation_supported
+q00571,273711,000000273711.jpg,Is there a toilet in the image?,toilet,No,negative,needs_review
+q00572,273711,000000273711.jpg,Is there a zebra in the image?,zebra,No,negative,needs_review
+q00573,276024,000000276024.jpg,Is there a horse in the image?,horse,Yes,positive,annotation_supported
+q00574,276024,000000276024.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00575,276024,000000276024.jpg,Is there a sink in the image?,sink,No,negative,needs_review
+q00576,276024,000000276024.jpg,Is there an airplane in the image?,airplane,No,negative,needs_review
+q00577,278463,000000278463.jpg,Is there a potted plant in the image?,potted plant,Yes,positive,annotation_supported
+q00578,278463,000000278463.jpg,Is there a laptop in the image?,laptop,Yes,positive,annotation_supported
+q00579,278463,000000278463.jpg,Is there a toothbrush in the image?,toothbrush,No,negative,needs_review
+q00580,278463,000000278463.jpg,Is there a motorcycle in the image?,motorcycle,No,negative,needs_review
+q00581,279278,000000279278.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00582,279278,000000279278.jpg,Is there a skateboard in the image?,skateboard,Yes,positive,annotation_supported
+q00583,279278,000000279278.jpg,Is there an elephant in the image?,elephant,No,negative,needs_review
+q00584,279278,000000279278.jpg,Is there a remote in the image?,remote,No,negative,needs_review
+q00585,279714,000000279714.jpg,Is there a car in the image?,car,Yes,positive,annotation_supported
+q00586,279714,000000279714.jpg,Is there a baseball bat in the image?,baseball bat,Yes,positive,annotation_supported
+q00587,279714,000000279714.jpg,Is there a surfboard in the image?,surfboard,No,negative,needs_review
+q00588,279714,000000279714.jpg,Is there a hot dog in the image?,hot dog,No,negative,needs_review
+q00589,286553,000000286553.jpg,Is there a bottle in the image?,bottle,Yes,positive,annotation_supported
+q00590,286553,000000286553.jpg,Is there an umbrella in the image?,umbrella,Yes,positive,annotation_supported
+q00591,286553,000000286553.jpg,Is there a cell phone in the image?,cell phone,No,negative,needs_review
+q00592,286553,000000286553.jpg,Is there an apple in the image?,apple,No,negative,needs_review
+q00593,288685,000000288685.jpg,Is there a dog in the image?,dog,Yes,positive,annotation_supported
+q00594,288685,000000288685.jpg,Is there a bench in the image?,bench,Yes,positive,annotation_supported
+q00595,288685,000000288685.jpg,Is there a wine glass in the image?,wine glass,No,negative,needs_review
+q00596,288685,000000288685.jpg,Is there a potted plant in the image?,potted plant,No,negative,needs_review
+q00597,289393,000000289393.jpg,Is there a giraffe in the image?,giraffe,Yes,positive,annotation_supported
+q00598,289393,000000289393.jpg,Is there a bird in the image?,bird,Yes,positive,annotation_supported
+q00599,289393,000000289393.jpg,Is there a mouse in the image?,mouse,No,negative,needs_review
+q00600,289393,000000289393.jpg,Is there a car in the image?,car,No,negative,needs_review
+q00601,293324,000000293324.jpg,Is there a truck in the image?,truck,Yes,positive,annotation_supported
+q00602,293324,000000293324.jpg,Is there an airplane in the image?,airplane,Yes,positive,annotation_supported
+q00603,293324,000000293324.jpg,Is there an apple in the image?,apple,No,negative,needs_review
+q00604,293324,000000293324.jpg,Is there a snowboard in the image?,snowboard,No,negative,needs_review
+q00605,293625,000000293625.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00606,293625,000000293625.jpg,Is there a remote in the image?,remote,Yes,positive,annotation_supported
+q00607,293625,000000293625.jpg,Is there an airplane in the image?,airplane,No,negative,needs_review
+q00608,293625,000000293625.jpg,Is there a sports ball in the image?,sports ball,No,negative,needs_review
+q00609,293858,000000293858.jpg,Is there a cup in the image?,cup,Yes,positive,annotation_supported
+q00610,293858,000000293858.jpg,Is there a bottle in the image?,bottle,Yes,positive,annotation_supported
+q00611,293858,000000293858.jpg,Is there a cow in the image?,cow,No,negative,needs_review
+q00612,293858,000000293858.jpg,Are there skis in the image?,skis,No,negative,needs_review
+q00613,301061,000000301061.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00614,301061,000000301061.jpg,Is there a truck in the image?,truck,Yes,positive,annotation_supported
+q00615,301061,000000301061.jpg,Is there a dog in the image?,dog,No,negative,needs_review
+q00616,301061,000000301061.jpg,Is there a vase in the image?,vase,No,negative,needs_review
+q00617,302107,000000302107.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00618,302107,000000302107.jpg,Is there a baseball bat in the image?,baseball bat,Yes,positive,annotation_supported
+q00619,302107,000000302107.jpg,Is there a kite in the image?,kite,No,negative,needs_review
+q00620,302107,000000302107.jpg,Is there a broccoli in the image?,broccoli,No,negative,needs_review
+q00621,304984,000000304984.jpg,Is there a fork in the image?,fork,Yes,positive,annotation_supported
+q00622,304984,000000304984.jpg,Is there an orange in the image?,orange,Yes,positive,annotation_supported
+q00623,304984,000000304984.jpg,Is there a bird in the image?,bird,No,negative,needs_review
+q00624,304984,000000304984.jpg,Is there an elephant in the image?,elephant,No,negative,needs_review
+q00625,308476,000000308476.jpg,Is there a sports ball in the image?,sports ball,Yes,positive,annotation_supported
+q00626,308476,000000308476.jpg,Is there a bear in the image?,bear,Yes,positive,annotation_supported
+q00627,308476,000000308476.jpg,Are there scissors in the image?,scissors,No,negative,needs_review
+q00628,308476,000000308476.jpg,Is there a motorcycle in the image?,motorcycle,No,negative,needs_review
+q00629,309484,000000309484.jpg,Is there a dog in the image?,dog,Yes,positive,annotation_supported
+q00630,309484,000000309484.jpg,Is there a toothbrush in the image?,toothbrush,Yes,positive,annotation_supported
+q00631,309484,000000309484.jpg,Is there a hot dog in the image?,hot dog,No,negative,needs_review
+q00632,309484,000000309484.jpg,Is there a tie in the image?,tie,No,negative,needs_review
+q00633,311295,000000311295.jpg,Is there a zebra in the image?,zebra,Yes,positive,annotation_supported
+q00634,311295,000000311295.jpg,Is there a giraffe in the image?,giraffe,Yes,positive,annotation_supported
+q00635,311295,000000311295.jpg,Is there a bench in the image?,bench,No,negative,needs_review
+q00636,311295,000000311295.jpg,Is there a wine glass in the image?,wine glass,No,negative,needs_review
+q00637,312237,000000312237.jpg,Is there a kite in the image?,kite,Yes,positive,annotation_supported
+q00638,312237,000000312237.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00639,312237,000000312237.jpg,Is there a toothbrush in the image?,toothbrush,No,negative,needs_review
+q00640,312237,000000312237.jpg,Is there a train in the image?,train,No,negative,needs_review
+q00641,312421,000000312421.jpg,Is there an umbrella in the image?,umbrella,Yes,positive,annotation_supported
+q00642,312421,000000312421.jpg,Is there a suitcase in the image?,suitcase,Yes,positive,annotation_supported
+q00643,312421,000000312421.jpg,Is there a carrot in the image?,carrot,No,negative,needs_review
+q00644,312421,000000312421.jpg,Is there a fire hydrant in the image?,fire hydrant,No,negative,needs_review
+q00645,318114,000000318114.jpg,Is there a cake in the image?,cake,Yes,positive,annotation_supported
+q00646,318114,000000318114.jpg,Is there a bowl in the image?,bowl,Yes,positive,annotation_supported
+q00647,318114,000000318114.jpg,Is there a bicycle in the image?,bicycle,No,negative,needs_review
+q00648,318114,000000318114.jpg,Is there a potted plant in the image?,potted plant,No,negative,needs_review
+q00649,319696,000000319696.jpg,Is there a teddy bear in the image?,teddy bear,Yes,positive,annotation_supported
+q00650,319696,000000319696.jpg,Is there a bottle in the image?,bottle,Yes,positive,annotation_supported
+q00651,319696,000000319696.jpg,Is there a chair in the image?,chair,No,negative,needs_review
+q00652,319696,000000319696.jpg,Is there an apple in the image?,apple,No,negative,needs_review
+q00653,320664,000000320664.jpg,Is there a hot dog in the image?,hot dog,Yes,positive,annotation_supported
+q00654,320664,000000320664.jpg,Is there a knife in the image?,knife,Yes,positive,annotation_supported
+q00655,320664,000000320664.jpg,Is there a bed in the image?,bed,No,negative,needs_review
+q00656,320664,000000320664.jpg,Is there a zebra in the image?,zebra,No,negative,needs_review
+q00657,322163,000000322163.jpg,Is there an oven in the image?,oven,Yes,positive,annotation_supported
+q00658,322163,000000322163.jpg,Is there a potted plant in the image?,potted plant,Yes,positive,annotation_supported
+q00659,322163,000000322163.jpg,Is there a baseball glove in the image?,baseball glove,No,negative,needs_review
+q00660,322163,000000322163.jpg,Is there a teddy bear in the image?,teddy bear,No,negative,needs_review
+q00661,322959,000000322959.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q00662,322959,000000322959.jpg,Is there a banana in the image?,banana,Yes,positive,annotation_supported
+q00663,322959,000000322959.jpg,Is there a keyboard in the image?,keyboard,No,negative,needs_review
+q00664,322959,000000322959.jpg,Is there a tv in the image?,tv,No,negative,needs_review
+q00665,327592,000000327592.jpg,Is there a cake in the image?,cake,Yes,positive,annotation_supported
+q00666,327592,000000327592.jpg,Is there a spoon in the image?,spoon,Yes,positive,annotation_supported
+q00667,327592,000000327592.jpg,Is there a sports ball in the image?,sports ball,No,negative,needs_review
+q00668,327592,000000327592.jpg,Is there a parking meter in the image?,parking meter,No,negative,needs_review
+q00669,327769,000000327769.jpg,Is there a cup in the image?,cup,Yes,positive,annotation_supported
+q00670,327769,000000327769.jpg,Is there a toilet in the image?,toilet,Yes,positive,annotation_supported
+q00671,327769,000000327769.jpg,Is there a sports ball in the image?,sports ball,No,negative,needs_review
+q00672,327769,000000327769.jpg,Is there a laptop in the image?,laptop,No,negative,needs_review
+q00673,331817,000000331817.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q00674,331817,000000331817.jpg,Is there a knife in the image?,knife,Yes,positive,annotation_supported
+q00675,331817,000000331817.jpg,Is there an airplane in the image?,airplane,No,negative,needs_review
+q00676,331817,000000331817.jpg,Is there a refrigerator in the image?,refrigerator,No,negative,needs_review
+q00677,334399,000000334399.jpg,Is there a book in the image?,book,Yes,positive,annotation_supported
+q00678,334399,000000334399.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00679,334399,000000334399.jpg,Is there a mouse in the image?,mouse,No,negative,needs_review
+q00680,334399,000000334399.jpg,Is there a frisbee in the image?,frisbee,No,negative,needs_review
+q00681,336232,000000336232.jpg,Is there a motorcycle in the image?,motorcycle,Yes,positive,annotation_supported
+q00682,336232,000000336232.jpg,Is there a truck in the image?,truck,Yes,positive,annotation_supported
+q00683,336232,000000336232.jpg,Is there a sandwich in the image?,sandwich,No,negative,needs_review
+q00684,336232,000000336232.jpg,Is there a wine glass in the image?,wine glass,No,negative,needs_review
+q00685,336356,000000336356.jpg,Is there a knife in the image?,knife,Yes,positive,annotation_supported
+q00686,336356,000000336356.jpg,Is there a pizza in the image?,pizza,Yes,positive,annotation_supported
+q00687,336356,000000336356.jpg,Is there a skateboard in the image?,skateboard,No,negative,needs_review
+q00688,336356,000000336356.jpg,Is there a toothbrush in the image?,toothbrush,No,negative,needs_review
+q00689,345027,000000345027.jpg,Is there a motorcycle in the image?,motorcycle,Yes,positive,annotation_supported
+q00690,345027,000000345027.jpg,Is there a boat in the image?,boat,Yes,positive,annotation_supported
+q00691,345027,000000345027.jpg,Are there skis in the image?,skis,No,negative,needs_review
+q00692,345027,000000345027.jpg,Is there a cat in the image?,cat,No,negative,needs_review
+q00693,348481,000000348481.jpg,Is there a mouse in the image?,mouse,Yes,positive,annotation_supported
+q00694,348481,000000348481.jpg,Is there a cell phone in the image?,cell phone,Yes,positive,annotation_supported
+q00695,348481,000000348481.jpg,Is there a tv in the image?,tv,No,negative,needs_review
+q00696,348481,000000348481.jpg,Are there scissors in the image?,scissors,No,negative,needs_review
+q00697,349480,000000349480.jpg,Is there a banana in the image?,banana,Yes,positive,annotation_supported
+q00698,349480,000000349480.jpg,Is there a potted plant in the image?,potted plant,Yes,positive,annotation_supported
+q00699,349480,000000349480.jpg,Is there an oven in the image?,oven,No,negative,needs_review
+q00700,349480,000000349480.jpg,Is there a sink in the image?,sink,No,negative,needs_review
+q00701,350002,000000350002.jpg,Is there a hair drier in the image?,hair drier,Yes,positive,annotation_supported
+q00702,350002,000000350002.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00703,350002,000000350002.jpg,Is there a parking meter in the image?,parking meter,No,negative,needs_review
+q00704,350002,000000350002.jpg,Is there a tennis racket in the image?,tennis racket,No,negative,needs_review
+q00705,350122,000000350122.jpg,Is there a bicycle in the image?,bicycle,Yes,positive,annotation_supported
+q00706,350122,000000350122.jpg,Is there a train in the image?,train,Yes,positive,annotation_supported
+q00707,350122,000000350122.jpg,Is there a surfboard in the image?,surfboard,No,negative,needs_review
+q00708,350122,000000350122.jpg,Is there a bowl in the image?,bowl,No,negative,needs_review
+q00709,355325,000000355325.jpg,Is there a pizza in the image?,pizza,Yes,positive,annotation_supported
+q00710,355325,000000355325.jpg,Is there a bowl in the image?,bowl,Yes,positive,annotation_supported
+q00711,355325,000000355325.jpg,Is there a hot dog in the image?,hot dog,No,negative,needs_review
+q00712,355325,000000355325.jpg,Is there a cell phone in the image?,cell phone,No,negative,needs_review
+q00713,356612,000000356612.jpg,Is there a truck in the image?,truck,Yes,positive,annotation_supported
+q00714,356612,000000356612.jpg,Is there a cow in the image?,cow,Yes,positive,annotation_supported
+q00715,356612,000000356612.jpg,Is there a broccoli in the image?,broccoli,No,negative,needs_review
+q00716,356612,000000356612.jpg,Is there a dining table in the image?,dining table,No,negative,needs_review
+q00717,357459,000000357459.jpg,Is there a frisbee in the image?,frisbee,Yes,positive,annotation_supported
+q00718,357459,000000357459.jpg,Is there a dog in the image?,dog,Yes,positive,annotation_supported
+q00719,357459,000000357459.jpg,Is there a sandwich in the image?,sandwich,No,negative,needs_review
+q00720,357459,000000357459.jpg,Is there a toilet in the image?,toilet,No,negative,needs_review
+q00721,357816,000000357816.jpg,Is there a bench in the image?,bench,Yes,positive,annotation_supported
+q00722,357816,000000357816.jpg,Is there a baseball bat in the image?,baseball bat,Yes,positive,annotation_supported
+q00723,357816,000000357816.jpg,Is there a bottle in the image?,bottle,No,negative,needs_review
+q00724,357816,000000357816.jpg,Is there a skateboard in the image?,skateboard,No,negative,needs_review
+q00725,365385,000000365385.jpg,Is there a cup in the image?,cup,Yes,positive,annotation_supported
+q00726,365385,000000365385.jpg,Is there a toothbrush in the image?,toothbrush,Yes,positive,annotation_supported
+q00727,365385,000000365385.jpg,Is there a wine glass in the image?,wine glass,No,negative,needs_review
+q00728,365385,000000365385.jpg,Is there a cat in the image?,cat,No,negative,needs_review
+q00729,365387,000000365387.jpg,Is there a sink in the image?,sink,Yes,positive,annotation_supported
+q00730,365387,000000365387.jpg,Is there a bed in the image?,bed,Yes,positive,annotation_supported
+q00731,365387,000000365387.jpg,Is there a backpack in the image?,backpack,No,negative,needs_review
+q00732,365387,000000365387.jpg,Is there a tie in the image?,tie,No,negative,needs_review
+q00733,366884,000000366884.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q00734,366884,000000366884.jpg,Is there a suitcase in the image?,suitcase,Yes,positive,annotation_supported
+q00735,366884,000000366884.jpg,Is there a vase in the image?,vase,No,negative,needs_review
+q00736,366884,000000366884.jpg,Is there a bottle in the image?,bottle,No,negative,needs_review
+q00737,367680,000000367680.jpg,Is there a car in the image?,car,Yes,positive,annotation_supported
+q00738,367680,000000367680.jpg,Is there a horse in the image?,horse,Yes,positive,annotation_supported
+q00739,367680,000000367680.jpg,Is there a fork in the image?,fork,No,negative,needs_review
+q00740,367680,000000367680.jpg,Is there a baseball bat in the image?,baseball bat,No,negative,needs_review
+q00741,369751,000000369751.jpg,Is there a stop sign in the image?,stop sign,Yes,positive,annotation_supported
+q00742,369751,000000369751.jpg,Is there a car in the image?,car,Yes,positive,annotation_supported
+q00743,369751,000000369751.jpg,Is there a cup in the image?,cup,No,negative,needs_review
+q00744,369751,000000369751.jpg,Is there a bicycle in the image?,bicycle,No,negative,needs_review
+q00745,370478,000000370478.jpg,Is there a suitcase in the image?,suitcase,Yes,positive,annotation_supported
+q00746,370478,000000370478.jpg,Is there a laptop in the image?,laptop,Yes,positive,annotation_supported
+q00747,370478,000000370478.jpg,Is there a bus in the image?,bus,No,negative,needs_review
+q00748,370478,000000370478.jpg,Is there a train in the image?,train,No,negative,needs_review
+q00749,371677,000000371677.jpg,Is there a keyboard in the image?,keyboard,Yes,positive,annotation_supported
+q00750,371677,000000371677.jpg,Is there a laptop in the image?,laptop,Yes,positive,annotation_supported
+q00751,371677,000000371677.jpg,Is there a dog in the image?,dog,No,negative,needs_review
+q00752,371677,000000371677.jpg,Is there a cell phone in the image?,cell phone,No,negative,needs_review
+q00753,375278,000000375278.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00754,375278,000000375278.jpg,Is there a book in the image?,book,Yes,positive,annotation_supported
+q00755,375278,000000375278.jpg,Is there a hair drier in the image?,hair drier,No,negative,needs_review
+q00756,375278,000000375278.jpg,Is there a wine glass in the image?,wine glass,No,negative,needs_review
+q00757,376322,000000376322.jpg,Is there a cell phone in the image?,cell phone,Yes,positive,annotation_supported
+q00758,376322,000000376322.jpg,Is there a cup in the image?,cup,Yes,positive,annotation_supported
+q00759,376322,000000376322.jpg,Is there a remote in the image?,remote,No,negative,needs_review
+q00760,376322,000000376322.jpg,Is there a broccoli in the image?,broccoli,No,negative,needs_review
+q00761,377486,000000377486.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00762,377486,000000377486.jpg,Is there a cow in the image?,cow,Yes,positive,annotation_supported
+q00763,377486,000000377486.jpg,Is there a baseball glove in the image?,baseball glove,No,negative,needs_review
+q00764,377486,000000377486.jpg,Is there a mouse in the image?,mouse,No,negative,needs_review
+q00765,377882,000000377882.jpg,Is there a boat in the image?,boat,Yes,positive,annotation_supported
+q00766,377882,000000377882.jpg,Is there a surfboard in the image?,surfboard,Yes,positive,annotation_supported
+q00767,377882,000000377882.jpg,Is there a pizza in the image?,pizza,No,negative,needs_review
+q00768,377882,000000377882.jpg,Is there a mouse in the image?,mouse,No,negative,needs_review
+q00769,379533,000000379533.jpg,Is there an elephant in the image?,elephant,Yes,positive,annotation_supported
+q00770,379533,000000379533.jpg,Is there a zebra in the image?,zebra,Yes,positive,annotation_supported
+q00771,379533,000000379533.jpg,Is there a cow in the image?,cow,No,negative,needs_review
+q00772,379533,000000379533.jpg,Is there a clock in the image?,clock,No,negative,needs_review
+q00773,382030,000000382030.jpg,Is there a potted plant in the image?,potted plant,Yes,positive,annotation_supported
+q00774,382030,000000382030.jpg,Is there an umbrella in the image?,umbrella,Yes,positive,annotation_supported
+q00775,382030,000000382030.jpg,Is there a kite in the image?,kite,No,negative,needs_review
+q00776,382030,000000382030.jpg,Is there a cat in the image?,cat,No,negative,needs_review
+q00777,384661,000000384661.jpg,Is there a clock in the image?,clock,Yes,positive,annotation_supported
+q00778,384661,000000384661.jpg,Is there a refrigerator in the image?,refrigerator,Yes,positive,annotation_supported
+q00779,384661,000000384661.jpg,Is there a suitcase in the image?,suitcase,No,negative,needs_review
+q00780,384661,000000384661.jpg,Is there a microwave in the image?,microwave,No,negative,needs_review
+q00781,385029,000000385029.jpg,Is there a pizza in the image?,pizza,Yes,positive,annotation_supported
+q00782,385029,000000385029.jpg,Is there a fork in the image?,fork,Yes,positive,annotation_supported
+q00783,385029,000000385029.jpg,Is there a mouse in the image?,mouse,No,negative,needs_review
+q00784,385029,000000385029.jpg,Is there a cup in the image?,cup,No,negative,needs_review
+q00785,387098,000000387098.jpg,Is there a keyboard in the image?,keyboard,Yes,positive,annotation_supported
+q00786,387098,000000387098.jpg,Is there a laptop in the image?,laptop,Yes,positive,annotation_supported
+q00787,387098,000000387098.jpg,Is there a wine glass in the image?,wine glass,No,negative,needs_review
+q00788,387098,000000387098.jpg,Is there a truck in the image?,truck,No,negative,needs_review
+q00789,387916,000000387916.jpg,Is there a snowboard in the image?,snowboard,Yes,positive,annotation_supported
+q00790,387916,000000387916.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00791,387916,000000387916.jpg,Is there a tie in the image?,tie,No,negative,needs_review
+q00792,387916,000000387916.jpg,Is there a suitcase in the image?,suitcase,No,negative,needs_review
+q00793,388903,000000388903.jpg,Is there a handbag in the image?,handbag,Yes,positive,annotation_supported
+q00794,388903,000000388903.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00795,388903,000000388903.jpg,Is there a zebra in the image?,zebra,No,negative,needs_review
+q00796,388903,000000388903.jpg,Is there a baseball bat in the image?,baseball bat,No,negative,needs_review
+q00797,389381,000000389381.jpg,Is there an apple in the image?,apple,Yes,positive,annotation_supported
+q00798,389381,000000389381.jpg,Is there a bowl in the image?,bowl,Yes,positive,annotation_supported
+q00799,389381,000000389381.jpg,Is there an elephant in the image?,elephant,No,negative,needs_review
+q00800,389381,000000389381.jpg,Is there a person in the image?,person,No,negative,needs_review
+q00801,393569,000000393569.jpg,Is there a toilet in the image?,toilet,Yes,positive,annotation_supported
+q00802,393569,000000393569.jpg,Is there a sink in the image?,sink,Yes,positive,annotation_supported
+q00803,393569,000000393569.jpg,Is there a keyboard in the image?,keyboard,No,negative,needs_review
+q00804,393569,000000393569.jpg,Is there a wine glass in the image?,wine glass,No,negative,needs_review
+q00805,394510,000000394510.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00806,394510,000000394510.jpg,Is there a skateboard in the image?,skateboard,Yes,positive,annotation_supported
+q00807,394510,000000394510.jpg,Is there a wine glass in the image?,wine glass,No,negative,needs_review
+q00808,394510,000000394510.jpg,Is there a tv in the image?,tv,No,negative,needs_review
+q00809,396729,000000396729.jpg,Is there a bowl in the image?,bowl,Yes,positive,annotation_supported
+q00810,396729,000000396729.jpg,Is there a bed in the image?,bed,Yes,positive,annotation_supported
+q00811,396729,000000396729.jpg,Is there a kite in the image?,kite,No,negative,needs_review
+q00812,396729,000000396729.jpg,Is there an umbrella in the image?,umbrella,No,negative,needs_review
+q00813,397303,000000397303.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q00814,397303,000000397303.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00815,397303,000000397303.jpg,Is there a vase in the image?,vase,No,negative,needs_review
+q00816,397303,000000397303.jpg,Is there a snowboard in the image?,snowboard,No,negative,needs_review
+q00817,397354,000000397354.jpg,Is there a refrigerator in the image?,refrigerator,Yes,positive,annotation_supported
+q00818,397354,000000397354.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q00819,397354,000000397354.jpg,Is there a baseball glove in the image?,baseball glove,No,negative,needs_review
+q00820,397354,000000397354.jpg,Is there a cow in the image?,cow,No,negative,needs_review
+q00821,405432,000000405432.jpg,Is there a donut in the image?,donut,Yes,positive,annotation_supported
+q00822,405432,000000405432.jpg,Is there a remote in the image?,remote,Yes,positive,annotation_supported
+q00823,405432,000000405432.jpg,Is there a bear in the image?,bear,No,negative,needs_review
+q00824,405432,000000405432.jpg,Is there a bottle in the image?,bottle,No,negative,needs_review
+q00825,405691,000000405691.jpg,Is there a potted plant in the image?,potted plant,Yes,positive,annotation_supported
+q00826,405691,000000405691.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q00827,405691,000000405691.jpg,Is there a skateboard in the image?,skateboard,No,negative,needs_review
+q00828,405691,000000405691.jpg,Is there a laptop in the image?,laptop,No,negative,needs_review
+q00829,407298,000000407298.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00830,407298,000000407298.jpg,Is there a sports ball in the image?,sports ball,Yes,positive,annotation_supported
+q00831,407298,000000407298.jpg,Is there a cup in the image?,cup,No,negative,needs_review
+q00832,407298,000000407298.jpg,Is there a donut in the image?,donut,No,negative,needs_review
+q00833,407614,000000407614.jpg,Is there a potted plant in the image?,potted plant,Yes,positive,annotation_supported
+q00834,407614,000000407614.jpg,Is there an oven in the image?,oven,Yes,positive,annotation_supported
+q00835,407614,000000407614.jpg,Is there a tv in the image?,tv,No,negative,needs_review
+q00836,407614,000000407614.jpg,Is there a fire hydrant in the image?,fire hydrant,No,negative,needs_review
+q00837,407825,000000407825.jpg,Is there a clock in the image?,clock,Yes,positive,annotation_supported
+q00838,407825,000000407825.jpg,Is there a bird in the image?,bird,Yes,positive,annotation_supported
+q00839,407825,000000407825.jpg,Is there a bed in the image?,bed,No,negative,needs_review
+q00840,407825,000000407825.jpg,Is there a fork in the image?,fork,No,negative,needs_review
+q00841,411530,000000411530.jpg,Is there a snowboard in the image?,snowboard,Yes,positive,annotation_supported
+q00842,411530,000000411530.jpg,Are there skis in the image?,skis,Yes,positive,annotation_supported
+q00843,411530,000000411530.jpg,Is there an airplane in the image?,airplane,No,negative,needs_review
+q00844,411530,000000411530.jpg,Is there a parking meter in the image?,parking meter,No,negative,needs_review
+q00845,413247,000000413247.jpg,Is there a bottle in the image?,bottle,Yes,positive,annotation_supported
+q00846,413247,000000413247.jpg,Is there a backpack in the image?,backpack,Yes,positive,annotation_supported
+q00847,413247,000000413247.jpg,Is there a baseball glove in the image?,baseball glove,No,negative,needs_review
+q00848,413247,000000413247.jpg,Is there a hair drier in the image?,hair drier,No,negative,needs_review
+q00849,416885,000000416885.jpg,Is there a car in the image?,car,Yes,positive,annotation_supported
+q00850,416885,000000416885.jpg,Is there a donut in the image?,donut,Yes,positive,annotation_supported
+q00851,416885,000000416885.jpg,Is there a giraffe in the image?,giraffe,No,negative,needs_review
+q00852,416885,000000416885.jpg,Is there a microwave in the image?,microwave,No,negative,needs_review
+q00853,419312,000000419312.jpg,Is there a carrot in the image?,carrot,Yes,positive,annotation_supported
+q00854,419312,000000419312.jpg,Is there a cake in the image?,cake,Yes,positive,annotation_supported
+q00855,419312,000000419312.jpg,Is there a laptop in the image?,laptop,No,negative,needs_review
+q00856,419312,000000419312.jpg,Is there a baseball glove in the image?,baseball glove,No,negative,needs_review
+q00857,419653,000000419653.jpg,Is there a bowl in the image?,bowl,Yes,positive,annotation_supported
+q00858,419653,000000419653.jpg,Is there a tv in the image?,tv,Yes,positive,annotation_supported
+q00859,419653,000000419653.jpg,Is there a bed in the image?,bed,No,negative,needs_review
+q00860,419653,000000419653.jpg,Is there a toaster in the image?,toaster,No,negative,needs_review
+q00861,419974,000000419974.jpg,Is there a bench in the image?,bench,Yes,positive,annotation_supported
+q00862,419974,000000419974.jpg,Is there a potted plant in the image?,potted plant,Yes,positive,annotation_supported
+q00863,419974,000000419974.jpg,Is there a hot dog in the image?,hot dog,No,negative,needs_review
+q00864,419974,000000419974.jpg,Is there a laptop in the image?,laptop,No,negative,needs_review
+q00865,424162,000000424162.jpg,Is there a car in the image?,car,Yes,positive,annotation_supported
+q00866,424162,000000424162.jpg,Is there a backpack in the image?,backpack,Yes,positive,annotation_supported
+q00867,424162,000000424162.jpg,Is there a sheep in the image?,sheep,No,negative,needs_review
+q00868,424162,000000424162.jpg,Is there a handbag in the image?,handbag,No,negative,needs_review
+q00869,425221,000000425221.jpg,Is there a bench in the image?,bench,Yes,positive,annotation_supported
+q00870,425221,000000425221.jpg,Is there an airplane in the image?,airplane,Yes,positive,annotation_supported
+q00871,425221,000000425221.jpg,Is there an oven in the image?,oven,No,negative,needs_review
+q00872,425221,000000425221.jpg,Is there a cup in the image?,cup,No,negative,needs_review
+q00873,425226,000000425226.jpg,Is there a vase in the image?,vase,Yes,positive,annotation_supported
+q00874,425226,000000425226.jpg,Is there a refrigerator in the image?,refrigerator,Yes,positive,annotation_supported
+q00875,425226,000000425226.jpg,Is there a bus in the image?,bus,No,negative,needs_review
+q00876,425226,000000425226.jpg,Is there a tv in the image?,tv,No,negative,needs_review
+q00877,427256,000000427256.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00878,427256,000000427256.jpg,Is there a baseball bat in the image?,baseball bat,Yes,positive,annotation_supported
+q00879,427256,000000427256.jpg,Is there a kite in the image?,kite,No,negative,needs_review
+q00880,427256,000000427256.jpg,Is there a spoon in the image?,spoon,No,negative,needs_review
+q00881,428454,000000428454.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00882,428454,000000428454.jpg,Is there a snowboard in the image?,snowboard,Yes,positive,annotation_supported
+q00883,428454,000000428454.jpg,Is there an oven in the image?,oven,No,negative,needs_review
+q00884,428454,000000428454.jpg,Is there a bicycle in the image?,bicycle,No,negative,needs_review
+q00885,433243,000000433243.jpg,Is there a giraffe in the image?,giraffe,Yes,positive,annotation_supported
+q00886,433243,000000433243.jpg,Is there a zebra in the image?,zebra,Yes,positive,annotation_supported
+q00887,433243,000000433243.jpg,Is there a train in the image?,train,No,negative,needs_review
+q00888,433243,000000433243.jpg,Is there a handbag in the image?,handbag,No,negative,needs_review
+q00889,434204,000000434204.jpg,Is there a backpack in the image?,backpack,Yes,positive,annotation_supported
+q00890,434204,000000434204.jpg,Is there a skateboard in the image?,skateboard,Yes,positive,annotation_supported
+q00891,434204,000000434204.jpg,Is there a cell phone in the image?,cell phone,No,negative,needs_review
+q00892,434204,000000434204.jpg,Is there a dining table in the image?,dining table,No,negative,needs_review
+q00893,437239,000000437239.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00894,437239,000000437239.jpg,Is there a frisbee in the image?,frisbee,Yes,positive,annotation_supported
+q00895,437239,000000437239.jpg,Is there a bottle in the image?,bottle,No,negative,needs_review
+q00896,437239,000000437239.jpg,Is there a vase in the image?,vase,No,negative,needs_review
+q00897,438226,000000438226.jpg,Is there a fork in the image?,fork,Yes,positive,annotation_supported
+q00898,438226,000000438226.jpg,Is there a sandwich in the image?,sandwich,Yes,positive,annotation_supported
+q00899,438226,000000438226.jpg,Is there a toilet in the image?,toilet,No,negative,needs_review
+q00900,438226,000000438226.jpg,Is there a cell phone in the image?,cell phone,No,negative,needs_review
+q00901,441553,000000441553.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00902,441553,000000441553.jpg,Is there a traffic light in the image?,traffic light,Yes,positive,annotation_supported
+q00903,441553,000000441553.jpg,Is there a baseball bat in the image?,baseball bat,No,negative,needs_review
+q00904,441553,000000441553.jpg,Is there a giraffe in the image?,giraffe,No,negative,needs_review
+q00905,442323,000000442323.jpg,Is there a bed in the image?,bed,Yes,positive,annotation_supported
+q00906,442323,000000442323.jpg,Is there a tv in the image?,tv,Yes,positive,annotation_supported
+q00907,442323,000000442323.jpg,Is there a bicycle in the image?,bicycle,No,negative,needs_review
+q00908,442323,000000442323.jpg,Is there a vase in the image?,vase,No,negative,needs_review
+q00909,445722,000000445722.jpg,Is there a suitcase in the image?,suitcase,Yes,positive,annotation_supported
+q00910,445722,000000445722.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00911,445722,000000445722.jpg,Is there a sports ball in the image?,sports ball,No,negative,needs_review
+q00912,445722,000000445722.jpg,Is there a dog in the image?,dog,No,negative,needs_review
+q00913,445792,000000445792.jpg,Is there a remote in the image?,remote,Yes,positive,annotation_supported
+q00914,445792,000000445792.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00915,445792,000000445792.jpg,Is there an elephant in the image?,elephant,No,negative,needs_review
+q00916,445792,000000445792.jpg,Is there a microwave in the image?,microwave,No,negative,needs_review
+q00917,447465,000000447465.jpg,Is there a snowboard in the image?,snowboard,Yes,positive,annotation_supported
+q00918,447465,000000447465.jpg,Are there skis in the image?,skis,Yes,positive,annotation_supported
+q00919,447465,000000447465.jpg,Is there a microwave in the image?,microwave,No,negative,needs_review
+q00920,447465,000000447465.jpg,Is there a surfboard in the image?,surfboard,No,negative,needs_review
+q00921,455937,000000455937.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q00922,455937,000000455937.jpg,Is there a book in the image?,book,Yes,positive,annotation_supported
+q00923,455937,000000455937.jpg,Is there an oven in the image?,oven,No,negative,needs_review
+q00924,455937,000000455937.jpg,Is there a baseball bat in the image?,baseball bat,No,negative,needs_review
+q00925,459500,000000459500.jpg,Is there a clock in the image?,clock,Yes,positive,annotation_supported
+q00926,459500,000000459500.jpg,Is there a bird in the image?,bird,Yes,positive,annotation_supported
+q00927,459500,000000459500.jpg,Is there a carrot in the image?,carrot,No,negative,needs_review
+q00928,459500,000000459500.jpg,Is there a handbag in the image?,handbag,No,negative,needs_review
+q00929,460494,000000460494.jpg,Is there a broccoli in the image?,broccoli,Yes,positive,annotation_supported
+q00930,460494,000000460494.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q00931,460494,000000460494.jpg,Is there a horse in the image?,horse,No,negative,needs_review
+q00932,460494,000000460494.jpg,Is there a boat in the image?,boat,No,negative,needs_review
+q00933,462614,000000462614.jpg,Is there a toilet in the image?,toilet,Yes,positive,annotation_supported
+q00934,462614,000000462614.jpg,Is there a potted plant in the image?,potted plant,Yes,positive,annotation_supported
+q00935,462614,000000462614.jpg,Is there a knife in the image?,knife,No,negative,needs_review
+q00936,462614,000000462614.jpg,Is there a cell phone in the image?,cell phone,No,negative,needs_review
+q00937,462904,000000462904.jpg,Is there an umbrella in the image?,umbrella,Yes,positive,annotation_supported
+q00938,462904,000000462904.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00939,462904,000000462904.jpg,Is there a bottle in the image?,bottle,No,negative,needs_review
+q00940,462904,000000462904.jpg,Is there a cup in the image?,cup,No,negative,needs_review
+q00941,463802,000000463802.jpg,Is there a teddy bear in the image?,teddy bear,Yes,positive,annotation_supported
+q00942,463802,000000463802.jpg,Is there a tennis racket in the image?,tennis racket,Yes,positive,annotation_supported
+q00943,463802,000000463802.jpg,Is there an elephant in the image?,elephant,No,negative,needs_review
+q00944,463802,000000463802.jpg,Is there a bed in the image?,bed,No,negative,needs_review
+q00945,466125,000000466125.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q00946,466125,000000466125.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q00947,466125,000000466125.jpg,Is there an apple in the image?,apple,No,negative,needs_review
+q00948,466125,000000466125.jpg,Is there a bowl in the image?,bowl,No,negative,needs_review
+q00949,470779,000000470779.jpg,Is there a snowboard in the image?,snowboard,Yes,positive,annotation_supported
+q00950,470779,000000470779.jpg,Are there skis in the image?,skis,Yes,positive,annotation_supported
+q00951,470779,000000470779.jpg,Is there a tv in the image?,tv,No,negative,needs_review
+q00952,470779,000000470779.jpg,Is there a bowl in the image?,bowl,No,negative,needs_review
+q00953,470924,000000470924.jpg,Is there a cup in the image?,cup,Yes,positive,annotation_supported
+q00954,470924,000000470924.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q00955,470924,000000470924.jpg,Is there a couch in the image?,couch,No,negative,needs_review
+q00956,470924,000000470924.jpg,Is there a snowboard in the image?,snowboard,No,negative,needs_review
+q00957,471869,000000471869.jpg,Is there a couch in the image?,couch,Yes,positive,annotation_supported
+q00958,471869,000000471869.jpg,Is there a tie in the image?,tie,Yes,positive,annotation_supported
+q00959,471869,000000471869.jpg,Is there a cup in the image?,cup,No,negative,needs_review
+q00960,471869,000000471869.jpg,Is there a tv in the image?,tv,No,negative,needs_review
+q00961,472046,000000472046.jpg,Is there a vase in the image?,vase,Yes,positive,annotation_supported
+q00962,472046,000000472046.jpg,Is there an oven in the image?,oven,Yes,positive,annotation_supported
+q00963,472046,000000472046.jpg,Is there a carrot in the image?,carrot,No,negative,needs_review
+q00964,472046,000000472046.jpg,Is there a cow in the image?,cow,No,negative,needs_review
+q00965,473869,000000473869.jpg,Is there a cup in the image?,cup,Yes,positive,annotation_supported
+q00966,473869,000000473869.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00967,473869,000000473869.jpg,Is there a horse in the image?,horse,No,negative,needs_review
+q00968,473869,000000473869.jpg,Is there a sink in the image?,sink,No,negative,needs_review
+q00969,475484,000000475484.jpg,Is there a parking meter in the image?,parking meter,Yes,positive,annotation_supported
+q00970,475484,000000475484.jpg,Is there a traffic light in the image?,traffic light,Yes,positive,annotation_supported
+q00971,475484,000000475484.jpg,Is there a dog in the image?,dog,No,negative,needs_review
+q00972,475484,000000475484.jpg,Is there a dining table in the image?,dining table,No,negative,needs_review
+q00973,475572,000000475572.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q00974,475572,000000475572.jpg,Is there a vase in the image?,vase,Yes,positive,annotation_supported
+q00975,475572,000000475572.jpg,Is there a car in the image?,car,No,negative,needs_review
+q00976,475572,000000475572.jpg,Is there an elephant in the image?,elephant,No,negative,needs_review
+q00977,476810,000000476810.jpg,Is there a remote in the image?,remote,Yes,positive,annotation_supported
+q00978,476810,000000476810.jpg,Is there a bed in the image?,bed,Yes,positive,annotation_supported
+q00979,476810,000000476810.jpg,Is there a traffic light in the image?,traffic light,No,negative,needs_review
+q00980,476810,000000476810.jpg,Is there a laptop in the image?,laptop,No,negative,needs_review
+q00981,477955,000000477955.jpg,Is there a kite in the image?,kite,Yes,positive,annotation_supported
+q00982,477955,000000477955.jpg,Is there a surfboard in the image?,surfboard,Yes,positive,annotation_supported
+q00983,477955,000000477955.jpg,Is there a pizza in the image?,pizza,No,negative,needs_review
+q00984,477955,000000477955.jpg,Is there a stop sign in the image?,stop sign,No,negative,needs_review
+q00985,478721,000000478721.jpg,Is there a truck in the image?,truck,Yes,positive,annotation_supported
+q00986,478721,000000478721.jpg,Is there a kite in the image?,kite,Yes,positive,annotation_supported
+q00987,478721,000000478721.jpg,Is there a spoon in the image?,spoon,No,negative,needs_review
+q00988,478721,000000478721.jpg,Is there a keyboard in the image?,keyboard,No,negative,needs_review
+q00989,479448,000000479448.jpg,Is there a pizza in the image?,pizza,Yes,positive,annotation_supported
+q00990,479448,000000479448.jpg,Is there a cup in the image?,cup,Yes,positive,annotation_supported
+q00991,479448,000000479448.jpg,Is there a boat in the image?,boat,No,negative,needs_review
+q00992,479448,000000479448.jpg,Are there skis in the image?,skis,No,negative,needs_review
+q00993,480122,000000480122.jpg,Is there a sink in the image?,sink,Yes,positive,annotation_supported
+q00994,480122,000000480122.jpg,Is there a refrigerator in the image?,refrigerator,Yes,positive,annotation_supported
+q00995,480122,000000480122.jpg,Is there a skateboard in the image?,skateboard,No,negative,needs_review
+q00996,480122,000000480122.jpg,Is there a frisbee in the image?,frisbee,No,negative,needs_review
+q00997,480944,000000480944.jpg,Is there a car in the image?,car,Yes,positive,annotation_supported
+q00998,480944,000000480944.jpg,Is there a bus in the image?,bus,Yes,positive,annotation_supported
+q00999,480944,000000480944.jpg,Is there a dog in the image?,dog,No,negative,needs_review
+q01000,480944,000000480944.jpg,Is there a dining table in the image?,dining table,No,negative,needs_review
+q01001,482275,000000482275.jpg,Is there a tie in the image?,tie,Yes,positive,annotation_supported
+q01002,482275,000000482275.jpg,Is there a cake in the image?,cake,Yes,positive,annotation_supported
+q01003,482275,000000482275.jpg,Is there a wine glass in the image?,wine glass,No,negative,needs_review
+q01004,482275,000000482275.jpg,Is there an airplane in the image?,airplane,No,negative,needs_review
+q01005,482719,000000482719.jpg,Is there a bowl in the image?,bowl,Yes,positive,annotation_supported
+q01006,482719,000000482719.jpg,Is there an apple in the image?,apple,Yes,positive,annotation_supported
+q01007,482719,000000482719.jpg,Is there a truck in the image?,truck,No,negative,needs_review
+q01008,482719,000000482719.jpg,Is there a surfboard in the image?,surfboard,No,negative,needs_review
+q01009,486046,000000486046.jpg,Is there a giraffe in the image?,giraffe,Yes,positive,annotation_supported
+q01010,486046,000000486046.jpg,Is there a zebra in the image?,zebra,Yes,positive,annotation_supported
+q01011,486046,000000486046.jpg,Is there a couch in the image?,couch,No,negative,needs_review
+q01012,486046,000000486046.jpg,Is there a sheep in the image?,sheep,No,negative,needs_review
+q01013,491008,000000491008.jpg,Is there a boat in the image?,boat,Yes,positive,annotation_supported
+q01014,491008,000000491008.jpg,Is there a potted plant in the image?,potted plant,Yes,positive,annotation_supported
+q01015,491008,000000491008.jpg,Is there a bed in the image?,bed,No,negative,needs_review
+q01016,491008,000000491008.jpg,Is there an umbrella in the image?,umbrella,No,negative,needs_review
+q01017,491366,000000491366.jpg,Is there a couch in the image?,couch,Yes,positive,annotation_supported
+q01018,491366,000000491366.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q01019,491366,000000491366.jpg,Is there a stop sign in the image?,stop sign,No,negative,needs_review
+q01020,491366,000000491366.jpg,Is there an orange in the image?,orange,No,negative,needs_review
+q01021,492362,000000492362.jpg,Is there a backpack in the image?,backpack,Yes,positive,annotation_supported
+q01022,492362,000000492362.jpg,Is there a skateboard in the image?,skateboard,Yes,positive,annotation_supported
+q01023,492362,000000492362.jpg,Is there a cow in the image?,cow,No,negative,needs_review
+q01024,492362,000000492362.jpg,Is there a kite in the image?,kite,No,negative,needs_review
+q01025,495146,000000495146.jpg,Is there a truck in the image?,truck,Yes,positive,annotation_supported
+q01026,495146,000000495146.jpg,Is there a train in the image?,train,Yes,positive,annotation_supported
+q01027,495146,000000495146.jpg,Is there a laptop in the image?,laptop,No,negative,needs_review
+q01028,495146,000000495146.jpg,Is there a surfboard in the image?,surfboard,No,negative,needs_review
+q01029,496954,000000496954.jpg,Is there a bottle in the image?,bottle,Yes,positive,annotation_supported
+q01030,496954,000000496954.jpg,Is there an orange in the image?,orange,Yes,positive,annotation_supported
+q01031,496954,000000496954.jpg,Is there a skateboard in the image?,skateboard,No,negative,needs_review
+q01032,496954,000000496954.jpg,Is there a clock in the image?,clock,No,negative,needs_review
+q01033,507223,000000507223.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q01034,507223,000000507223.jpg,Is there a baseball glove in the image?,baseball glove,Yes,positive,annotation_supported
+q01035,507223,000000507223.jpg,Is there a bed in the image?,bed,No,negative,needs_review
+q01036,507223,000000507223.jpg,Is there an apple in the image?,apple,No,negative,needs_review
+q01037,508917,000000508917.jpg,Is there a clock in the image?,clock,Yes,positive,annotation_supported
+q01038,508917,000000508917.jpg,Is there a train in the image?,train,Yes,positive,annotation_supported
+q01039,508917,000000508917.jpg,Is there a potted plant in the image?,potted plant,No,negative,needs_review
+q01040,508917,000000508917.jpg,Is there a skateboard in the image?,skateboard,No,negative,needs_review
+q01041,509131,000000509131.jpg,Is there a potted plant in the image?,potted plant,Yes,positive,annotation_supported
+q01042,509131,000000509131.jpg,Is there an apple in the image?,apple,Yes,positive,annotation_supported
+q01043,509131,000000509131.jpg,Is there an umbrella in the image?,umbrella,No,negative,needs_review
+q01044,509131,000000509131.jpg,Is there a hot dog in the image?,hot dog,No,negative,needs_review
+q01045,509735,000000509735.jpg,Is there a giraffe in the image?,giraffe,Yes,positive,annotation_supported
+q01046,509735,000000509735.jpg,Is there a zebra in the image?,zebra,Yes,positive,annotation_supported
+q01047,509735,000000509735.jpg,Is there a sports ball in the image?,sports ball,No,negative,needs_review
+q01048,509735,000000509735.jpg,Is there a broccoli in the image?,broccoli,No,negative,needs_review
+q01049,513580,000000513580.jpg,Is there an airplane in the image?,airplane,Yes,positive,annotation_supported
+q01050,513580,000000513580.jpg,Is there a motorcycle in the image?,motorcycle,Yes,positive,annotation_supported
+q01051,513580,000000513580.jpg,Are there scissors in the image?,scissors,No,negative,needs_review
+q01052,513580,000000513580.jpg,Is there a wine glass in the image?,wine glass,No,negative,needs_review
+q01053,519491,000000519491.jpg,Is there a clock in the image?,clock,Yes,positive,annotation_supported
+q01054,519491,000000519491.jpg,Is there a bird in the image?,bird,Yes,positive,annotation_supported
+q01055,519491,000000519491.jpg,Is there a carrot in the image?,carrot,No,negative,needs_review
+q01056,519491,000000519491.jpg,Is there a skateboard in the image?,skateboard,No,negative,needs_review
+q01057,520009,000000520009.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q01058,520009,000000520009.jpg,Is there a bus in the image?,bus,Yes,positive,annotation_supported
+q01059,520009,000000520009.jpg,Is there a fire hydrant in the image?,fire hydrant,No,negative,needs_review
+q01060,520009,000000520009.jpg,Is there a cell phone in the image?,cell phone,No,negative,needs_review
+q01061,524456,000000524456.jpg,Is there a laptop in the image?,laptop,Yes,positive,annotation_supported
+q01062,524456,000000524456.jpg,Is there a handbag in the image?,handbag,Yes,positive,annotation_supported
+q01063,524456,000000524456.jpg,Is there an apple in the image?,apple,No,negative,needs_review
+q01064,524456,000000524456.jpg,Are there skis in the image?,skis,No,negative,needs_review
+q01065,526103,000000526103.jpg,Is there an elephant in the image?,elephant,Yes,positive,annotation_supported
+q01066,526103,000000526103.jpg,Is there an umbrella in the image?,umbrella,Yes,positive,annotation_supported
+q01067,526103,000000526103.jpg,Is there a horse in the image?,horse,No,negative,needs_review
+q01068,526103,000000526103.jpg,Is there a parking meter in the image?,parking meter,No,negative,needs_review
+q01069,529762,000000529762.jpg,Is there a cell phone in the image?,cell phone,Yes,positive,annotation_supported
+q01070,529762,000000529762.jpg,Is there a book in the image?,book,Yes,positive,annotation_supported
+q01071,529762,000000529762.jpg,Is there a train in the image?,train,No,negative,needs_review
+q01072,529762,000000529762.jpg,Is there a cup in the image?,cup,No,negative,needs_review
+q01073,530975,000000530975.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q01074,530975,000000530975.jpg,Is there a hot dog in the image?,hot dog,Yes,positive,annotation_supported
+q01075,530975,000000530975.jpg,Is there a bus in the image?,bus,No,negative,needs_review
+q01076,530975,000000530975.jpg,Is there a broccoli in the image?,broccoli,No,negative,needs_review
+q01077,532481,000000532481.jpg,Is there a surfboard in the image?,surfboard,Yes,positive,annotation_supported
+q01078,532481,000000532481.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q01079,532481,000000532481.jpg,Is there a bench in the image?,bench,No,negative,needs_review
+q01080,532481,000000532481.jpg,Is there a cup in the image?,cup,No,negative,needs_review
+q01081,533206,000000533206.jpg,Is there a fork in the image?,fork,Yes,positive,annotation_supported
+q01082,533206,000000533206.jpg,Is there a knife in the image?,knife,Yes,positive,annotation_supported
+q01083,533206,000000533206.jpg,Is there a zebra in the image?,zebra,No,negative,needs_review
+q01084,533206,000000533206.jpg,Is there an umbrella in the image?,umbrella,No,negative,needs_review
+q01085,542625,000000542625.jpg,Is there a truck in the image?,truck,Yes,positive,annotation_supported
+q01086,542625,000000542625.jpg,Is there a parking meter in the image?,parking meter,Yes,positive,annotation_supported
+q01087,542625,000000542625.jpg,Is there a hot dog in the image?,hot dog,No,negative,needs_review
+q01088,542625,000000542625.jpg,Is there a book in the image?,book,No,negative,needs_review
+q01089,542776,000000542776.jpg,Is there a bed in the image?,bed,Yes,positive,annotation_supported
+q01090,542776,000000542776.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q01091,542776,000000542776.jpg,Is there a baseball bat in the image?,baseball bat,No,negative,needs_review
+q01092,542776,000000542776.jpg,Is there a mouse in the image?,mouse,No,negative,needs_review
+q01093,547336,000000547336.jpg,Is there a handbag in the image?,handbag,Yes,positive,annotation_supported
+q01094,547336,000000547336.jpg,Is there a book in the image?,book,Yes,positive,annotation_supported
+q01095,547336,000000547336.jpg,Is there an apple in the image?,apple,No,negative,needs_review
+q01096,547336,000000547336.jpg,Is there a dog in the image?,dog,No,negative,needs_review
+q01097,549220,000000549220.jpg,Is there a skateboard in the image?,skateboard,Yes,positive,annotation_supported
+q01098,549220,000000549220.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q01099,549220,000000549220.jpg,Is there a bear in the image?,bear,No,negative,needs_review
+q01100,549220,000000549220.jpg,Is there a snowboard in the image?,snowboard,No,negative,needs_review
+q01101,550322,000000550322.jpg,Are there scissors in the image?,scissors,Yes,positive,annotation_supported
+q01102,550322,000000550322.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q01103,550322,000000550322.jpg,Is there a sandwich in the image?,sandwich,No,negative,needs_review
+q01104,550322,000000550322.jpg,Is there a stop sign in the image?,stop sign,No,negative,needs_review
+q01105,551660,000000551660.jpg,Is there an apple in the image?,apple,Yes,positive,annotation_supported
+q01106,551660,000000551660.jpg,Is there a cup in the image?,cup,Yes,positive,annotation_supported
+q01107,551660,000000551660.jpg,Is there a kite in the image?,kite,No,negative,needs_review
+q01108,551660,000000551660.jpg,Is there a clock in the image?,clock,No,negative,needs_review
+q01109,554291,000000554291.jpg,Is there a cat in the image?,cat,Yes,positive,annotation_supported
+q01110,554291,000000554291.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q01111,554291,000000554291.jpg,Is there a broccoli in the image?,broccoli,No,negative,needs_review
+q01112,554291,000000554291.jpg,Is there a baseball glove in the image?,baseball glove,No,negative,needs_review
+q01113,555009,000000555009.jpg,Is there a mouse in the image?,mouse,Yes,positive,annotation_supported
+q01114,555009,000000555009.jpg,Is there a laptop in the image?,laptop,Yes,positive,annotation_supported
+q01115,555009,000000555009.jpg,Is there an orange in the image?,orange,No,negative,needs_review
+q01116,555009,000000555009.jpg,Is there a bench in the image?,bench,No,negative,needs_review
+q01117,555050,000000555050.jpg,Is there a traffic light in the image?,traffic light,Yes,positive,annotation_supported
+q01118,555050,000000555050.jpg,Is there a couch in the image?,couch,Yes,positive,annotation_supported
+q01119,555050,000000555050.jpg,Is there a bus in the image?,bus,No,negative,needs_review
+q01120,555050,000000555050.jpg,Is there a hair drier in the image?,hair drier,No,negative,needs_review
+q01121,557916,000000557916.jpg,Is there a vase in the image?,vase,Yes,positive,annotation_supported
+q01122,557916,000000557916.jpg,Is there a teddy bear in the image?,teddy bear,Yes,positive,annotation_supported
+q01123,557916,000000557916.jpg,Is there a frisbee in the image?,frisbee,No,negative,needs_review
+q01124,557916,000000557916.jpg,Is there a traffic light in the image?,traffic light,No,negative,needs_review
+q01125,560474,000000560474.jpg,Is there a toothbrush in the image?,toothbrush,Yes,positive,annotation_supported
+q01126,560474,000000560474.jpg,Is there an umbrella in the image?,umbrella,Yes,positive,annotation_supported
+q01127,560474,000000560474.jpg,Is there a cup in the image?,cup,No,negative,needs_review
+q01128,560474,000000560474.jpg,Is there a cake in the image?,cake,No,negative,needs_review
+q01129,561958,000000561958.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q01130,561958,000000561958.jpg,Is there a snowboard in the image?,snowboard,Yes,positive,annotation_supported
+q01131,561958,000000561958.jpg,Is there a train in the image?,train,No,negative,needs_review
+q01132,561958,000000561958.jpg,Is there a bus in the image?,bus,No,negative,needs_review
+q01133,562843,000000562843.jpg,Is there a cell phone in the image?,cell phone,Yes,positive,annotation_supported
+q01134,562843,000000562843.jpg,Are there scissors in the image?,scissors,Yes,positive,annotation_supported
+q01135,562843,000000562843.jpg,Is there a bird in the image?,bird,No,negative,needs_review
+q01136,562843,000000562843.jpg,Is there a parking meter in the image?,parking meter,No,negative,needs_review
+q01137,565153,000000565153.jpg,Is there a stop sign in the image?,stop sign,Yes,positive,annotation_supported
+q01138,565153,000000565153.jpg,Is there a parking meter in the image?,parking meter,Yes,positive,annotation_supported
+q01139,565153,000000565153.jpg,Is there a carrot in the image?,carrot,No,negative,needs_review
+q01140,565153,000000565153.jpg,Is there a dining table in the image?,dining table,No,negative,needs_review
+q01141,566282,000000566282.jpg,Is there a tie in the image?,tie,Yes,positive,annotation_supported
+q01142,566282,000000566282.jpg,Is there a sports ball in the image?,sports ball,Yes,positive,annotation_supported
+q01143,566282,000000566282.jpg,Is there a book in the image?,book,No,negative,needs_review
+q01144,566282,000000566282.jpg,Is there a couch in the image?,couch,No,negative,needs_review
+q01145,567898,000000567898.jpg,Is there an orange in the image?,orange,Yes,positive,annotation_supported
+q01146,567898,000000567898.jpg,Is there a cake in the image?,cake,Yes,positive,annotation_supported
+q01147,567898,000000567898.jpg,Is there a parking meter in the image?,parking meter,No,negative,needs_review
+q01148,567898,000000567898.jpg,Is there a keyboard in the image?,keyboard,No,negative,needs_review
+q01149,569030,000000569030.jpg,Is there a bench in the image?,bench,Yes,positive,annotation_supported
+q01150,569030,000000569030.jpg,Is there a fire hydrant in the image?,fire hydrant,Yes,positive,annotation_supported
+q01151,569030,000000569030.jpg,Is there a knife in the image?,knife,No,negative,needs_review
+q01152,569030,000000569030.jpg,Is there a train in the image?,train,No,negative,needs_review
+q01153,569976,000000569976.jpg,Is there a hair drier in the image?,hair drier,Yes,positive,annotation_supported
+q01154,569976,000000569976.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q01155,569976,000000569976.jpg,Is there a suitcase in the image?,suitcase,No,negative,needs_review
+q01156,569976,000000569976.jpg,Is there a potted plant in the image?,potted plant,No,negative,needs_review
+q01157,570782,000000570782.jpg,Is there a keyboard in the image?,keyboard,Yes,positive,annotation_supported
+q01158,570782,000000570782.jpg,Is there a bottle in the image?,bottle,Yes,positive,annotation_supported
+q01159,570782,000000570782.jpg,Is there an apple in the image?,apple,No,negative,needs_review
+q01160,570782,000000570782.jpg,Is there a parking meter in the image?,parking meter,No,negative,needs_review
+q01161,571313,000000571313.jpg,Is there a microwave in the image?,microwave,Yes,positive,annotation_supported
+q01162,571313,000000571313.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q01163,571313,000000571313.jpg,Is there a teddy bear in the image?,teddy bear,No,negative,needs_review
+q01164,571313,000000571313.jpg,Is there a bowl in the image?,bowl,No,negative,needs_review
+q01165,571598,000000571598.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q01166,571598,000000571598.jpg,Is there a tie in the image?,tie,Yes,positive,annotation_supported
+q01167,571598,000000571598.jpg,Is there a surfboard in the image?,surfboard,No,negative,needs_review
+q01168,571598,000000571598.jpg,Is there an umbrella in the image?,umbrella,No,negative,needs_review
+q01169,571804,000000571804.jpg,Is there a bowl in the image?,bowl,Yes,positive,annotation_supported
+q01170,571804,000000571804.jpg,Is there a toilet in the image?,toilet,Yes,positive,annotation_supported
+q01171,571804,000000571804.jpg,Is there a stop sign in the image?,stop sign,No,negative,needs_review
+q01172,571804,000000571804.jpg,Is there a tie in the image?,tie,No,negative,needs_review
+q01173,571857,000000571857.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q01174,571857,000000571857.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q01175,571857,000000571857.jpg,Is there an apple in the image?,apple,No,negative,needs_review
+q01176,571857,000000571857.jpg,Is there a baseball bat in the image?,baseball bat,No,negative,needs_review
+q01177,572408,000000572408.jpg,Is there a sheep in the image?,sheep,Yes,positive,annotation_supported
+q01178,572408,000000572408.jpg,Is there a cow in the image?,cow,Yes,positive,annotation_supported
+q01179,572408,000000572408.jpg,Is there a boat in the image?,boat,No,negative,needs_review
+q01180,572408,000000572408.jpg,Is there a refrigerator in the image?,refrigerator,No,negative,needs_review
+q01181,572517,000000572517.jpg,Is there a bird in the image?,bird,Yes,positive,annotation_supported
+q01182,572517,000000572517.jpg,Is there a bear in the image?,bear,Yes,positive,annotation_supported
+q01183,572517,000000572517.jpg,Is there a snowboard in the image?,snowboard,No,negative,needs_review
+q01184,572517,000000572517.jpg,Is there a spoon in the image?,spoon,No,negative,needs_review
+q01185,572678,000000572678.jpg,Is there a chair in the image?,chair,Yes,positive,annotation_supported
+q01186,572678,000000572678.jpg,Is there a dining table in the image?,dining table,Yes,positive,annotation_supported
+q01187,572678,000000572678.jpg,Is there a person in the image?,person,No,negative,needs_review
+q01188,572678,000000572678.jpg,Is there a baseball glove in the image?,baseball glove,No,negative,needs_review
+q01189,577932,000000577932.jpg,Is there a bicycle in the image?,bicycle,Yes,positive,annotation_supported
+q01190,577932,000000577932.jpg,Is there a handbag in the image?,handbag,Yes,positive,annotation_supported
+q01191,577932,000000577932.jpg,Are there scissors in the image?,scissors,No,negative,needs_review
+q01192,577932,000000577932.jpg,Is there a bottle in the image?,bottle,No,negative,needs_review
+q01193,578922,000000578922.jpg,Is there a cup in the image?,cup,Yes,positive,annotation_supported
+q01194,578922,000000578922.jpg,Is there a bottle in the image?,bottle,Yes,positive,annotation_supported
+q01195,578922,000000578922.jpg,Is there a motorcycle in the image?,motorcycle,No,negative,needs_review
+q01196,578922,000000578922.jpg,Is there a dog in the image?,dog,No,negative,needs_review
+q01197,579902,000000579902.jpg,Is there a person in the image?,person,Yes,positive,annotation_supported
+q01198,579902,000000579902.jpg,Is there a car in the image?,car,Yes,positive,annotation_supported
+q01199,579902,000000579902.jpg,Is there a kite in the image?,kite,No,negative,needs_review
+q01200,579902,000000579902.jpg,Is there a toothbrush in the image?,toothbrush,No,negative,needs_review
