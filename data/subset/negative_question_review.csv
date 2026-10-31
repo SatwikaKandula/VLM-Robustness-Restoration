@@ -313,8 +313,8 @@ q00623,304984,000000304984.jpg,bird,Is there a bird in the image?,confirmed_abse
 q00624,304984,000000304984.jpg,elephant,Is there an elephant in the image?,confirmed_absent,
 q00627,308476,000000308476.jpg,scissors,Are there scissors in the image?,confirmed_absent,
 q00628,308476,000000308476.jpg,motorcycle,Is there a motorcycle in the image?,confirmed_absent,
-q00631,309484,000000309484.jpg,hot dog,Is there a hot dog in the image?,pending,
-q00632,309484,000000309484.jpg,tie,Is there a tie in the image?,pending,
+q00631,309484,000000309484.jpg,hot dog,Is there a hot dog in the image?,confirmed_absent,
+q00632,309484,000000309484.jpg,tie,Is there a tie in the image?,present,There is a tie on the toy in the image.
 q00635,311295,000000311295.jpg,bench,Is there a bench in the image?,confirmed_absent,
 q00636,311295,000000311295.jpg,wine glass,Is there a wine glass in the image?,confirmed_absent,
 q00639,312237,000000312237.jpg,toothbrush,Is there a toothbrush in the image?,confirmed_absent,
