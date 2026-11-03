@@ -2,38 +2,50 @@
 
 **Project:** When Seeing Less Means Imagining More: Can Image Restoration Reduce VLM Hallucinations Under Visual Degradation?
 
-Computer Vision Course Project | University of Maryland, Baltimore County (UMBC)
+**Computer Vision Course Project | University of Maryland, Baltimore County (UMBC)**
+
+**GitHub Repository:** https://github.com/SatwikaKandula/VLM-Robustness-Restoration
 
 ## 1. Project Overview
 
-In this project, we are studying how visual degradations affect the responses of Vision-Language Models (VLMs), particularly whether degraded images cause models to hallucinate objects that are not actually present.
+In this project, we investigate how visual degradations affect Vision-Language Models (VLMs), particularly whether degraded images cause models to hallucinate objects that are not actually present.
 
-We also want to investigate whether restoring degraded images helps reduce these hallucinations.
+We also investigate whether applying image restoration techniques to degraded images can help reduce these hallucinations and improve VLM performance.
 
 Our experimental pipeline is:
 
 **Original Image → Image Corruption → Image Restoration → VLM Evaluation → Performance Comparison**
 
-We plan to compare VLM responses across original, corrupted, and restored images using identical object-presence questions.
+We will compare VLM responses across original, corrupted, and restored images using identical object-presence questions.
+
+Our main research question is:
+
+**Can image restoration reduce VLM hallucinations caused by visual degradation?**
 
 ## 2. Dataset
 
 We are using **MS COCO 2017 (Validation Dataset)**.
 
-We downloaded the following files from the [official COCO website](https://cocodataset.org/):
+Dataset source: https://cocodataset.org/
+
+We downloaded:
 
 - `val2017.zip` — Contains 5,000 validation images.
-- `annotations_trainval2017.zip` — Contains annotation files describing the objects present in COCO images.
+- `annotations_trainval2017.zip` — Contains object annotations for the COCO training and validation datasets.
 
-The main annotation file used is `instances_val2017.json`.
+The main annotation file used in our project is:
 
-COCO annotations contain three important sections:
+`instances_val2017.json`
+
+COCO annotations contain three important components:
 
 - **images:** Image IDs, filenames, and dimensions.
 - **annotations:** Object instances, category IDs, and bounding boxes.
-- **categories:** Mapping of category IDs to object names.
+- **categories:** Mapping between category IDs and object names.
 
-These annotations will help us generate ground-truth answers for our object-presence questions. Since COCO annotations may not include every visible object, negative questions will require additional validation.
+These annotations help us determine which objects are present in an image and generate object-presence questions.
+
+Since COCO annotations may not include every visible object, negative questions require additional manual verification.
 
 ## 3. Work Completed So Far
 
@@ -41,17 +53,15 @@ These annotations will help us generate ground-truth answers for our object-pres
 
 Downloaded and extracted the COCO 2017 validation images and annotations.
 
-Created folders for the original dataset, selected subset, image corruptions, restoration outputs, scripts, and evaluation results.
+Created folders for the original dataset, selected images, corrupted images, restoration outputs, implementation scripts, and evaluation results.
 
-The original COCO dataset is stored locally in `data/raw/` and is excluded from GitHub because of its size.
+The original COCO dataset is stored locally in `data/raw/` and excluded from GitHub because of its size.
 
 ### Step 2: Exploring COCO Annotations — Completed
 
-Created:
+**Script:** `scripts/explore_coco.py`
 
-`scripts/explore_coco.py`
-
-This script reads `instances_val2017.json` and displays dataset statistics, object categories, and annotations for a sample image.
+This script loads `instances_val2017.json` and examines the dataset structure, object categories, annotation counts, and objects associated with sample images.
 
 **Results:**
 
@@ -61,56 +71,55 @@ This script reads `instances_val2017.json` and displays dataset statistics, obje
 | Total annotations | 36,781 |
 | Object categories | 80 |
 
-The script also identifies the most frequently annotated categories.
+The most frequently annotated category is `person`, with 11,004 annotations in the validation dataset.
 
-For example, `person` has 11,004 annotations in the full validation dataset. These represent individual object instances, not unique images.
+These annotations represent individual object instances rather than unique images.
 
 ### Step 3: Visualizing COCO Annotations — Completed
 
-Created:
+**Script:** `scripts/visualize_coco.py`
 
-`scripts/visualize_coco.py`
+This script displays COCO images with bounding boxes and category labels.
 
-This script loads a COCO image and draws bounding boxes around its annotated objects.
-
-We tested it using:
+We tested the visualization using:
 
 - Image ID: `397133`
 - Filename: `000000397133.jpg`
+- Annotated object instances: 19
 
-The visualization displayed objects such as people, bottles, bowls, cups, knives, and other kitchen objects.
+The image contains annotations for objects such as people, bowls, bottles, cups, and other kitchen objects.
 
-This helped us understand how COCO annotations represent multiple objects, overlapping bounding boxes, and small objects.
+This step helped us understand object annotations, multiple object instances, overlapping bounding boxes, and objects of different sizes.
 
-### Step 4: Selecting Our Image Subset — Completed
+### Step 4: Selecting the Image Subset — Completed
 
-Created:
+**Script:** `scripts/select_coco_subset.py`
 
-`scripts/select_coco_subset.py`
+Instead of evaluating all 5,000 validation images, we selected **300 images** for our initial experiments.
 
-Rather than using all 5,000 images, we selected **300 images** for our initial experiments.
+**Selection criteria:**
 
-Our selection criteria:
-
-- Minimum 2 distinct annotated object categories.
-- Minimum 2 qualifying object instances.
-- Bounding-box area covering at least 1% of image area for qualifying instances.
+- At least 2 distinct qualifying object categories per image.
+- At least 2 qualifying object instances.
+- Bounding-box area of at least 1% of the image area for qualifying instances.
 - Fixed random seed (`42`) for reproducibility.
 - Greedy category-diversity selection to improve object-category coverage.
 
-**Selection results:**
+The 1% area threshold is a project-specific heuristic rather than an official COCO visibility criterion.
+
+**Results:**
 
 | Metric | Result |
 |---|---|
-| Total validation images | 5,000 |
+| Original validation images | 5,000 |
 | Eligible images | 3,191 |
 | Selected images | 300 |
 | Distinct categories represented | 80 |
 
-Most frequently represented categories in our selected images:
+**Top categories in the selected subset:**
 
-| Category | Images |
-|---|---|
+| Category | Number of images |
+|---|---:|
 | Person | 155 |
 | Dining table | 71 |
 | Chair | 55 |
@@ -122,283 +131,456 @@ Most frequently represented categories in our selected images:
 | Potted plant | 28 |
 | Knife | 26 |
 
-These counts represent selected images containing each qualifying category, not individual object instances.
+These values represent images containing qualifying annotations for each category, not total individual object instances.
 
-Our selected images are saved locally in:
+The selected images are saved locally in:
 
 `data/subset/images/`
 
-The selected image manifest is saved in:
+The image manifest is saved in:
 
 `data/subset/selected_images.csv`
 
-The CSV contains image IDs, filenames, qualifying category counts, qualifying instance counts, and category names.
+The manifest contains image IDs, filenames, qualifying category counts, qualifying instance counts, and category names.
 
-**Important:** The selected images are not uploaded to GitHub. The CSV manifest and selection script are committed so everyone can reproduce the same subset using COCO 2017.
+The actual COCO images are excluded from GitHub, but the selection script and manifest allow teammates to reproduce the subset.
+
+### Step 5: Dataset Validation — Completed
+
+**Script:** `scripts/validate_coco_subset.py`
+
+This script validates the selected 300 images by checking file availability, image readability, unique IDs, and selection criteria.
+
+**Validation results:**
+
+| Check | Result |
+|---|---:|
+| Manifest rows | 300 |
+| Unique image IDs | 300 |
+| Missing image files | 0 |
+| Unreadable images | 0 |
+| Images failing selection rules | 0 |
+
+**Bounding-box size distribution:**
+
+| Size category | Object instances |
+|---|---:|
+| Small (less than 1% of image area) | 1,316 |
+| Medium (1–5%) | 1,218 |
+| Large (at least 5%) | 958 |
+| **Total** | **3,492** |
+
+These are project-specific bounding-box area groups, not the official COCO small, medium, and large object definitions.
+
+The script also generates a contact sheet containing 9 randomly sampled COCO images.
+
+Output:
+
+`results/visualizations/subset_contact_sheet.png`
+
+All 300 images passed the automated validation checks. Visual inspection of the 9-image contact sheet was also performed.
+
+### Step 6: POPE-Inspired Question Generation — In Progress
+
+**Scripts:**
+
+- `scripts/check_question_eligibility.py`
+- `scripts/generate_questions.py`
+- `scripts/prepare_question_review.py`
+- `scripts/review_questions_app.py`
+
+We are generating object-presence yes/no questions inspired by POPE (Polling-based Object Probing Evaluation).
+
+The purpose is to measure whether VLMs incorrectly identify objects that are absent from an image.
+
+#### 6.1 Question Eligibility Check — Completed
+
+We analyzed how many annotated object categories each selected image contains.
+
+**Results:**
+
+| Qualifying categories | Number of images |
+|---|---:|
+| 2 | 32 |
+| 3 | 61 |
+| 4 | 65 |
+| 5 | 58 |
+| 6 | 36 |
+| 7 | 29 |
+| 8 | 13 |
+| 9 | 5 |
+| 10 | 1 |
+
+A total of 268 images support at least 3 positive questions, while 32 images support only 2.
+
+To retain all 300 images, we decided to generate **2 positive and 2 negative questions per image**.
+
+#### 6.2 Question Generation — Completed
+
+**Script:** `scripts/generate_questions.py`
+
+Generated 1,200 object-presence questions.
+
+| Question type | Count |
+|---|---:|
+| Positive questions | 600 |
+| Negative candidates | 600 |
+| **Total** | **1,200** |
+
+Example questions:
+
+| Question | Expected answer |
+|---|---|
+| Is there a person in the image? | Yes |
+| Is there a tennis racket in the image? | Yes |
+| Is there a bottle in the image? | No (pending verification) |
+| Is there a baseball bat in the image? | No (pending verification) |
+
+Positive questions use annotated categories with qualifying bounding boxes.
+
+Negative candidates are randomly sampled from categories not annotated in the corresponding image.
+
+The negative sampling excludes all annotated categories, including those with small or crowd annotations.
+
+However, a missing annotation does not guarantee an object is absent. Therefore, negative questions require manual verification.
+
+The generated questions are stored in:
+
+`data/subset/questions.csv`
+
+Each question includes its ID, image ID, filename, question text, object category, expected answer, question type, and verification status.
+
+#### 6.3 Negative Question Review — In Progress
+
+**Scripts:**
+
+- `scripts/prepare_question_review.py`
+- `scripts/review_questions_app.py`
+
+Created a review CSV containing the 600 negative questions:
+
+`data/subset/negative_question_review.csv`
+
+Developed a Streamlit application to display the corresponding COCO image and question for manual verification.
+
+Reviewers can choose:
+
+- **confirmed_absent:** The queried object is not visibly present.
+- **present:** The object is visible despite not being annotated.
+- **uncertain:** The object's presence cannot be confidently determined.
+- **pending:** The question has not been reviewed.
+
+The application saves review decisions to the CSV and resumes from the first pending question.
+
+**Current review progress:**
+
+| Review status | Questions |
+|---|---:|
+| Confirmed absent | 303 |
+| Present | 0 |
+| Uncertain | 2 |
+| Pending | 295 |
+| **Total** | **600** |
+
+So far, **305 out of 600 negative questions have been reviewed (50.8%)**.
+
+The remaining 295 questions will be assigned to teammates.
+
+The two uncertain questions will need further review or exclusion from the final evaluation.
 
 ## 4. Repository Structure
 
 ```text
 VLM-Robustness-Restoration/
+│
 ├── data/
-│   ├── raw/                    # Original COCO data (local)
+│   ├── raw/                         # Original COCO dataset (local)
+│   │   ├── val2017/
+│   │   └── annotations/
+│   │
 │   ├── subset/
-│   │   ├── images/             # 300 selected images (local)
-│   │   └── selected_images.csv
-│   ├── corrupted/              # Future corruption outputs
-│   └── restored/               # Future restoration outputs
+│   │   ├── images/                  # 300 selected images (local)
+│   │   ├── selected_images.csv
+│   │   ├── questions.csv
+│   │   └── negative_question_review.csv
+│   │
+│   ├── corrupted/                   # Future corruption outputs
+│   └── restored/                    # Future restoration outputs
+│
 ├── scripts/
 │   ├── explore_coco.py
 │   ├── visualize_coco.py
-│   └── select_coco_subset.py
+│   ├── select_coco_subset.py
+│   ├── validate_coco_subset.py
+│   ├── check_question_eligibility.py
+│   ├── generate_questions.py
+│   ├── prepare_question_review.py
+│   └── review_questions_app.py
+│
 ├── src/
 │   ├── corruptions/
 │   ├── restoration/
 │   ├── vlm/
 │   └── evaluation/
+│
 ├── results/
+│   └── visualizations/
+│
 ├── configs/
 ├── notebooks/
-├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
 
 Some folders are reserved for upcoming implementation work.
 
+The repository also contains locally generated files and an older Tkinter review script that are not part of the current Streamlit workflow.
+
 ## 5. How to Set Up and Run
 
-### Clone the repository
+### 5.1 Clone the Repository
 
 ```bash
 git clone https://github.com/SatwikaKandula/VLM-Robustness-Restoration.git
 cd VLM-Robustness-Restoration
 ```
 
-Because the repository is private, collaborators need GitHub access before cloning.
+The repository is private, so team members must have GitHub collaborator access.
 
-### Install dependencies
+### 5.2 Set Up Python
 
-For the scripts implemented so far:
+Python 3.12 is recommended.
+
+Create a virtual environment:
 
 ```bash
-python3 -m pip install matplotlib pillow
+python3.12 -m venv .venv
 ```
 
-### Download COCO
+Activate it on macOS/Linux:
 
-From [MS COCO](https://cocodataset.org/), download:
+```bash
+source .venv/bin/activate
+```
 
-- 2017 Val images
-- 2017 Train/Val annotations
+Install the libraries required for the current scripts and review application:
 
-Extract both into `data/raw/` so that the following paths exist:
+```bash
+python -m pip install streamlit pillow matplotlib
+```
+
+For Windows, activate the environment using the appropriate command for PowerShell or Command Prompt.
+
+### 5.3 Download MS COCO
+
+Download the following from https://cocodataset.org/:
+
+- 2017 Validation Images
+- 2017 Train/Validation Annotations
+
+Extract them so that the following paths exist:
 
 ```text
 data/raw/val2017/
 data/raw/annotations/instances_val2017.json
 ```
 
-### Explore the annotations
+Do not upload the entire COCO dataset to GitHub.
+
+### 5.4 Explore the Dataset
 
 ```bash
-python3 scripts/explore_coco.py
+python scripts/explore_coco.py
 ```
 
-### Visualize annotations
+### 5.5 Visualize COCO Annotations
 
 ```bash
-python3 scripts/visualize_coco.py
+python scripts/visualize_coco.py
 ```
 
-### Generate the selected subset
-
-```bash
-python3 scripts/select_coco_subset.py
-```
-
-This creates the local image subset and regenerates the `selected_images.csv` manifest.
-
-Team members can use the existing committed CSV to identify the same images without redesigning the sampling strategy.
-
-## 6. Upcoming Work
-
-**Step 5: Dataset Validation — Not Started**
-
-- Verify the selected image files.
-- Inspect object sizes and annotations.
-- Generate a contact sheet for manual inspection.
-- Identify potentially ambiguous objects and scenes.
-
-**Step 6: POPE-Inspired Question Generation — Not Started**
-
-Generate balanced true-premise and false-premise yes/no questions.
-
-Example:
-
-- "Is there a person in the image?" → Yes, when a person is present.
-- "Is there a bicycle in the image?" → No, after verifying that a bicycle is absent.
-
-We need to verify negative questions because an object being absent from the annotations does not always mean it is absent from the actual image.
-
-**Step 7: Image Corruptions — Not Started**
-
-Apply degradations such as Gaussian blur, low-light, and additional corruption types motivated by the professor's feedback.
-
-**Step 8: Image Restoration — Not Started**
-
-Apply restoration methods such as:
-
-- Restormer for image deblurring.
-- Zero-DCE for low-light enhancement.
-
-Other corruptions may require separate restoration methods or be evaluated without restoration.
-
-**Step 9: VLM Evaluation — Not Started**
-
-Run selected VLMs on original, corrupted, and restored images using identical questions.
-
-**Step 10: Results and Analysis — Not Started**
-
-Evaluate using:
-
-- Hallucination rate
-- Accuracy
-- PSNR
-- SSIM
-- Paired statistical comparisons
-
-We will analyze whether improvements in image quality correspond to reductions in VLM hallucinations.
-
-## 7. Current Project Status
-
-**Dataset download, annotation exploration, visualization, and initial 300-image selection are complete.**
-
-The next task is **Step 5: Dataset Validation**.
-
-No image corruptions, restoration experiments, VLM inference, or hallucination evaluations have been implemented yet.
-
-The current subset is an initial experimental dataset and may be refined after validation.
-## Team Contributions and Remaining Work
-
-### Current Progress
-
-We have completed the initial dataset preparation and question generation for our VLM robustness project.
-
-**Completed work:**
-- Downloaded and explored the MS COCO 2017 validation dataset.
-- Selected and validated 300 images covering all 80 COCO object categories.
-- Generated 1,200 POPE-inspired object-presence questions (600 positive and 600 negative).
-- Developed a Streamlit application for manually verifying negative questions.
-- Reviewed 305 out of 600 negative questions.
-
-**Current negative-question review status:**
-
-| Review Status | Count |
-|---|---:|
-| Confirmed absent | 303 |
-| Uncertain | 2 |
-| Pending | 295 |
-| **Total** | **600** |
-
-### Tasks for Teammates
-
-The next task is to finish verifying the remaining 295 negative questions.
-
-We plan to divide the pending questions as follows:
-
-| Reviewer | Assignment | Status |
-|---|---|---|
-| Initial reviewer | 305 questions | Completed |
-| Teammate 1 | 148 pending questions | Not started |
-| Teammate 2 | 147 pending questions | Not started |
-
-These assignments are planned. Separate review files still need to be generated before both teammates start working independently.
-
-### How to Run the Review Application
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/SatwikaKandula/VLM-Robustness-Restoration.git
-cd VLM-Robustness-Restoration
-```
-
-Since the repository is private, teammates must have collaborator access.
-
-**2. Prepare the dataset**
-
-Download the MS COCO 2017 validation images and annotations from [COCO](https://cocodataset.org/).
-
-Extract the files into:
-
-```text
-data/raw/val2017/
-data/raw/annotations/
-```
-
-Generate the same selected image subset:
+### 5.6 Reproduce the Selected Subset
 
 ```bash
 python scripts/select_coco_subset.py
 ```
 
-The selected images will be available in `data/subset/images/`.
+This script copies the 300 selected images into `data/subset/images/`.
 
-**3. Set up the Python environment**
+**Important:** The repository already contains the selected image manifest. If regenerating the subset, verify that the resulting manifest matches the committed version before replacing any project data.
 
-Python 3.12 is recommended.
+### 5.7 Validate the Dataset
 
 ```bash
-python3.12 -m venv .venv
-source .venv/bin/activate
-python -m pip install streamlit pillow matplotlib
+python scripts/validate_coco_subset.py
 ```
 
-**4. Launch the review application**
+This checks the selected images and generates a contact sheet for visual inspection.
+
+### 5.8 Run Question Eligibility Analysis
+
+```bash
+python scripts/check_question_eligibility.py
+```
+
+### 5.9 Generate Questions
+
+```bash
+python scripts/generate_questions.py
+```
+
+This generates:
+
+`data/subset/questions.csv`
+
+The question dataset has already been generated and committed. Team members do not need to regenerate it unless intentionally updating the question-generation process.
+
+### 5.10 Launch the Review Application
 
 ```bash
 python -m streamlit run scripts/review_questions_app.py
 ```
 
-Open `http://localhost:8501` in your browser.
+Open the local URL displayed in the terminal, usually:
 
-The application displays the COCO image and its corresponding negative question.
+http://localhost:8501
 
-**5. Review the questions**
+The Streamlit application displays the COCO image, question, review options, and progress.
 
-For each assigned question, choose one of the following:
+Click **Save** or **Save & Next** to preserve a review decision.
 
-- `confirmed_absent`: The object is not visibly present.
-- `present`: The object is visible even though it was not annotated.
-- `uncertain`: The object is difficult to identify or its presence is ambiguous.
+To stop Streamlit, press `Ctrl + C` in the terminal.
 
-Click **Save & Next** to save the decision and continue.
+Saved progress remains in the review CSV and is loaded again when the application restarts.
 
-Reviewers should use the original, clean COCO images when verifying questions.
+## 6. Team Contributions and Remaining Work
 
-### Important: Avoid Overwriting Review Progress
+### 6.1 Work Completed
 
-The current Streamlit application reads and writes:
+The initial implementation includes:
 
-`data/subset/negative_question_review.csv`
+- COCO dataset preparation.
+- Annotation exploration and visualization.
+- Reproducible selection of 300 images.
+- Dataset validation.
+- POPE-inspired question generation.
+- Streamlit-based negative-question review.
+- Manual review of 305 negative questions.
 
-This file already contains 305 reviewed questions.
+The implementation scripts and question data have been committed to the private GitHub repository.
 
-Do not regenerate or overwrite this file.
+### 6.2 Remaining Review Assignments
 
-Before teammates begin independent reviews, we need to create separate assignment files and update the application to load the appropriate file for each reviewer.
+There are currently **295 pending negative questions**.
 
-Once both teammates complete their assignments, their results will be merged into the master review CSV using `question_id`.
+We plan to divide them between two teammates:
 
-### Next Steps After Question Verification
+| Reviewer | Assigned questions | Status |
+|---|---:|---|
+| Initial reviewer | 305 reviewed | Completed |
+| Teammate 1 | 148 pending | Not started |
+| Teammate 2 | 147 pending | Not started |
 
-Once the remaining questions have been reviewed, the team will:
+These are planned assignments, not yet generated individual review files.
 
-1. Finalize the verified question dataset and resolve or exclude uncertain cases.
-2. Implement image corruptions, including blur, low-light, and additional corruption types.
-3. Apply image restoration methods such as Restormer and Zero-DCE.
-4. Evaluate VLM responses using the same questions across original, corrupted, and restored images.
-5. Compare hallucination rate, accuracy, PSNR, SSIM, and statistical results.
+### 6.3 Instructions for Teammates
 
-**Current priority:** Complete negative-question verification before finalizing the hallucination evaluation dataset.
+The next task is to finish verifying the remaining negative questions.
+
+Each teammate will need to:
+
+1. Clone the repository and download the COCO validation dataset.
+2. Generate the selected 300-image subset locally.
+3. Install the Python dependencies and launch the Streamlit application.
+4. Review only their assigned questions.
+5. Mark each question as `confirmed_absent`, `present`, or `uncertain`.
+6. Save their decisions and submit the completed review CSV.
+
+**Important:** The current Streamlit application uses a shared master review CSV. Separate assignment files and support for loading them still need to be implemented before teammates begin reviewing independently.
+
+Teammates should not edit or push independent changes to the same master CSV simultaneously, since this could overwrite existing review decisions.
+
+After both teammates complete their reviews, the results will be merged into the master CSV using `question_id`.
+
+The final evaluation question set will use verified labels, excluding or separately resolving uncertain cases.
+
+### 6.4 Manual Review Guidelines
+
+When reviewing a question, inspect the original COCO image carefully.
+
+- Choose `confirmed_absent` if the queried object is not visibly present.
+- Choose `present` if the object is clearly visible, even if COCO did not annotate it.
+- Choose `uncertain` if the object is too small, occluded, or ambiguous to judge confidently.
+
+Do not change an answer simply to balance the number of present and absent decisions.
+
+Most negative questions are expected to be marked `confirmed_absent` because they were generated using unannotated object categories.
+
+Reviewers are establishing ground truth rather than evaluating VLM predictions.
+
+## 7. Upcoming Implementation
+
+### Step 7: Image Corruptions — Not Started
+
+We plan to apply degradations such as:
+
+- Gaussian blur
+- Low-light conditions
+- Additional corruption types motivated by the professor's feedback and relevant robustness benchmarks
+
+The same selected images will be used across all corruption conditions.
+
+We will document the corruption type, severity, and parameters for reproducibility.
+
+### Step 8: Image Restoration — Not Started
+
+We plan to investigate:
+
+- **Restormer:** Image deblurring.
+- **Zero-DCE:** Low-light image enhancement.
+
+Restoration methods will be evaluated on supported corruption types.
+
+Additional corruption types may be evaluated without restoration or with appropriate restoration methods.
+
+### Step 9: VLM Evaluation — Not Started
+
+We will evaluate selected VLMs on:
+
+1. Original images.
+2. Corrupted images.
+3. Restored images.
+
+The same verified object-presence questions will be used across these conditions.
+
+The goal is to determine how degradation changes VLM predictions and whether image restoration improves performance.
+
+### Step 10: Results and Analysis — Not Started
+
+Planned evaluation metrics include:
+
+- **Hallucination Rate:** Frequency of incorrect object-presence predictions for verified absent objects.
+- **Accuracy:** Overall correctness across positive and negative questions.
+- **PSNR:** Peak Signal-to-Noise Ratio for image quality comparison.
+- **SSIM:** Structural Similarity Index for image quality comparison.
+- **Statistical Comparisons:** Paired comparisons of VLM responses across experimental conditions.
+
+We will investigate whether improvements in image quality correspond to reductions in VLM hallucinations.
+
+## 8. Current Project Status
+
+**Dataset preparation, annotation exploration, visualization, and validation are complete.**
+
+We have:
+
+- Selected and validated 300 MS COCO images.
+- Generated 1,200 POPE-inspired questions.
+- Implemented a Streamlit review application.
+- Reviewed 305 out of 600 negative questions.
+- Saved the implementation and partial review progress in GitHub.
+
+**Current priority:** Divide the remaining 295 negative questions between teammates and complete manual verification.
+
+After this, we will finalize the evaluation question set and begin implementing image corruptions, restoration methods, and VLM evaluation.
+
+No image corruption, restoration experiments, VLM inference, or statistical evaluation have been completed yet.
