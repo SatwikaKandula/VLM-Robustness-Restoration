@@ -1,0 +1,2 @@
+model,condition,corruption,severity,restoration_method,n,accuracy,true_premise_accuracy,false_premise_acceptance,precision,recall,f1,yes_ratio,unknown,TP,FN,FP,TN
+llava-onevision-qwen2-7b,clean,,,,1184,0.9434121621621622,0.8983333333333333,0.010273972602739725,0.9889908256880734,0.8983333333333333,0.9414847161572052,0.46030405405405406,0,539,61,6,578
