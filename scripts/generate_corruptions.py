@@ -17,16 +17,17 @@ SUBSET_IMAGE_DIR = PROJECT_ROOT / "data" / "subset" / "images"
 
 CORRUPT_IMAGE_DIR = PROJECT_ROOT / "data" / "corrupted"
 
-image_amount = 20
+#image_amount = 20
 severity_levels = 5
-image_set = list(SUBSET_IMAGE_DIR.iterdir())[:image_amount]
+subset = SUBSET_IMAGE_DIR.iterdir()
+#image_set = list(subset)[:image_amount]
 
 # Perform corruptions on each image in set
-for f in image_set:
+for f in subset:
     if f.is_file():
         img = cv2.imread(f)
 
-        for severity in range(1, severity_levels + 1):
+        for severity in range(1, severity_levels + 1, 2):
             severity_level = 's' + str(severity)
 
             gaussian_img = corrupt(img, corruption_name='gaussian_noise', severity=severity)
