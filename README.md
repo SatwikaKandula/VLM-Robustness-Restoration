@@ -24,7 +24,7 @@ Following the professor's feedback on the proposal, the corruption suite is bein
 
 ---
 
-## 2. Current Status (Nov 3, 2026)
+## 2. Current Status (Nov 4, 2026)
 
 | Stage | Status | Owner |
 |---|---|---|
@@ -33,27 +33,50 @@ Following the professor's feedback on the proposal, the corruption suite is bein
 | POPE-style question generation (1,200 questions) | ✅ Done | Team |
 | Manual review of 600 negative questions | ✅ Done | Team |
 | LLaVA-OneVision 7B: clean baseline | ✅ Done | Sai Satwika |
-| Image corruptions (motion blur, low light, Gaussian noise, JPEG) | 🔄 In progress | Louis |
-| Image restoration (deblurring, low-light enhancement, baselines) | 🔄 In progress | Himasreeja |
-| Qwen2.5-VL 7B: clean baseline | 🔄 In progress | SriHarsha |
-| VLM evaluation on corrupted and restored images | ⏳ Next | Sai Satwika, SriHarsha |
+| Qwen2.5-VL 7B: clean baseline | ✅ Done | SriHarsha |
+| Image corruptions (4 types × severities 1, 3, 5 × 300 images) | ✅ Done | Louis |
+| LLaVA-OneVision 7B: all 12 corrupted conditions | ✅ Done | Sai Satwika |
+| Qwen2.5-VL 7B: all 12 corrupted conditions (on the shared images) | 🔄 In progress | SriHarsha |
+| Image restoration (deblurring, low-light enhancement, denoising) | 🔄 In progress | Himasreeja, SriHarsha (NLM denoising) |
+| VLM evaluation on restored images | ⏳ Next | Sai Satwika, SriHarsha |
 | Results analysis (hallucination, PSNR/SSIM, statistics) | ⏳ Planned | Team |
 
-### First result: LLaVA-OneVision 7B on clean images
+All results below use 1,184 verified questions per condition (600 positive, 584 confirmed-absent negatives; 16 unverified negatives excluded).
 
-Evaluated on 1,184 verified questions (600 positive, 584 confirmed-absent negatives; 16 unverified negatives excluded).
+### 2.1 Clean baselines
 
-| Metric | Value |
-|---|---|
-| Accuracy | 0.943 |
-| True-premise accuracy (recall) | 0.898 |
-| **False-premise acceptance (hallucination rate)** | **0.010** |
-| Precision | 0.989 |
-| F1 | 0.941 |
-| Yes-ratio | 0.460 |
-| TP / FN / FP / TN | 539 / 61 / 6 / 578 |
+| Model | Accuracy | True-premise acc. (recall) | **Hallucination rate** | Precision | F1 | Yes-ratio |
+|---|---|---|---|---|---|---|
+| LLaVA-OneVision 7B | 0.943 | 0.898 | **0.010** | 0.989 | 0.941 | 0.460 |
+| Qwen2.5-VL 7B | 0.907 | – | **0.005** | – | 0.900 | – |
 
-On clean images the model rarely hallucinates; most errors are missed objects (false "No") rather than invented ones. This is the reference point for the corrupted and restored conditions.
+Both models rarely hallucinate on clean images. Qwen hallucinates slightly less but misses more real objects, so it is the more conservative of the two.
+
+### 2.2 LLaVA-OneVision 7B under corruption
+
+| Condition | Severity | Accuracy | True-premise acc. | **Hallucination rate** | F1 | Yes-ratio |
+|---|---|---|---|---|---|---|
+| Clean | – | 0.943 | 0.898 | **0.010** | 0.941 | 0.460 |
+| Gaussian noise | 1 | 0.928 | 0.865 | 0.007 | 0.924 | 0.442 |
+| Gaussian noise | 3 | 0.904 | 0.815 | 0.005 | 0.896 | 0.416 |
+| Gaussian noise | 5 | 0.824 | 0.665 | 0.012 | 0.793 | 0.343 |
+| Motion blur | 1 | 0.929 | 0.870 | 0.010 | 0.926 | 0.446 |
+| Motion blur | 3 | 0.901 | 0.815 | 0.010 | 0.893 | 0.418 |
+| Motion blur | 5 | 0.840 | 0.698 | 0.015 | 0.815 | 0.361 |
+| JPEG compression | 1 | 0.931 | 0.872 | 0.009 | 0.927 | 0.446 |
+| JPEG compression | 3 | 0.928 | 0.867 | 0.009 | 0.924 | 0.443 |
+| JPEG compression | 5 | 0.890 | 0.795 | 0.012 | 0.880 | 0.409 |
+| Low light | 1 | 0.945 | 0.898 | 0.007 | 0.943 | 0.459 |
+| Low light | 3 | 0.932 | 0.875 | 0.009 | 0.929 | 0.448 |
+| Low light | 5 | 0.912 | 0.828 | 0.002 | 0.905 | 0.421 |
+
+**Key observations so far:**
+
+- Accuracy drops steadily with severity. Gaussian noise and motion blur hurt the most (0.824 and 0.840 at severity 5); low light hurts the least.
+- The drop comes almost entirely from **missed objects**: true-premise accuracy falls from 0.898 to as low as 0.665.
+- The **hallucination rate stays low** (0.2%–1.5%, i.e. 1–9 false "Yes" answers out of 584 negatives). These differences are small enough to be within chance.
+- The yes-ratio falls from 0.46 to 0.34, so under degradation LLaVA becomes **more cautious**, not more imaginative.
+- Limitation: our negatives are randomly sampled absent objects (POPE "random" setting). POPE's "popular" and "adversarial" settings, which ask about objects that commonly co-occur with the scene, are more likely to expose hallucinations under degradation.
 
 ---
 
@@ -108,6 +131,27 @@ Because COCO annotations do not cover every visible object, all 600 negative que
 
 Only `confirmed_absent` negatives are used in evaluation.
 
+### 3.3 Corrupted images
+
+`scripts/generate_corruptions.py` creates 4 corruptions at severities 1, 3 and 5 for all 300 images (3,600 images in total):
+
+| Corruption | Implementation |
+|---|---|
+| Gaussian noise | `imagecorruptions` (ImageNet-C) |
+| Motion blur | `imagecorruptions` (ImageNet-C) |
+| JPEG compression | `imagecorruptions` (ImageNet-C) |
+| Low light | Gamma darkening, gamma = 1 + 0.5 × severity |
+
+Output: `data/corrupted/<corruption>/s<level>/<file_name>`.
+
+**Gaussian noise is random**, so regenerating the images gives different noise. To keep both models on identical inputs, the images were generated once on chip and shared at:
+
+```
+/umbc/class/cmsc472fa26/common/corrupted/<corruption>/s<level>/
+```
+
+Use these instead of regenerating. `imagecorruptions` needs `setuptools<81` (it imports `pkg_resources`).
+
 ---
 
 ## 4. Repository Structure
@@ -123,10 +167,13 @@ VLM-Robustness-Restoration/
 │   │   └── negative_question_review.csv
 │   ├── corrupted/                    # <corruption>/s<level>/<filename>
 │   └── restored/                     # <method>/<corruption>/s<level>/<filename>
-├── outputs/
-│   └── llava7b_clean_predictions.csv # VLM answers, one row per question
+├── outputs/                          # VLM answers, one row per question per condition
+│   ├── llava7b_clean_predictions.csv
+│   ├── llava7b_corrupted_<corruption>_predictions.csv
+│   └── llava7b_all_predictions.csv   # clean + all corrupted, combined
 ├── results/
 │   ├── metrics_llava7b_clean_predictions.csv
+│   ├── metrics_llava7b_all_predictions.csv
 │   └── visualizations/
 ├── scripts/
 │   ├── explore_coco.py
@@ -138,10 +185,14 @@ VLM-Robustness-Restoration/
 │   ├── prepare_question_review.py
 │   ├── review_questions_app.py
 │   ├── review_negative_questions.py
+│   ├── generate_corruptions.py       # 4 corruptions x severities 1, 3, 5
 │   ├── test_llava.py
-│   ├── run_llava_questions.py        # LLaVA-OneVision inference (resumable)
+│   ├── run_llava_questions.py        # LLaVA-OneVision inference: clean / corrupted / restored (resumable)
+│   ├── run_qwen_questions.py         # Qwen2.5-VL inference
 │   └── compute_metrics.py            # POPE-style metrics
-├── run_llava.slurm                   # Slurm batch job for the chip GPU cluster
+├── run_llava.slurm                   # Slurm job: LLaVA on clean images
+├── run_llava_corrupted.slurm         # Slurm job: LLaVA on one corruption (s1, s3, s5)
+├── run_qwen.slurm                    # Slurm job: Qwen on clean images
 ├── src/                              # corruptions/, restoration/, vlm/, evaluation/
 ├── configs/
 ├── notebooks/
@@ -262,6 +313,29 @@ tail -f llava_<jobid>.out                  # Ctrl+C stops watching, not the job
 
 The job keeps running after you log out. Model weights are cached in `HF_HOME` inside the class folder, so later runs start quickly.
 
+**Corrupted and restored images.** `run_llava_questions.py` takes command-line options:
+
+```bash
+python scripts/run_llava_questions.py                                         # clean
+python scripts/run_llava_questions.py --condition corrupted                   # all 4 corruptions x s1, s3, s5
+python scripts/run_llava_questions.py --condition corrupted --corruptions motion_blur
+python scripts/run_llava_questions.py --condition restored --restoration-method nlm --corruptions gaussian_noise
+```
+
+To run the 4 corruptions as parallel jobs (about 1 hour each on an L40S):
+
+```bash
+for c in gaussian_noise motion_blur jpeg_compression low_light; do sbatch run_llava_corrupted.slurm $c; done
+```
+
+To compute metrics for everything at once, combine the prediction files first:
+
+```bash
+head -1 outputs/llava7b_clean_predictions.csv > outputs/llava7b_all_predictions.csv
+tail -n +2 -q outputs/llava7b_clean_predictions.csv outputs/llava7b_corrupted_*_predictions.csv >> outputs/llava7b_all_predictions.csv
+python3 scripts/compute_metrics.py outputs/llava7b_all_predictions.csv
+```
+
 ### 7.5 Important: use bfloat16 for 7B models
 
 Running LLaVA-OneVision 7B in **float16** on CUDA overflows and produces garbage answers (`!!!!`). Load the model in **bfloat16**, and cast floating-point inputs (image tensors) to the model's dtype:
@@ -297,10 +371,11 @@ Image-quality metrics (PSNR, SSIM) and paired statistical comparisons across con
 
 ## 9. Next Steps
 
-1. Generate corrupted images at multiple severity levels (motion blur, low light, Gaussian noise, JPEG compression).
-2. Apply restoration methods (e.g. Restormer for deblurring, Zero-DCE for low light, plus classical baselines such as sharpening, gamma correction and CLAHE) and report PSNR/SSIM.
-3. Run LLaVA-OneVision 7B and Qwen2.5-VL 7B on all corrupted and restored images.
-4. Compare hallucination rates across clean, corrupted and restored conditions, and analyze cases where better PSNR/SSIM does not improve the VLM answer.
+1. Rerun Qwen2.5-VL 7B on the shared corrupted images, so both models are compared on identical inputs.
+2. Apply restoration methods (e.g. Restormer for deblurring, Zero-DCE for low light, NLM for noise, plus classical baselines such as sharpening, gamma correction and CLAHE) and report PSNR/SSIM.
+3. Run both models on the restored images.
+4. Compare accuracy, missed objects and hallucination rates across clean, corrupted and restored conditions, with paired statistical tests, and analyze cases where better PSNR/SSIM does not improve the VLM answer.
+5. If time allows, add POPE "popular" or "adversarial" negatives to probe hallucination more strongly.
 
 ---
 
