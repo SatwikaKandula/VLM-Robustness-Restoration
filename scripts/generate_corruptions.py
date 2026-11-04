@@ -17,15 +17,16 @@ SUBSET_IMAGE_DIR = PROJECT_ROOT / "data" / "subset" / "images"
 
 CORRUPT_IMAGE_DIR = PROJECT_ROOT / "data" / "corrupted"
 
-set_amount = 20
-image_set = list(SUBSET_IMAGE_DIR.iterdir())[:set_amount]
+image_amount = 20
+severity_levels = 5
+image_set = list(SUBSET_IMAGE_DIR.iterdir())[:image_amount]
 
 # Perform corruptions on each image in set
 for f in image_set:
     if f.is_file():
         img = cv2.imread(f)
 
-        for severity in range(1, 6):
+        for severity in range(1, severity_levels + 1):
             severity_level = 's' + str(severity)
 
             gaussian_img = corrupt(img, corruption_name='gaussian_noise', severity=severity)
@@ -46,8 +47,7 @@ for f in image_set:
             JPEG.mkdir(parents=True, exist_ok=True)
             cv2.imwrite(JPEG_IMAGE, jpeg_img)
 
-            gamma = [1.5, 2.0, 2.5, 3.0, 3.5]
-            low_light_img = np.array(255.0 * (img / 255) ** gamma[severity - 1], dtype = 'uint8')
+            low_light_img = np.array(255.0 * (img / 255) ** (1 + severity * 0.5), dtype = 'uint8')
             LOW_LIGHT = CORRUPT_IMAGE_DIR / "low_light" / severity_level
             LOW_LIGHT_IMAGE = LOW_LIGHT / f.name
             LOW_LIGHT.mkdir(parents=True, exist_ok=True)
