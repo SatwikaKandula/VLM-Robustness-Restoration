@@ -1,0 +1,2 @@
+model,condition,corruption,severity,restoration_method,n,accuracy,true_premise_accuracy,false_premise_acceptance,precision,recall,f1,yes_ratio,unknown,TP,FN,FP,TN
+qwen2.5-vl-7b,corrupted,low_light,3,,1184,0.8961148648648649,0.8,0.005136986301369863,0.9937888198757764,0.8,0.886426592797784,0.4079391891891892,0,480,120,3,581

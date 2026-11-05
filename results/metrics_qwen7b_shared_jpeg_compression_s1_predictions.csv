@@ -1,0 +1,2 @@
+model,condition,corruption,severity,restoration_method,n,accuracy,true_premise_accuracy,false_premise_acceptance,precision,recall,f1,yes_ratio,unknown,TP,FN,FP,TN
+qwen2.5-vl-7b,corrupted,jpeg_compression,1,,1184,0.8944256756756757,0.7966666666666666,0.005136986301369863,0.9937629937629938,0.7966666666666666,0.8843663274745606,0.40625,0,478,122,3,581
