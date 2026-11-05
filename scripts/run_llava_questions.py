@@ -10,11 +10,41 @@ from transformers import AutoProcessor, LlavaOnevisionForConditionalGeneration
 # -----------------------------
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 QUESTIONS_CSV = PROJECT_ROOT / "data" / "subset" / "questions.csv"
-IMAGE_DIR = PROJECT_ROOT / "data" / "subset" / "images"
 OUTPUT_DIR = PROJECT_ROOT / "outputs"
 OUTPUT_DIR.mkdir(exist_ok=True)
 
-OUTPUT_CSV = OUTPUT_DIR / "llava7b_clean_predictions.csv"
+import argparse
+ALL_CORRUPTIONS = ["gaussian_noise", "motion_blur", "jpeg_compression", "low_light"]
+parser = argparse.ArgumentParser()
+parser.add_argument("--condition", choices=["clean", "corrupted", "restored"], default="clean")
+parser.add_argument("--corruptions", nargs="+", default=ALL_CORRUPTIONS)
+parser.add_argument("--severities", nargs="+", type=int, default=[1, 3, 5])
+parser.add_argument("--restoration-method", default="")
+args = parser.parse_args()
+if args.condition == "restored" and not args.restoration_method:
+    parser.error("--restoration-method is required for restored")
+RESTORATION = args.restoration_method if args.condition == "restored" else ""
+
+def image_dir_for(corruption, severity):
+    if args.condition == "clean":
+        return PROJECT_ROOT / "data" / "subset" / "images"
+    if args.condition == "corrupted":
+        return PROJECT_ROOT / "data" / "corrupted" / corruption / f"s{severity}"
+    return PROJECT_ROOT / "data" / "restored" / RESTORATION / corruption / f"s{severity}"
+
+SETTINGS = [("", "")] if args.condition == "clean" else [(c, s) for c in args.corruptions for s in args.severities]
+for _c, _s in SETTINGS:
+    if not image_dir_for(_c, _s).is_dir():
+        raise FileNotFoundError(f"Image folder not found: {image_dir_for(_c, _s)}")
+
+_part = args.corruptions[0] if len(args.corruptions) == 1 else "all"
+if args.condition == "clean":
+    OUTPUT_CSV = OUTPUT_DIR / "llava7b_clean_predictions.csv"
+elif args.condition == "corrupted":
+    OUTPUT_CSV = OUTPUT_DIR / f"llava7b_corrupted_{_part}_predictions.csv"
+else:
+    OUTPUT_CSV = OUTPUT_DIR / f"llava7b_restored_{RESTORATION}_{_part}_predictions.csv"
+print("Condition:", args.condition, "| Settings:", SETTINGS, "| Output:", OUTPUT_CSV)
 
 # -----------------------------
 # Model config
@@ -77,7 +107,7 @@ def parse_yes_no(answer):
     return "Unknown"
 
 
-def build_image_path(image_id):
+def build_image_path(image_dir, image_id):
     """
     COCO image filenames are usually zero-padded to 12 digits, e.g. 000000001000.jpg
     """
@@ -85,7 +115,7 @@ def build_image_path(image_id):
     stem = f"{image_id_int:012d}"
 
     for ext in [".jpg", ".png", ".jpeg"]:
-        candidate = IMAGE_DIR / f"{stem}{ext}"
+        candidate = image_dir / f"{stem}{ext}"
         if candidate.exists():
             return candidate
 
@@ -151,7 +181,7 @@ if OUTPUT_CSV.exists():
     with open(OUTPUT_CSV, "r", newline="", encoding="utf-8") as f:
         reader = csv.DictReader(f)
         for row in reader:
-            completed_question_ids.add(str(row["question_id"]))
+            completed_question_ids.add((str(row["question_id"]), row["corruption"], row["severity"], row["restoration_method"]))
 
     print(f"Found existing output file. Will skip {len(completed_question_ids)} completed rows.")
 
@@ -201,16 +231,20 @@ with open(OUTPUT_CSV, "a", newline="", encoding="utf-8") as f_out:
     if write_header:
         writer.writeheader()
 
-    for idx, row in enumerate(rows, start=1):
+    for corruption, severity in SETTINGS:
+      image_dir = image_dir_for(corruption, severity)
+      tag = "clean" if args.condition == "clean" else f"{corruption}/s{severity}"
+      print(f"\n=== {tag} ===")
+      for idx, row in enumerate(rows, start=1):
         question_id = str(row[question_id_col])
 
-        if question_id in completed_question_ids:
+        if (question_id, str(corruption), str(severity), RESTORATION) in completed_question_ids:
             continue
 
         image_id = row[image_id_col]
         question = row[question_col]
 
-        image_path = build_image_path(image_id)
+        image_path = build_image_path(image_dir, image_id)
         if image_path is None:
             print(f"[{idx}/{len(rows)}] Missing image for image_id={image_id}, skipping.")
             continue
@@ -223,10 +257,10 @@ with open(OUTPUT_CSV, "a", newline="", encoding="utf-8") as f_out:
                 "question_id": question_id,
                 "image_id": image_id,
                 "model": MODEL_NAME,
-                "condition": "clean",
-                "corruption": "",
-                "severity": "",
-                "restoration_method": "",
+                "condition": args.condition,
+                "corruption": corruption,
+                "severity": severity,
+                "restoration_method": RESTORATION,
                 "raw_answer": raw_answer,
                 "parsed_answer": parsed_answer,
             }
@@ -235,7 +269,7 @@ with open(OUTPUT_CSV, "a", newline="", encoding="utf-8") as f_out:
             f_out.flush()
 
             print(
-                f"[{idx}/{len(rows)}] "
+                f"[{tag} {idx}/{len(rows)}] "
                 f"question_id={question_id} image_id={image_id} "
                 f"parsed={parsed_answer} raw={raw_answer}"
             )
