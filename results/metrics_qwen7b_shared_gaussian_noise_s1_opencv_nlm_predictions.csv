@@ -1,0 +1,2 @@
+model,condition,corruption,severity,restoration_method,n,accuracy,true_premise_accuracy,false_premise_acceptance,precision,recall,f1,yes_ratio,unknown,TP,FN,FP,TN
+qwen2.5-vl-7b,restored,gaussian_noise,1,opencv_nlm,1184,0.862331081081081,0.7366666666666667,0.008561643835616438,0.9888143176733781,0.7366666666666667,0.8443170964660938,0.37753378378378377,0,442,158,5,579

@@ -1,0 +1,2 @@
+model,condition,corruption,severity,restoration_method,n,accuracy,true_premise_accuracy,false_premise_acceptance,precision,recall,f1,yes_ratio,unknown,TP,FN,FP,TN
+qwen2.5-vl-7b,corrupted,gaussian_noise,3,,1184,0.8454391891891891,0.705,0.010273972602739725,0.986013986013986,0.705,0.8221574344023324,0.3623310810810811,0,423,177,6,578
