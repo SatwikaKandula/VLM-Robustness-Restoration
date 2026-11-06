@@ -13,3 +13,14 @@ __pycache__/
 # Local environment
 .venv/
 .DS_Store
+# Pretrained model weights
+pretrained/**/*.pth
+pretrained/**/*.pt
+pretrained/**/*.pth.tar
+
+# Generated visualizations
+results/visualizations/
+outputs/
+
+# External Restormer source
+third_party/Restormer/
