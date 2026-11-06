@@ -1,0 +1,16 @@
+corruption,severity,restoration_method,input_psnr,input_ssim,restored_psnr,restored_ssim,image_count,psnr_improvement,ssim_improvement
+low_light,s1,clahe,19.0003,0.8153,20.3601,0.8114,300,1.3598,-0.0039
+low_light,s1,gamma,19.0003,0.8153,29.8186,0.936,300,10.8183,0.1207
+low_light,s1,zero_dce,19.0003,0.8153,19.8355,0.8511,300,0.8352,0.0357
+low_light,s3,clahe,12.6376,0.5011,15.1356,0.6352,300,2.498,0.134
+low_light,s3,gamma,12.6376,0.5011,18.6405,0.7667,300,6.0029,0.2656
+low_light,s3,zero_dce,12.6376,0.5011,22.3331,0.7853,300,9.6955,0.2842
+low_light,s5,clahe,10.4922,0.3419,12.3658,0.4826,300,1.8736,0.1407
+low_light,s5,gamma,10.4922,0.3419,14.0101,0.5702,300,3.518,0.2284
+low_light,s5,zero_dce,10.4922,0.3419,16.5142,0.6217,300,6.022,0.2799
+motion_blur,s1,restormer,23.5153,0.7349,22.7821,0.7024,300,-0.7332,-0.0324
+motion_blur,s1,sharpening,23.5153,0.7349,23.4726,0.742,300,-0.0427,0.0071
+motion_blur,s3,restormer,20.0375,0.5709,19.2357,0.5111,300,-0.8019,-0.0598
+motion_blur,s3,sharpening,20.0375,0.5709,20.018,0.5755,300,-0.0195,0.0045
+motion_blur,s5,restormer,18.2929,0.4959,17.5887,0.4349,300,-0.7042,-0.061
+motion_blur,s5,sharpening,18.2929,0.4959,18.2824,0.4982,300,-0.0105,0.0022

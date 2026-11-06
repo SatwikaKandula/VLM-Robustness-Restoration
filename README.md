@@ -37,7 +37,8 @@ Following the professor's feedback on the proposal, the corruption suite is bein
 | Image corruptions (4 types × severities 1, 3, 5 × 300 images) | ✅ Done | Louis |
 | LLaVA-OneVision 7B: all 12 corrupted conditions | ✅ Done | Sai Satwika |
 | Qwen2.5-VL 7B: all 12 corrupted conditions (on the shared images) | 🔄 In progress | SriHarsha |
-| Image restoration (deblurring, low-light enhancement, denoising) | 🔄 In progress | Himasreeja, SriHarsha (NLM denoising) |
+| Motion-blur and low-light restoration (Restormer, sharpening, Zero-DCE, gamma correction, CLAHE) | ✅ Done | Himasreeja |
+| NLM denoising | 🔄 In progress | SriHarsha |
 | VLM evaluation on restored images | ⏳ Next | Sai Satwika, SriHarsha |
 | Results analysis (hallucination, PSNR/SSIM, statistics) | ⏳ Planned | Team |
 
@@ -154,6 +155,69 @@ Use these instead of regenerating. `imagecorruptions` needs `setuptools<81` (it 
 
 ---
 
+### 3.4 Image Restoration
+
+We evaluated five image restoration methods on the 300-image COCO subset across three corruption severity levels (s1, s3, s5). Each method was evaluated against the corresponding clean reference images using Peak Signal-to-Noise Ratio (PSNR) and Structural Similarity Index (SSIM).
+
+**Restoration methods**
+
+| Method | Corruption | Description |
+|---|---|---|
+| Restormer | Motion blur | Pretrained Transformer-based image deblurring model |
+| Sharpening | Motion blur | Unsharp-mask baseline |
+| Zero-DCE | Low light | Pretrained zero-reference deep curve estimation model |
+| Gamma correction | Low light | Brightness enhancement using gamma = 0.6 |
+| CLAHE | Low light | Contrast enhancement in LAB color space (clipLimit = 2.0, tileGridSize = 8×8) |
+
+**Implementation scripts**
+
+- `scripts/restore_restormer.py`
+- `scripts/restore_zero_dce.py`
+- `scripts/restore_lowlight_baselines.py`
+- `scripts/summarize_restoration_results.py`
+
+Restored images are saved under `data/restored/<method>/<corruption>/s<level>/`. Each method processes 900 images (300 images × 3 severity levels).
+
+**Low-light restoration results**
+
+Average PSNR / SSIM across 300 images per severity:
+
+| Severity | Input | Zero-DCE | Gamma | CLAHE |
+|---|---:|---:|---:|---:|
+| s1 | 19.0003 / 0.8153 | 19.8355 / 0.8511 | **29.8186 / 0.9360** | 20.3601 / 0.8114 |
+| s3 | 12.6376 / 0.5011 | **22.3331 / 0.7853** | 18.6405 / 0.7667 | 15.1356 / 0.6352 |
+| s5 | 10.4922 / 0.3419 | **16.5142 / 0.6217** | 14.0101 / 0.5702 | 12.3658 / 0.4826 |
+
+**Motion-blur restoration results**
+
+Average PSNR / SSIM across 300 images per severity:
+
+| Severity | Input | Restormer | Sharpening |
+|---|---:|---:|---:|
+| s1 | 23.5153 / 0.7349 | 22.7821 / 0.7024 | 23.4726 / **0.7420** |
+| s3 | 20.0375 / 0.5709 | 19.2357 / 0.5111 | 20.0180 / **0.5755** |
+| s5 | 18.2929 / 0.4959 | 17.5887 / 0.4349 | 18.2824 / **0.4982** |
+
+**Key observations**
+
+- Zero-DCE performed best for low-light restoration at the higher severity levels (s3 and s5).
+- Gamma correction performed best at s1, achieving the highest PSNR and SSIM.
+- CLAHE improved PSNR across all low-light severity levels, although its SSIM was slightly lower than the input at s1.
+- Restormer did not improve average PSNR or SSIM over the motion-blurred inputs in this experiment.
+- Sharpening produced small SSIM improvements, while PSNR remained slightly below the input values.
+- Improvements in image quality do not necessarily imply reduced VLM hallucinations. The restored images must also be evaluated using the project's VLM evaluation pipeline.
+
+**Metrics and analysis files**
+
+- `results/restormer_metrics.csv`
+- `results/sharpening_metrics.csv`
+- `results/zero_dce_metrics.csv`
+- `results/gamma_metrics.csv`
+- `results/clahe_metrics.csv`
+- `results/all_restoration_metrics.csv`
+- `results/restoration_summary.csv`
+
+Four comparison plots are generated under `results/visualizations/` for motion-blur and low-light PSNR and SSIM.
 ## 4. Repository Structure
 
 ```
