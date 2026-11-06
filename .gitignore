@@ -20,7 +20,6 @@ pretrained/**/*.pth.tar
 
 # Generated visualizations
 results/visualizations/
-outputs/
 
 # External Restormer source
 third_party/Restormer/
